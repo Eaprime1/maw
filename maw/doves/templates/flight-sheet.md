@@ -2,7 +2,8 @@
 
 prima-clock: YYYYMMDDHHMM
 state: briefed | launched | returned | lost
-dove kind: fetch | fill | build | wiki
+bird: dove | crow | raven | woodstock | other
+job: fetch | fill | build | wiki
 leg: <1 of N>
 
 ## Mission

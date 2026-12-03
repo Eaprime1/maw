@@ -9,7 +9,7 @@ Everything here grows from Eric's note of 2026-12-03; nothing is ruled.
 
 Different birds do different jobs and have different temperaments (never
 "angry": temperament is how a bird flies, not a threat). A flight sheet names
-its bird in the `dove kind` field.
+its bird in the `bird` field and its work in the `job` field.
 
 | Bird | Job | Temperament [proposed] | Status |
 | --- | --- | --- | --- |

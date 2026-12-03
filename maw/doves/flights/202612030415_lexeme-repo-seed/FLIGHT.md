@@ -10,10 +10,10 @@ for creative additions). Three legs, three doves.
 
 ## Leg 1: fetch dove (fill in on return)
 
-- kind: fetch
+- bird: dove · job: fetch
 - Mission: bring the lexeme repo plan into the open.
 - Source: the Claude Duet carbonite Eric has in his downloads (the repo plan / repo guide). Eric attaches or pastes it into the launching conversation. [stated]
-- Expected leaf: `maw/working/<prima-clock>_lexeme-repo-plan/` as an arrival: the plan unedited, plus a witness `.md` copy if the source is not Markdown.
+- Expected leaf: `maw/working/<prima-clock>_lexeme-repo-plan/` as an arrival: the plan unedited, plus a witness `.md` copy if the source is not Markdown, an `ARRIVAL.md` record, and one append-only entry in `maw/registry/custody_log.md` in the same commit (`maw/ARRIVAL.md`).
 - Launch: the conversation where Eric attaches the file.
 - Open [unknown]: the file's name and whether the content has changed since the Gemini copy.
 
@@ -23,7 +23,7 @@ Note [observed]: the lexeme *content* already exists in custos
 
 ## Leg 2: fill dove
 
-- kind: fill
+- bird: dove · job: fill
 - Mission: in-browser Navigo uses the repo guide to fill the new-repo request page.
 - Source: the leg 1 leaf (the repo guide) and the brief below.
 - Expected leaf: a filled request (screenshot or pasted text) *not yet submitted*. Eric presses create. Nothing is created without Eric's go. [stated]
@@ -42,7 +42,7 @@ Draft request values [proposed]; Eric overrides any of them:
 
 ## Leg 3: build dove (GitHub Copilot)
 
-- kind: build
+- bird: dove · job: build
 - Mission: Copilot builds the repo from the filled request, including the entrance page.
 - Expected leaf: the repo with a `domus` entrance page published (GitHub Pages).
 
