@@ -65,7 +65,7 @@ with a sprig to a **sigillum** (the seal). Not assumed yet.
 ## The roost [proposed]
 
 The doves' home. One file per bird in `roost/`, named by bird and stamp
-(`dove-202612030415.md`). Minimum a bird records [stated]: where it went.
+(`psittacus-001.md`; id and kind first). Minimum a bird records [stated]: where it went.
 It can grow:
 
 ```text
@@ -75,7 +75,7 @@ experience:  a count of flights, plus notes on what it got good at (grows)
 temperament: how it flies
 ```
 
-The first bird is created when the first dove returns, not before.
+Birds are normally created when their first flight returns. Exception [stated 2026-12-03]: PSITTACUS-001 was created at Eric's request while still bound to its document, so its flights table starts empty.
 
 This is a fledgling version [stated]: the steps are manual and step by step while the process is built, and it is expected to become automated or semi-automated. First flight into the unknown.
 

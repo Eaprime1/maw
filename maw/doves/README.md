@@ -55,12 +55,11 @@ brief → launch → fly → return (leaf) → evaluate → accept → sprig →
 A leaf that fails only "Clean?" or "Undrifted?" is not lost; it goes to
 `mobius_rings/` until fixed (holding pattern is a valid state).
 
-## Dove kinds [proposed]
+## Jobs [proposed]
 
-Doves are named for what they do; Latin names are candidates only and must be
-checked against chain of custody before use (see `branches.md`, vocabulary).
+These are jobs, not birds: any bird can fly any of them (`flock.md`). Latin names are candidates only and must be checked against chain of custody before use (see `branches.md`, vocabulary).
 
-| Kind | Job | Example leaf |
+| Job | What it does | Example leaf |
 | --- | --- | --- |
 | fetch | Bring a document into the open from where it lives | the repo plan, pasted and saved as a witness copy |
 | fill | Complete a form or brief from a guide | a new-repo request page, filled in |
@@ -85,7 +84,8 @@ maw/doves/
   README.md              this file
   flock.md               birds, markers, the roost, the ad hoc server
   branches.md            sprig types, groves, vocabulary candidates
-  roost/                 one record per bird (created with the first bird)
+  roost/                 one record per bird (PSITTACUS-001 so far)
+  columba/               the MAW pack for the Columba Primoris packet
   templates/flight-sheet.md
   flights/<prima-clock>_<slug>/FLIGHT.md    one folder per mission
 ```
