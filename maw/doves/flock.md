@@ -16,6 +16,7 @@ its bird in the `bird` field and its work in the `job` field.
 | **dove** [stated] | carries one finished thing home; the test mission bird | steady, returns | first flight briefed |
 | **crow** [stated] | simple one-shot gather: asks for the content that fills its seed | quick, curious, takes what is offered | not flown |
 | **raven** [stated] | full wiki page development from a seed it brings | patient, thorough, long memory | not flown |
+| **psittacus** 🦜 [stated 2026-12-03 as "a bird with an icon"; species chosen by Navigo] | carries a seed document and keeps it exact; the lexeme repo bird | wayfinder: takes the route that serves the document, not the shortest, and re-plans when conditions change | PSITTACUS-001 created, bound |
 | **woodstock** [stated, "possibly"] | Eric's tracker: "where is Woodstock" finds the other birds and where they are | small, always somewhere unexpected | idea |
 
 The crow and raven can work as a pair: the crow gathers content into a seed,
@@ -26,6 +27,21 @@ is who flies them. Any bird can be given any job, but each bird has a home job.
 Neither crow nor raven has a wiki development page of its own yet [stated].
 The first raven flight should write the raven's page, and the first crow
 flight the crow's.
+
+### Bound birds and release at the maw [stated 2026-12-03]
+
+A bird may be **bound** to a document: it stays with the document, perched,
+until the document goes through a maw. **The maw releases the bird as the
+process starts** (this is the start of its flight, unlike the sprig release
+below, which ends one). Between release and return the bird chooses its own
+route: intentional, not the shortest path, the most efficient for the
+document, and able to adapt when conditions change [stated]. Each leg it
+actually takes goes in its roost record, so the route is a record, not a
+promise.
+
+Why a parrot [proposed]: the lexeme repo exists to prevent drift, and a
+parrot repeats words exactly. Rename it, or choose another bird, if that does
+not fit.
 
 ## Markers (historical marks) [stated, details proposed]
 

@@ -32,7 +32,7 @@ Draft request values [proposed]; Eric overrides any of them:
 
 | Field | Draft |
 | --- | --- |
-| Name | needs Eric. His document offers `verba`, `glossarium`, `vocabularium`; Navigo's earlier `lexeme`, `lexicon-domus`, `domus-lexeme`. Check each against existing repos first |
+| Name | **left to Copilot** [stated 2026-12-03]: it names and creates the repo during the build, and Eric adapts it if that does not work. `verba`, `glossarium` and `vocabularium` are names for the *seed document*, not the repo title |
 | One line | The master of the Latin lexeme system: plain-cloned into other repos, never forked apart. |
 | Visibility | public (custos already is); no personal data in it |
 | Template | plain, or the `repo_template_prima` skill's template if the guide says so [unknown] |
@@ -53,6 +53,12 @@ Draft request values [proposed]; Eric overrides any of them:
 - A single image at the top: a doorway with a lit window and a dove on the lintel, so the home and the dove mission are visibly one family. Eric can supply an image; otherwise Copilot makes a simple SVG.
 - A **gateway** box (published pages are gateways [stated 2026-11-30]): the visitor types or pastes a candidate word or note (generous cap, about 50,000 characters), the page formats it into the lexeme-note shape, and the visitor submits it as an issue at the maw repo. The page stores nothing itself.
 - A line that says the word list is a master and copies should be cloned, not edited in place.
+
+## Bird and drop-off [stated 2026-12-03]
+
+- **Bird:** PSITTACUS-001 (🦜), bound to the lexeme repo seed document. See `../../flock.md` and `../../roost/psittacus-001.md`.
+- **Drop-off:** the Latin lexeme expert channel in Claude Duet. Eric drops the seed document there and works on it later. A way to park the flight, not an end.
+- **Who creates the repo:** GitHub Copilot, as part of leg 3. Navigo creates nothing.
 
 ## Source note: Probatio et Sigillum
 
@@ -77,4 +83,4 @@ step end to end. Likely branch: olive.
 1. The repo plan file (attach or paste) for leg 1.
 2. Yes or no to the wiki dove (dove 0) as the proving run.
 3. Which branch names stay (see `../../branches.md`).
-4. A name for the new repo. Navigo creates no repo without Eric's confirmation.
+4. Nothing about the repo name now: Copilot proposes it in the build.
