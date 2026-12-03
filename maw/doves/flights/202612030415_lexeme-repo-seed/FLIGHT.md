@@ -1,0 +1,70 @@
+# FLIGHT: lexeme-repo-seed (first flight)
+
+prima-clock: 202612030415 (system stamp, UTC)
+state: briefed
+Tags: [stated] Eric · [proposed] Navigo · [observed] verified · [unknown]
+
+Goal [stated]: stand up a small one-concept repo whose master holds the Latin
+lexeme system, to be plain-cloned into other repos (avoids drift, leaves room
+for creative additions). Three legs, three doves.
+
+## Leg 1: fetch dove (fill in on return)
+
+- kind: fetch
+- Mission: bring the lexeme repo plan into the open.
+- Source: the Claude Duet carbonite Eric has in his downloads (the repo plan / repo guide). Eric attaches or pastes it into the launching conversation. [stated]
+- Expected leaf: `maw/working/<prima-clock>_lexeme-repo-plan/` as an arrival: the plan unedited, plus a witness `.md` copy if the source is not Markdown.
+- Launch: the conversation where Eric attaches the file.
+- Open [unknown]: the file's name and whether the content has changed since the Gemini copy.
+
+Note [observed]: the lexeme *content* already exists in custos
+(`docs/latin-lexemes.txt` quick reference, `docs/latin-workflow-v2.md`, skill
+`latin-workflow`). The repo plan decides what moves into the new master.
+
+## Leg 2: fill dove
+
+- kind: fill
+- Mission: in-browser Navigo uses the repo guide to fill the new-repo request page.
+- Source: the leg 1 leaf (the repo guide) and the brief below.
+- Expected leaf: a filled request (screenshot or pasted text) *not yet submitted*. Eric presses create. Nothing is created without Eric's go. [stated]
+
+Draft request values [proposed]; Eric overrides any of them:
+
+| Field | Draft |
+| --- | --- |
+| Name | needs Eric. Candidates: `lexeme`, `lexicon-domus`, `domus-lexeme`. Check each against existing repos first |
+| One line | The master of the Latin lexeme system: plain-cloned into other repos, never forked apart. |
+| Visibility | public (custos already is); no personal data in it |
+| Template | plain, or the `repo_template_prima` skill's template if the guide says so [unknown] |
+| Seed files | whatever leg 1 returns, plus `docs/latin-lexemes.txt` and `docs/latin-workflow-v2.md` copied from custos as witness copies |
+| Clone rule | clones track the master; local additions go in a marked `local/` folder so the master can be re-pulled without conflict |
+| Drift check | one script that diffs a clone against the master and lists differences (the "differences recorded" rule for returning carbonites) |
+
+## Leg 3: build dove (GitHub Copilot)
+
+- kind: build
+- Mission: Copilot builds the repo from the filled request, including the entrance page.
+- Expected leaf: the repo with a `domus` entrance page published (GitHub Pages).
+
+### Entrance page brief: "latin lexeme, new home, a type of domus" [proposed]
+
+- One static page (`index.html`), no build step, readable on a phone.
+- Reads as a **house**: a threshold ("limen"), then rooms. Rooms = the lexeme system's parts: the words (reference sheet), how to call them (workflow), how to add a word (the wiki dove path), and where clones live.
+- A single image at the top: a doorway with a lit window and a dove on the lintel, so the home and the dove mission are visibly one family. Eric can supply an image; otherwise Copilot makes a simple SVG.
+- A **gateway** box (published pages are gateways [stated 2026-11-30]): the visitor types or pastes a candidate word or note (generous cap, about 50,000 characters), the page formats it into the lexeme-note shape, and the visitor submits it as an issue at the maw repo. The page stores nothing itself.
+- A line that says the word list is a master and copies should be cloned, not edited in place.
+
+## Dove 0 (the first test): wiki dove [proposed]
+
+While leg 1 waits on Eric's file, send a small **wiki** dove right now as the
+proving run: write one lexeme development page for *columba* (the dove
+itself) using a Wikipedia source, in the custos lexeme-note shape. It needs
+nothing from Eric but a yes, returns one file, and tests the evaluate-and-branch
+step end to end. Likely branch: olive.
+
+## Needs Eric
+
+1. The repo plan file (attach or paste) for leg 1.
+2. Yes or no to the wiki dove (dove 0) as the proving run.
+3. Which branch names stay (see `../../branches.md`).
+4. A name for the new repo. Navigo creates no repo without Eric's confirmation.
