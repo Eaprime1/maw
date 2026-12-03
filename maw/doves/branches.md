@@ -1,10 +1,12 @@
-# branches and groves
+# branches (sprigs) and groves
+
+Eric's wording [stated 2026-12-03]: what a returning bird carries is a **sprig**, not a branch. Sprigs are per person: a myrtle sprig from Eric is his; someone else's myrtle sprig is theirs. Below, "branch type" and "sprig type" mean the same list.
 
 Carbonite Timestamp: 202612030415 (system stamp, UTC)
 State: 1/3 PLANK / WORK · Chain of Custody: OPEN
 All type names below are [proposed] except olive, myrtle, mustard and mandelbrot, which Eric named [stated]. Eric decides which stay.
 
-When a dove's leaf is evaluated (`README.md`), Eric gives it a **branch type**:
+When a dove's leaf is evaluated (`README.md`), the working conversation proposes and Eric decides its **sprig type**:
 what kind of growth it turned out to be. The type says how the leaf should be
 treated next, not how good it is.
 

@@ -1,0 +1,78 @@
+# the flock: birds, markers and the roost
+
+Carbonite Timestamp: 202612030525 (system stamp, UTC)
+State: 1/3 PLANK / WORK · Chain of Custody: OPEN
+Tags: [stated] Eric · [proposed] Navigo · [unknown]
+Everything here grows from Eric's note of 2026-12-03; nothing is ruled.
+
+## Birds
+
+Different birds do different jobs and have different temperaments (never
+"angry": temperament is how a bird flies, not a threat). A flight sheet names
+its bird in the `dove kind` field.
+
+| Bird | Job | Temperament [proposed] | Status |
+| --- | --- | --- | --- |
+| **dove** [stated] | carries one finished thing home; the test mission bird | steady, returns | first flight briefed |
+| **crow** [stated] | simple one-shot gather: asks for the content that fills its seed | quick, curious, takes what is offered | not flown |
+| **raven** [stated] | full wiki page development from a seed it brings | patient, thorough, long memory | not flown |
+| **woodstock** [stated, "possibly"] | Eric's tracker: "where is Woodstock" finds the other birds and where they are | small, always somewhere unexpected | idea |
+
+The crow and raven can work as a pair: the crow gathers content into a seed,
+the raven develops the seed into a page [proposed from Eric's note]. The
+older **fetch / fill / build / wiki** kinds in `README.md` are *jobs*; a bird
+is who flies them. Any bird can be given any job, but each bird has a home job.
+
+Neither crow nor raven has a wiki development page of its own yet [stated].
+The first raven flight should write the raven's page, and the first crow
+flight the crow's.
+
+## Markers (historical marks) [stated, details proposed]
+
+```text
+worker conversation ──bird + leaf──▶ Eric                 Eric accepts   → bird marker (🕊 dove) for Eric
+Eric ──bird + sprig (myrtle = complete)──▶ worker         worker accepts → sprig marker for the worker
+worker accepting the sprig ──releases the bird──▶ the roost
+```
+
+- A **bird marker** records that someone accepted that bird with that leaf.
+- A **sprig marker** records that someone accepted a sprig of that type.
+- Markers accumulate. They sit in a ledger, `roost/markers.md`, one line each: stamp, who, bird or sprig, flight.
+- A sprig belongs to its giver: Eric's myrtle is his myrtle, another contributor's is theirs. The working conversation that did the wiki development proposes which sprig type goes back on the leaf (`branches.md`); Eric's own returning sprig is myrtle for "complete".
+- Open [unknown]: does Eric's myrtle replace the working conversation's proposed sprig on the leaf, or ride beside it? Navigo's lean: beside it, so both are kept.
+
+If the probatio and sigillum words from Eric's seed document are later ruled,
+accepting a bird maps naturally to a **probatio** (the check) and releasing it
+with a sprig to a **sigillum** (the seal). Not assumed yet.
+
+## The roost [proposed]
+
+The doves' home. One file per bird in `roost/`, named by bird and stamp
+(`dove-202612030415.md`). Minimum a bird records [stated]: where it went.
+It can grow:
+
+```text
+bird:        dove
+flights:     one line per flight: stamp | mission | where it flew | leaf | sprig
+experience:  a count of flights, plus notes on what it got good at (grows)
+temperament: how it flies
+```
+
+The first bird is created when the first dove returns, not before.
+
+## Eric as the ad hoc server [stated]
+
+While no automated system carries birds between conversations, Eric carries
+them: he attaches or pastes the leaf, and he is the one who accepts and
+returns. That role gets its own character so it can be documented and grown
+[stated]. Name candidates, Latin, checked only against a shallow custos clone
+[unknown beyond that]: **nuntius** (messenger), **tabellarius** (letter
+carrier). Eric chooses, or names it differently.
+
+## Aethereal [stated question]
+
+The project spelling for the Heart of Aces copies is "aethereal". Eric
+asked about a shorter form. The Latin word is **aether** (adjective
+*aetherius*), so "aether" is the short form and is real Latin, not just a
+shortening [proposed]. His rule stays: the origin remains at the source, the
+download is a carbonite, the attachment is the aethereal copy.

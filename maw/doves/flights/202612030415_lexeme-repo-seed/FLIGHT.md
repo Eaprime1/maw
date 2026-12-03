@@ -32,7 +32,7 @@ Draft request values [proposed]; Eric overrides any of them:
 
 | Field | Draft |
 | --- | --- |
-| Name | needs Eric. Candidates: `lexeme`, `lexicon-domus`, `domus-lexeme`. Check each against existing repos first |
+| Name | needs Eric. His document offers `verba`, `glossarium`, `vocabularium`; Navigo's earlier `lexeme`, `lexicon-domus`, `domus-lexeme`. Check each against existing repos first |
 | One line | The master of the Latin lexeme system: plain-cloned into other repos, never forked apart. |
 | Visibility | public (custos already is); no personal data in it |
 | Template | plain, or the `repo_template_prima` skill's template if the guide says so [unknown] |
@@ -53,6 +53,16 @@ Draft request values [proposed]; Eric overrides any of them:
 - A single image at the top: a doorway with a lit window and a dove on the lintel, so the home and the dove mission are visibly one family. Eric can supply an image; otherwise Copilot makes a simple SVG.
 - A **gateway** box (published pages are gateways [stated 2026-11-30]): the visitor types or pastes a candidate word or note (generous cap, about 50,000 characters), the page formats it into the lexeme-note shape, and the visitor submits it as an issue at the maw repo. The page stores nothing itself.
 - A line that says the word list is a master and copies should be cloned, not edited in place.
+
+## Source note: Probatio et Sigillum
+
+Eric attached a seed document (Probatio et Sigillum: The Sealed Package Flow,
+2 Dec 2026) as an aethereal copy; the origin stays at its source. It supplies
+repo-name candidates, a Copilot instructions draft, and a first mission for the
+new repo: a terminal quick reference (`lex`) read straight from a master word
+file, in four PRs [observed]. That is a natural leg 4 after the repo exists
+(a **build** dove, or a raven). The seal words are Eric's to rule, so nothing
+here depends on them yet.
 
 ## Dove 0 (the first test): wiki dove [proposed]
 

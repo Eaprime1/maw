@@ -8,7 +8,8 @@ A **dove** is a mission small enough to run inside one conversation (or two
 short hops) and to return with **one usable thing**. The image is the ark's
 dove: it goes out, and what matters is what it carries back (a leaf).
 
-Doves are a *test mission type* [stated]. They are meant to be cheap to send,
+Doves are the first of a **flock**: other birds do other jobs (crow, raven,
+woodstock; see `flock.md`). Doves are a *test mission type* [stated]. They are meant to be cheap to send,
 easy to judge, and safe to lose. If a dove does not return, that is recorded
 and nothing else is harmed.
 
@@ -28,7 +29,7 @@ and nothing else is harmed.
 ## The flight [proposed]
 
 ```text
-brief → launch → fly → return (leaf) → evaluate → branch (type) → grove
+brief → launch → fly → return (leaf) → evaluate → accept → sprig → release → roost
 ```
 
 | Step | What happens | Who |
@@ -38,8 +39,10 @@ brief → launch → fly → return (leaf) → evaluate → branch (type) → gr
 | fly | The dove does the one thing | the dove |
 | return | The leaf is pasted, attached or committed | the dove or Eric |
 | evaluate | Run the check below | Navigo proposes, Eric decides |
-| branch | Give the evaluated leaf a tree-branch type (`branches.md`) | Eric decides |
-| grove | When enough branches of one type stand together, a grove appears (`branches.md`) | emerges; Eric names it |
+| accept | The receiver accepts the bird and gets its marker (`flock.md`) | Eric |
+| sprig | The bird goes back carrying a sprig: the type the leaf earned (`branches.md`) | the working conversation proposes, Eric decides |
+| release | The sender accepts the sprig and gets its marker; the bird is released to the roost and logs the flight (`flock.md`) | the sender |
+| grove | When enough sprigs of one type stand together, a grove appears (`branches.md`) | emerges; Eric names it |
 
 ### Evaluation check (all five are yes/no, plus a note)
 
@@ -64,6 +67,11 @@ checked against chain of custody before use (see `branches.md`, vocabulary).
 | build | Turn a filled brief into a working thing | a repo created by Copilot from the request |
 | wiki | Write a development page for a term, grounded in a citable source (Wikipedia preferred) | a lexeme note in the `atelier/lexemes/` shape used by custos |
 
+Eric's refinement [stated 2026-12-03]: the **wiki** job splits between two
+birds, a **crow** (simple one-shot gather: asks for content to fill a seed)
+and a **raven** (develops a full wiki page from a seed it brings). See
+`flock.md`.
+
 The **wiki** dove reuses the lexeme-note shape that custos already runs
 (`atelier/lexemes/README.md` in `Eaprime1/custos`): source, what the source
 says, what it could mean here, open questions, sense check. Same shape, so
@@ -75,7 +83,9 @@ shape read in custos at 202612030415].
 ```text
 maw/doves/
   README.md              this file
-  branches.md            branch types, groves, vocabulary candidates
+  flock.md               birds, markers, the roost, the ad hoc server
+  branches.md            sprig types, groves, vocabulary candidates
+  roost/                 one record per bird (created with the first bird)
   templates/flight-sheet.md
   flights/<prima-clock>_<slug>/FLIGHT.md    one folder per mission
 ```
