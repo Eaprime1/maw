@@ -85,6 +85,7 @@ maw/doves/
   flock.md               birds, markers, the roost, the ad hoc server
   branches.md            sprig types, groves, vocabulary candidates
   roost/                 one record per bird (PSITTACUS-001 so far)
+  PENDING.md             open questions waiting for Eric
   columba/               the MAW pack for the Columba Primoris packet
   templates/flight-sheet.md
   flights/<prima-clock>_<slug>/FLIGHT.md    one folder per mission

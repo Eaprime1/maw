@@ -46,6 +46,8 @@ Draft request values [proposed]; Eric overrides any of them:
 - Mission: Copilot builds the repo from the filled request, including the entrance page.
 - Expected leaf: the repo with a `domus` entrance page published (GitHub Pages).
 
+A working **draft** of this page is in `domus-draft/index.html` (static, no external files, phone-safe). It is a starting point for Copilot, which may replace it.
+
 ### Entrance page brief: "latin lexeme, new home, a type of domus" [proposed]
 
 - One static page (`index.html`), no build step, readable on a phone.
