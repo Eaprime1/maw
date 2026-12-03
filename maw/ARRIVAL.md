@@ -1,7 +1,7 @@
 # ARRIVAL — how content enters the Maw
 
 Carbonite Timestamp: 202609230814  
-State: 1/3 PLANK / WORK  
+State: 1/3 PLANCK / WORK  
 Chain of Custody: OPEN
 
 The mechanics are already written in `PRIMAL_COSMOLOGY.md`, `events/` and the
@@ -66,9 +66,9 @@ A cluster that must move as one body (transcript + references + core files)
 is wrapped before flush: list its members in the arrival record under
 **Testa Membrane** (`charge_tank_mechanics.md`).
 
-### 5. Advance — plank progression
+### 5. Advance — planck progression
 
-| Plank | Meaning here |
+| Planck | Meaning here |
 | --- | --- |
 | 1/3 WORK | Arrived and recorded. Source intact, routed |
 | 2/3 STRUCTURE | Components fractured and named against particles / events |
@@ -117,7 +117,7 @@ Copy into `maw/working/<prima-clock>_<slug>/ARRIVAL.md`:
 # <slug>
 
 Carbonite Timestamp: <prima-clock>  
-State: 1/3 PLANK / WORK  
+State: 1/3 PLANCK / WORK  
 Chain of Custody: OPEN
 
 - **Arrived from:** <where it came from — repo, Drive folder, chat, device>
