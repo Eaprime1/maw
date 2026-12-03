@@ -4,7 +4,11 @@ Eric's wording [stated 2026-12-03]: what a returning bird carries is a **sprig**
 
 Carbonite Timestamp: 202612030415 (system stamp, UTC)
 State: 1/3 PLANK / WORK · Chain of Custody: OPEN
-All type names below are [proposed] except olive, myrtle, mustard and mandelbrot, which Eric named [stated]. Eric decides which stay.
+The list below is **open**, not fixed [stated 2026-12-03]: Eric's four names (olive, myrtle, mustard, mandelbrot) were examples, and this makes room for anyone to develop more. Navigo's extra names are [proposed] and are also just starting slots.
+
+Two kinds of sprig:
+- **real trees** (olive, myrtle, mustard, laurel, acacia, willow, fig, bramble): drawn from the plant, so each can lean on a citable source (a wiki dove's job).
+- **project-made** (mandelbrot): our creation, not a tree anywhere but here. Nobody has created its sprig yet, so it cannot be chosen until someone develops it (a raven's job). Others can be made the same way.
 
 When a dove's leaf is evaluated (`README.md`), the working conversation proposes and Eric decides its **sprig type**:
 what kind of growth it turned out to be. The type says how the leaf should be
