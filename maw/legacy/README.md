@@ -11,6 +11,20 @@ system and its exchange are ready to take them.
 Direction from eaprime1, session 202612030245 Pacific: the legacy system
 needs our exchange system, so the Maw holds what is bound for it.
 
+## Not a routing pool
+
+`legacy/` is an out-of-band store. It is not one of the pools in
+`../ARRIVAL.md` (`working/`, `sacred_pools/`, `mobius_rings/`, `feeds/`), and
+the arrival routine and `prima.yaml` do not list it yet. Registering it there
+is eaprime1's decision; until then each container carries its own
+`ARRIVAL.md`, and the check is the same one the routine uses:
+
+```bash
+for d in maw/legacy/holding/*/; do
+  [ -f "${d}ARRIVAL.md" ] || echo "missing: ${d}ARRIVAL.md"
+done
+```
+
 ## The holding tank
 
 A holding tank is a **portable container**: one folder that can be lifted and
