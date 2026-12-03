@@ -53,3 +53,13 @@ to:          1/3 PLANCK / legacy holding (maw of legacy)
 by:          eaprime1, Claude
 note:        retired Renovata v2 plan carbonized: master picked, one carbonite, nothing deleted; suit and Planck are eaprime1's
 ```
+
+```yaml
+prima_clock: 202612031159
+event:       fracture
+item:        seeds/202612031159_renovata-toolset.md
+from:        legacy/holding/202612031045_renovata-plan-v2
+to:          1/3 PLANCK / seed (penumbra sacred seed type)
+by:          eaprime1, Claude
+note:        Renovata tools do not exist yet; seed written from the plan at eaprime1's request (PR #7 review); source untouched
+```
