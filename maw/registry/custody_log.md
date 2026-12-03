@@ -32,6 +32,16 @@ by:          eaprime1, Copilot
 note:        founding Maw docs; recorded retroactively at 202609230702
 ```
 
+```yaml
+prima_clock: 202612031035
+event:       arrive
+item:        maw/working/202612031035_columba-primoris-packet/
+from:        ChatGPT Atelier (Columba Primoris packet, SUB-COLUMBA-000-PENUMBRA, proposed and unsealed)
+to:          1/3 PLANK / WORK
+by:          eaprime1 (carried), Navigo (recorded)
+note:        ten files received as uploads, kept unedited under received/. radix-sources/ named in the packet README did not arrive. Drive and conversation links in the packet are pending an owner decision before merge.
+```
+
 ### Legacy exception — the founding docs
 
 The founding docs arrived before this routine existed, so they have no
