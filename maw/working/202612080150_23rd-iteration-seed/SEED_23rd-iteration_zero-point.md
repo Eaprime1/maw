@@ -18,8 +18,8 @@ difference here and keep it; nothing is deleted.
 
 ## Built from
 
-eaprime1's words, two messages: 202612080047 and the follow-up just after
-01:48 PT the same night. Navigo (Claude) arranged them into this layout and
+eaprime1's words, three messages: 202612080047, the follow-up just after
+01:48 PT the same night, and 202612080204. Navigo (Claude) arranged them into this layout and
 added nothing but structure and one spelling note. Short quotes are his words
 as written. One personal line from the first message is left out on purpose.
 
@@ -27,8 +27,8 @@ as written. One personal line from the first message is left out on purpose.
 
 | Layer | What it is | His words / state |
 | --- | --- | --- |
-| **Dirt** | 21st Iteration, Blackjack | "21st Iteration blackjack is becoming the dirt" |
-| **Roots** | 22nd Iteration penumbra | worked on "over the last day or so"; "as work on 22nd Iteration penumbra we can push things forward to a type seed" |
+| **Dirt** | 21st Iteration, Blackjack | "21st Iteration blackjack is becoming the dirt"; moving to past perspective (202612080204) |
+| **Roots** | 22nd Iteration penumbra | worked on "over the last day or so"; "as work on 22nd Iteration penumbra we can push things forward to a type seed"; the desaturation and other processes getting ready for guests (202612080204) |
 | **Trunk** | a paused conversation | "I have just paused a conversation where that happens to relate to tree trunk" |
 | **Buds** | cedar chest seeds | "the cedar chest seeds layer in well as buds"; were going to penumbra, but "penumbra doesn't need more seeds" |
 | **Branches** | exchange, both ways | "branches do both.. incoming and outgoing": watershed (branching in), roots branching out, placental concepts, lungs: "exchange system" |
@@ -81,11 +81,13 @@ in, look at it together "to see what's missing".
 
 ### Dirt: 21st Iteration, Blackjack
 
-_empty_
+eaprime1, 202612080204: "the 21st Iteration blackjack moving to past
+perspective. becoming like the dirt."
 
 ### Roots: 22nd Iteration penumbra
 
-_empty_
+eaprime1, 202612080204: "22nd Iteration penumbra the desaturation and other
+processes getting ready for guests."
 
 ### Trunk: the paused conversation
 
