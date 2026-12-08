@@ -10,8 +10,8 @@ Chain of Custody: OPEN
 | Role | Where | Holds |
 | --- | --- | --- |
 | **Master** | this file, branch `23rd-iteration-seed` in `eaprime1/maw` | the content |
-| Carbonite | Linear, team QRU (see ARRIVAL.md for the key) | a pointer back here, no content |
-| Carbonite | Jira, project NEXUS (see ARRIVAL.md for the key) | a pointer back here, no content |
+| Carbonite | Linear, QRU-41 | a pointer back here, no content |
+| Carbonite | Jira, NEXUS-33 | a pointer back here, no content |
 
 Content goes here first. If anything is written into a carbonite, record the
 difference here and keep it; nothing is deleted.

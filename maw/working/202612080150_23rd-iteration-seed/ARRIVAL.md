@@ -17,8 +17,8 @@ Chain of Custody: OPEN
 
 ## Carbonite pointers
 
-- Linear: _pending_
-- Jira: _pending_
+- Linear: QRU-41
+- Jira: NEXUS-33 (primalshadow.atlassian.net)
 
 ## Testa Membrane
 
