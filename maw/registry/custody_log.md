@@ -32,6 +32,36 @@ by:          eaprime1, Copilot
 note:        founding Maw docs; recorded retroactively at 202609230702
 ```
 
+```yaml
+prima_clock: 202612031035
+event:       arrive
+item:        maw/working/202612031035_columba-primoris-packet/
+from:        ChatGPT Atelier (Columba Primoris packet, SUB-COLUMBA-000-PENUMBRA, proposed and unsealed)
+to:          1/3 PLANK / WORK
+by:          eaprime1 (carried), Navigo (recorded)
+note:        ten files received as uploads, kept unedited under received/. radix-sources/ named in the packet README did not arrive. Drive and conversation links in the packet are pending an owner decision before merge.
+```
+
+```yaml
+prima_clock: 202612091130
+event:       redact
+item:        maw/working/202612031035_columba-primoris-packet/received/ (3 files)
+from:        itself
+to:          1/3 PLANK / WORK
+by:          eaprime1 (ruled option a), Navigo (made the edit)
+note:        two Drive links, one conversation link and one conversation id replaced with visible markers because the repo is public. Originals stay in the carrier's pack. Earlier commits on the PR branch still hold the original text.
+```
+
+```yaml
+prima_clock: 202612091135
+event:       seal
+item:        PR #6 as a package: maw/doves/, the Columba packet arrival and its redactions
+from:        1/3 PLANK / WORK
+to:          1/3 PLANK / WORK (no plank change)
+by:          eaprime1 (owner; asked in the thread, "please seal and merge pr 6 when ready", 202612091134 UTC), Navigo (recorded)
+note:        seals the PR package for merge only. The Columba Primoris submission stays Proposed / Unsealed and nothing is submitted to custos. "sigillum" as a word is a draft from Probatio et Sigillum, not yet ruled; this entry records the owner's seal in plain terms. Tier proposed 5; the pending questions in maw/doves/PENDING.md stay open.
+```
+
 ### Legacy exception — the founding docs
 
 The founding docs arrived before this routine existed, so they have no

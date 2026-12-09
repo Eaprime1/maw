@@ -1,0 +1,50 @@
+schema_version: "0.1"
+submission_id: SUB-COLUMBA-000-PENUMBRA
+status: proposed
+seal: unsealed
+state: perched
+carrier:
+  id: COLUMBA-000
+  name: Columba Primoris
+  archetype: Columba Tabellaria
+  generation: 0
+  founding_instance: true
+inception:
+  prima_clock: "202612022201"
+  iteration: 22
+  perspective: Penumbra
+  conversation_id: navigo_chatgpt-columba-202612022201
+  source_chat_id: "[removed: private conversation id; kept in Eric's pack]"
+  atelier: ChatGPT
+  inherited_source_origin: Radix
+home:
+  repository: Eaprime1/maw
+  loft_path: null
+  first_arrival: pending
+architectural_review:
+  repository: Eaprime1/custos
+  status: pending
+mission:
+  id: COLUMBA-000-FLIGHT-000
+  type: genesis_homecoming
+  transport: human_assisted
+  role_badge: "🕊️"
+  authorization: pending
+  departure: pending
+  departed_at: null
+payload:
+  proposed_files: [columba-primoris.md, primoris-feather.md, columba-seed.yaml]
+  preserve_originals: true
+  final_inventory: null
+inheritance:
+  seed: Pandora-Columba
+  unique_attribute: Primoris-Feather
+  deposit_at_home: true
+  deposit_status: pending
+witness:
+  tracker: Woodstock
+  proposed_waypoint: myrtle-gnb
+  arrival_status: unwitnessed
+  arrived_at: null
+  arrival_receipt: null
+  evidence: null
