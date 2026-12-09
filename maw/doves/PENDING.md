@@ -9,7 +9,7 @@ Eric is resting [stated 202612030419 Pacific]. Everything below is left open, no
 | # | Question | Where it matters | Navigo's lean |
 | --- | --- | --- | --- |
 | 1 | Is the **dove** a bird (PR #6) or a badge on a hand-carry mission (the Columba packet)? | `README.md`, `flock.md`, `columba/reconciliation.md` | badge; birds keep their own names |
-| 2 | Do the **Drive and conversation links** in the received packet stay, now the repo is public? | `maw/working/202612031035_columba-primoris-packet/received/` | remove before merge, keep the originals in Eric's pack |
+| 2 | ~~Drive and conversation links in the received packet~~ **Answered 2026-12-09: option (a), stripped from this copy.** New question: the PR branch's earlier commits still hold the original text. Squash-merge and delete the branch, rewrite the branch history, or accept it? | `maw/working/202612031035_columba-primoris-packet/received/` | squash-merge and delete the branch; rewrite only if the Drive files are shared by link |
 | 3 | ~~Is `myrtle-gnb` Eric's icon?~~ **Answered 2026-12-09:** use **gνb** (Greek nu, no "&"). Still open: what do g and b stand for? | `flock.md`, `columba/` | Eric's words |
 | 4 | Which file is **PSITTACUS-001** bound to? | `roost/psittacus-001.md` | the lexeme repo seed document |
 | 5 | Does Eric's myrtle **replace** the proposed sprig on a leaf, or ride beside it? | `flock.md` | beside it |

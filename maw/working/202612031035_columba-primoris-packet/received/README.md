@@ -5,7 +5,7 @@
 
 Columba Primoris is the first proposed carrier in the Columba Tabellaria lineage. It takes form in the ChatGPT Atelier, carries architectural inheritance from Radix, and is intended to arrive at MAW for the first time. Custos is the destination for architectural review.
 
-Project conversation ID — `navigo_chatgpt-columba-202612022201` (proposed). Source — [Create Conversation Opening](chatgpt-conversation://6b11077c-e8bc-83e8-b135-ea29e0553e63).
+Project conversation ID — `navigo_chatgpt-columba-202612022201` (proposed). Source — Create Conversation Opening [link removed: private ChatGPT conversation; kept in Eric's pack].
 
 - [Conversation opening and perspective](conversation-opening.md)
 - [Custos submission charter](custos-submission-charter.md)

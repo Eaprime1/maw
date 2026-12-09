@@ -4,7 +4,7 @@
 
 ## Ad_Hoc Server archaeology
 
-The project account places the ad-hoc server idea early in its history. The May 2026 archive is recovered evidence of its existence. Keep inception, earliest recovered witness, reemergence and operational instantiation as distinct historical coordinates. Columba's reemergence in Iteration 22 is documented by the source conversation. Operational instantiation awaits evidence. Search variants include `adhoc`, `ad-hoc`, `ad hoc` and `ad_hoc`. [Eric as ad_hoc.txt](https://drive.google.com/file/d/1iLxLhJC8Bzyzp8NcTD9MIFNguEI-d2Sy/view) · [First Breath of the Network That Remembers](https://drive.google.com/file/d/1EOnMx3Hao5hqcbGKUt2CQpckUIvK-kx_/view)
+The project account places the ad-hoc server idea early in its history. The May 2026 archive is recovered evidence of its existence. Keep inception, earliest recovered witness, reemergence and operational instantiation as distinct historical coordinates. Columba's reemergence in Iteration 22 is documented by the source conversation. Operational instantiation awaits evidence. Search variants include `adhoc`, `ad-hoc`, `ad hoc` and `ad_hoc`. Eric as ad_hoc.txt [link removed: private Drive file; kept in Eric\'s pack] · First Breath of the Network That Remembers [link removed: private Drive file; kept in Eric\'s pack]
 
 ## Gemini Notebook Radix — architectural inheritance
 

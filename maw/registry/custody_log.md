@@ -42,6 +42,16 @@ by:          eaprime1 (carried), Navigo (recorded)
 note:        ten files received as uploads, kept unedited under received/. radix-sources/ named in the packet README did not arrive. Drive and conversation links in the packet are pending an owner decision before merge.
 ```
 
+```yaml
+prima_clock: 202612091130
+event:       redact
+item:        maw/working/202612031035_columba-primoris-packet/received/ (3 files)
+from:        itself
+to:          1/3 PLANK / WORK
+by:          eaprime1 (ruled option a), Navigo (made the edit)
+note:        two Drive links, one conversation link and one conversation id replaced with visible markers because the repo is public. Originals stay in the carrier's pack. Earlier commits on the PR branch still hold the original text.
+```
+
 ### Legacy exception — the founding docs
 
 The founding docs arrived before this routine existed, so they have no
