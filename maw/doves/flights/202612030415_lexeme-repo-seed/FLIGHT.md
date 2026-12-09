@@ -32,7 +32,7 @@ Draft request values [proposed]; Eric overrides any of them:
 
 | Field | Draft |
 | --- | --- |
-| Name | **left to Copilot** [stated 2026-12-03]: it names and creates the repo during the build, and Eric adapts it if that does not work. `verba`, `glossarium` and `vocabularium` are names for the *seed document*, not the repo title |
+| Name | **left to Copilot** [stated 2026-12-03]: it names and creates the repo during the build, and Eric adapts it if that does not work. `verba`, `glossarium` and `vocabularium` are names for the *seed document*, not the repo title. Eric approved **verbum** on 2026-12-09 [stated]; Navigo reads it as the seed document's word, so the repo name is still Copilot's unless Eric says otherwise |
 | One line | The master of the Latin lexeme system: plain-cloned into other repos, never forked apart. |
 | Visibility | public (custos already is); no personal data in it |
 | Template | plain, or the `repo_template_prima` skill's template if the guide says so [unknown] |
@@ -46,7 +46,7 @@ Draft request values [proposed]; Eric overrides any of them:
 - Mission: Copilot builds the repo from the filled request, including the entrance page.
 - Expected leaf: the repo with a `domus` entrance page published (GitHub Pages).
 
-A working **draft** of this page is in `domus-draft/index.html` (static, no external files, phone-safe). It is a starting point for Copilot, which may replace it.
+A working **draft** of this page is in `domus-draft/index.html` (static, no external files, phone-safe). It is a starting point for Copilot, which may replace it. Approved by Eric as that starting point on 2026-12-09 [stated].
 
 ### Entrance page brief: "latin lexeme, new home, a type of domus" [proposed]
 
@@ -73,6 +73,8 @@ file, in four PRs [observed]. That is a natural leg 4 after the repo exists
 here depends on them yet.
 
 ## Dove 0 (the first test): wiki dove [proposed]
+
+**On hold** [stated 2026-12-09]: Eric noted to hold this until the content has reached custos. Nothing here is sent until he says.
 
 While leg 1 waits on Eric's file, send a small **wiki** dove right now as the
 proving run: write one lexeme development page for *columba* (the dove

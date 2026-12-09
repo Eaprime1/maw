@@ -55,7 +55,7 @@ worker accepting the sprig ──releases the bird──▶ the roost
 - A **sprig marker** records that someone accepted a sprig of that type.
 - Markers accumulate. They sit in a ledger, `roost/markers.md`, one line each: stamp, who, bird or sprig, flight.
 - A sprig belongs to its giver: Eric's myrtle is his myrtle, another contributor's is theirs. The working conversation that did the wiki development proposes which sprig type goes back on the leaf (`branches.md`); Eric's own returning sprig is myrtle for "complete".
-- Icon [stated]: one sprig icon covers every sprig type. Eric's own is the myrtle sprig, marked "g & b" (meaning of g and b [unknown], to confirm); the "&" itself carries many uses, so it is kept as a sign, not defined here.
+- Icon [stated]: one sprig icon covers every sprig type. Eric's own is the myrtle sprig, marked **gνb**: g, the Greek letter nu, b [stated 2026-12-09: the "&" already has many jobs, so the mark drops it and uses the Greek nu instead]. What g and b stand for is still [unknown]. The packet's `myrtle-gnb` is the same mark in plain letters and stays as received.
 - Open [unknown]: does Eric's myrtle replace the working conversation's proposed sprig on the leaf, or ride beside it? Navigo's lean: beside it, so both are kept.
 
 If the probatio and sigillum words from Eric's seed document are later ruled,
