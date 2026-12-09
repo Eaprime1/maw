@@ -86,7 +86,7 @@ case "$mode" in
   witness)  echo "$witness" ;;
   unit)     echo "$unit" ;;
   stardate) echo "$stardate" ;;
-  key)      echo "${witness}${us}-${src}-$(printf '%04d' "$seq")" ;;
+  key)      echo "${witness}${us}-${src}-$(printf '%04d' "$((10#$seq))")" ;;
   all)
     echo "utc:       $(date -u -d "@$secs" +%Y-%m-%dT%H:%M:%S).${ms}Z"
     echo "witness:   ∰ ${witness}"

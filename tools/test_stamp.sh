@@ -25,6 +25,9 @@ check "cycle 3 begins"             "22.c3.001.0000"            "$(s --at 2028-11
 check "witness is 17 digits"       "20261203104713123"         "$(s --at 2026-12-03T10:47:13.123456Z --witness)"
 check "turn key is 20 digits + tag" "20261203104713123456-nav1-0007" "$(s --at 2026-12-03T10:47:13.123456Z --key nav1 7)"
 
+check "counter with leading zero is decimal" "20261203104713123456-nav1-0008" "$(s --at 2026-12-03T10:47:13.123456Z --key nav1 08)"
+check "counter 000009"             "20261203104713123456-nav1-0009" "$(s --at 2026-12-03T10:47:13.123456Z --key nav1 000009)"
+
 if s --at 2026-11-21T23:59:59Z --stardate >/dev/null 2>&1; then
   echo "FAIL before-epoch instant should be refused"; fail=1
 else

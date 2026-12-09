@@ -16,7 +16,7 @@ confirmed.
 
 | Stamp | Form | Example | Status |
 | --- | --- | --- | --- |
-| Witness | `∰ YYYYMMDDHHMMSSmmm`, 17 digits, UTC | `∰ 20261203104713123` | [stated] existing hodie format (`scripts/footer_witness.py`) |
+| Witness | `∰ YYYYMMDDHHMMSSmmm`, 17 digits, UTC | `∰ 20261203104713123` | [stated] existing hodie format (defined in the hodie repo's `scripts/footer_witness.py`, which is not part of this repo) |
 | Turn key | witness + 3 digits of microseconds + `-{source}-{counter}` | `20261203104713123456-nav1-0007` | [proposed] |
 | Centesimal unit | `floor(seconds into the UTC day / 86400 × 10000)`, `0000`–`9999`, 8.64 s each | `4494` | [proposed] display only |
 | Stardate | `{iteration}.c{cycle}.{day of cycle, 3 digits}.{unit}` plus optional `/ {sector}` | `22.c1.012.4494` | [stated] fields, cycle tag kept |
@@ -82,7 +82,7 @@ by:           eaprime1
 
 | Claim | Source | Status |
 | --- | --- | --- |
-| 17-digit UTC witness stamp | hodie `scripts/footer_witness.py` | verified in code |
+| 17-digit UTC witness stamp | `scripts/footer_witness.py` in the hodie repo (outside this repo; read there on 2026-11-22, not included here) | verified in hodie only; `stamp.sh` produces the same 17 digits but nothing in this repo validates them |
 | 10,000 centesimal units per day, 8.64 s each | hodie code and the chronomantic spec; arithmetic checked | verified |
 | 13 × 28-day lunations plus a Nullus day | `stardate-protocols-and-chronomantic-briefing.md` (radix notebook) | [unverified], adopted by Eric's rulings above |
 | Sector meanings, Iteration advances by Structured Collapse | same document | [unverified] |
