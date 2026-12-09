@@ -72,7 +72,7 @@
     <pre id="out" hidden></pre>
     <button id="copy" type="button" hidden>Copy the note</button>
     <a class="btn" id="submit" href="https://github.com/Eaprime1/maw/issues/new" target="_blank" rel="noopener" hidden>Submit at the Maw</a>
-    <p class="note">The note is long, so it is copied to your clipboard; paste it into the issue that opens.</p>
+    <p class="note" id="note-help" hidden>The note is long: click <strong>Copy the note</strong> first, then paste it into the issue that opens.</p>
   </section>
 </main>
 <script>
@@ -92,7 +92,7 @@
       "\nfound-in: [unknown]\n\n## What the source says\n\n" + (body.value.trim() || "[unknown]") +
       "\n\n## What it could do here\n\n[proposed: to be written]\n\n## Open questions\n\n- [unknown]\n\n## Sense check\n\n- Does this answer what was asked?\n- Would a stranger follow it?\n- Did I invent history? (any claim has an anchor or is marked proposal)\n";
     $("out").textContent = note;
-    ["out", "copy", "submit"].forEach(function (id) { $(id).hidden = false; });
+    ["out", "copy", "submit", "note-help"].forEach(function (id) { $(id).hidden = false; });
   });
   $("copy").addEventListener("click", function () {
     var txt = $("out").textContent;
