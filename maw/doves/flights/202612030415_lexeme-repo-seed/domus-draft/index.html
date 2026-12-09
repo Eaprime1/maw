@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="la">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Domus Lexemorum</title>
+<style>
+  :root { --bg:#f6f1e7; --ink:#2b2620; --muted:#6b6358; --door:#7a4b2a; --glow:#f4c95d; --card:#fffaf0; --line:#d9cfbd; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16130f; --ink:#efe6d4; --muted:#a59b88; --door:#a8693a; --glow:#f4c95d; --card:#201b15; --line:#3a3228; }
+  }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width:44rem; margin:0 auto; padding:1.5rem 16px 3rem; }
+  h1 { font-size:1.9rem; margin:.4rem 0 0; text-align:center; }
+  .sub { text-align:center; color:var(--muted); margin:.2rem 0 1.2rem; font-style:italic; }
+  svg { display:block; margin:0 auto; width:min(100%,320px); height:auto; }
+  .rooms { display:grid; gap:12px; margin:1.5rem 0; }
+  .room { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .room h2 { font-size:1.05rem; margin:0 0 .2rem; }
+  .room p { margin:0; color:var(--muted); font-size:.95rem; }
+  label { display:block; font-weight:bold; margin:.8rem 0 .2rem; }
+  textarea, input[type=text] { width:100%; overflow-wrap:anywhere; box-sizing:border-box; font:inherit; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:8px; }
+  textarea { min-height:9rem; }
+  button, a.btn { font:inherit; background:var(--door); color:#fff; border:0; border-radius:8px; padding:8px 14px; margin:8px 8px 0 0; cursor:pointer; text-decoration:none; display:inline-block; }
+  .count { color:var(--muted); font-size:.85rem; }
+  pre { white-space:pre-wrap; overflow-wrap:anywhere; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px; }
+  .note { color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 320 300" role="img" aria-label="A doorway with a lit window and a dove on the lintel">
+    <rect x="30" y="90" width="260" height="200" rx="4" fill="none" stroke="var(--line)" stroke-width="3"/>
+    <path d="M20 95 L160 20 L300 95 Z" fill="var(--card)" stroke="var(--line)" stroke-width="3"/>
+    <rect x="125" y="160" width="70" height="130" rx="34" fill="var(--door)"/>
+    <circle cx="183" cy="228" r="4" fill="var(--glow)"/>
+    <rect x="55" y="140" width="48" height="52" rx="4" fill="var(--glow)" opacity=".9"/>
+    <path d="M79 140v52M55 166h48" stroke="var(--door)" stroke-width="3"/>
+    <rect x="218" y="140" width="48" height="52" rx="4" fill="none" stroke="var(--line)" stroke-width="3"/>
+    <!-- dove on the lintel -->
+    <g transform="translate(142,118)" fill="var(--ink)">
+      <ellipse cx="18" cy="16" rx="16" ry="9"/>
+      <circle cx="33" cy="8" r="6"/>
+      <path d="M38 7l7 2-7 2z" fill="var(--glow)"/>
+      <path d="M8 14q-8-14 6-18q-2 10 6 14z"/>
+      <path d="M2 17l-10 4 12 1z"/>
+    </g>
+  </svg>
+
+  <h1>Domus Lexemorum</h1>
+  <p class="sub">the home of the Latin lexeme master · clone it, do not fork it apart</p>
+
+  <section class="rooms">
+    <div class="room"><h2>Limen · the threshold</h2><p>What this house is: one master word list, plain-copied into other repositories so it never drifts. Creative additions go in a marked local folder, not into the copy.</p></div>
+    <div class="room"><h2>Verba · the words</h2><p>The reference sheet: each word, its Latin sense, its job, and whether it is classical or a project coinage.</p></div>
+    <div class="room"><h2>Usus · how to call them</h2><p>The workflow: how a word is spoken to a contributor, and what each word asks them to do.</p></div>
+    <div class="room"><h2>Novum · adding a word</h2><p>Bring a word with a citable source. A raven develops the page, a crow gathers its content.</p></div>
+    <div class="room"><h2>Lares · where the clones live</h2><p>A list of repositories that hold a plain copy, and the drift check that compares each to the master.</p></div>
+  </section>
+
+  <section class="room" aria-labelledby="gw">
+    <h2 id="gw">Porta · the gateway</h2>
+    <p>Type or paste a word and what you know of it. The page shapes it into a lexeme note. It stores nothing; you carry the note to the Maw yourself.</p>
+    <label for="term">Word or term</label>
+    <input type="text" id="term" maxlength="200" placeholder="columba">
+    <label for="src">Source (a citable page, Wikipedia preferred)</label>
+    <input type="text" id="src" maxlength="500" placeholder="https://en.wikipedia.org/wiki/...">
+    <label for="body">What the source says, and what it could mean here</label>
+    <textarea id="body" placeholder="Paste or type (up to 50,000 characters)"></textarea>
+    <div class="count"><span id="n">0</span> / 50,000</div>
+    <button id="make" type="button">Shape the note</button>
+    <pre id="out" hidden></pre>
+    <button id="copy" type="button" hidden>Copy the note</button>
+    <a class="btn" id="submit" href="https://github.com/Eaprime1/maw/issues/new" target="_blank" rel="noopener" hidden>Submit at the Maw</a>
+    <p class="note" id="note-help" hidden>The note is long: click <strong>Copy the note</strong> first, then paste it into the issue that opens.</p>
+  </section>
+</main>
+<script>
+(function () {
+  var MAX = 50000;
+  var $ = function (id) { return document.getElementById(id); };
+  var body = $("body");
+  body.addEventListener("input", function () {
+    if (body.value.length > MAX) body.value = body.value.slice(0, MAX);
+    $("n").textContent = body.value.length;
+  });
+  $("make").addEventListener("click", function () {
+    var t = $("term").value.trim();
+    if (!t) { $("term").focus(); return; }
+    var stamp = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, "");
+    var note = "# " + t + "\n\nprima-clock: " + stamp + " (UTC)\nsource: " + ($("src").value.trim() || "[unknown]") +
+      "\nfound-in: [unknown]\n\n## What the source says\n\n" + (body.value.trim() || "[unknown]") +
+      "\n\n## What it could do here\n\n[proposed: to be written]\n\n## Open questions\n\n- [unknown]\n\n## Sense check\n\n- Does this answer what was asked?\n- Would a stranger follow it?\n- Did I invent history? (any claim has an anchor or is marked proposal)\n";
+    $("out").textContent = note;
+    ["out", "copy", "submit", "note-help"].forEach(function (id) { $(id).hidden = false; });
+  });
+  $("copy").addEventListener("click", function () {
+    var txt = $("out").textContent;
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(function () {});
+  });
+})();
+</script>
+</body>
+</html>
