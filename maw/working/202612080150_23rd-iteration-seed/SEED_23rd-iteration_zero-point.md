@@ -19,8 +19,9 @@ difference here and keep it; nothing is deleted.
 ## Built from
 
 eaprime1's words, three messages: 202612080047, the follow-up just after
-01:48 PT the same night, and 202612080204. Navigo (Claude) arranged them into this layout and
-added nothing but structure and one spelling note. Short quotes are his words
+01:48 PT the same night, and 202612080204. Navigo (Claude) arranged them into this layout. Navigo's own additions are the
+structure, one spelling note, and the marked navigo notes at the end of this
+file (tree biology and river networks), which are not his. Short quotes are his words
 as written. One personal line from the first message is left out on purpose.
 
 ## The tree, as he mapped it
