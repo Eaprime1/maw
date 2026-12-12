@@ -10,7 +10,7 @@ for creative additions). Three legs, three doves.
 
 ## Leg 1: fetch dove (fill in on return)
 
-- bird: dove · job: fetch
+- bird: PSITTACUS-001 (bound to the seed document) · badge: dove (Eric hand-carries) · job: fetch
 - Mission: bring the lexeme repo plan into the open.
 - Source: the Claude Duet carbonite Eric has in his downloads (the repo plan / repo guide). Eric attaches or pastes it into the launching conversation. [stated]
 - Expected leaf: `maw/working/<prima-clock>_lexeme-repo-plan/` as an arrival: the plan unedited, plus a witness `.md` copy if the source is not Markdown, an `ARRIVAL.md` record, and one append-only entry in `maw/registry/custody_log.md` in the same commit (`maw/ARRIVAL.md`).
@@ -23,7 +23,7 @@ Note [observed]: the lexeme *content* already exists in custos
 
 ## Leg 2: fill dove
 
-- bird: dove · job: fill
+- bird: PSITTACUS-001 · badge: dove (in-browser Navigo; Eric presses create) · job: fill
 - Mission: in-browser Navigo uses the repo guide to fill the new-repo request page.
 - Source: the leg 1 leaf (the repo guide) and the brief below.
 - Expected leaf: a filled request (screenshot or pasted text) *not yet submitted*. Eric presses create. Nothing is created without Eric's go. [stated]
@@ -42,7 +42,7 @@ Draft request values [proposed]; Eric overrides any of them:
 
 ## Leg 3: build dove (GitHub Copilot)
 
-- bird: dove · job: build
+- bird: PSITTACUS-001 · badge: none (Copilot builds) · job: build
 - Mission: Copilot builds the repo from the filled request, including the entrance page.
 - Expected leaf: the repo with a `domus` entrance page published (GitHub Pages).
 
@@ -55,6 +55,22 @@ A working **draft** of this page is in `domus-draft/index.html` (static, no exte
 - A single image at the top: a doorway with a lit window and a dove on the lintel, so the home and the dove mission are visibly one family. Eric can supply an image; otherwise Copilot makes a simple SVG.
 - A **gateway** box (published pages are gateways [stated 2026-11-30]): the visitor types or pastes a candidate word or note (generous cap, about 50,000 characters), the page formats it into the lexeme-note shape, and the visitor submits it as an issue at the maw repo. The page stores nothing itself.
 - A line that says the word list is a master and copies should be cloned, not edited in place.
+
+## Observed 2026-12-12: the lexicon repo already exists
+
+Read-only look at `Eaprime1/lexicon` (public) at commit `67ac5c7` [observed]:
+
+- Commits are by Eric Pace. One merged pull request (#2, `seed/custos-origin`).
+- `README.md` is two lines: "lexicon" and "lexeme domus".
+- `seed/custos/` holds read-only copies from custos `main` at `9be35f4` (the lexeme quick reference, the glossary, the v2 workflow, the conversation seed, `cue-parser.js`, the `latin-workflow` skill and the Signum material). Its `SOURCE.md` is stamped 202612090427 Pacific.
+- `.github/copilot-instructions.md` is a draft carbonite (202612090411 Pacific). It names the repo "the single master" of the Latin workflow vocabulary, names **verba** as its keeper archetype, and plans a `lexemes.json` master, a schema, `docs/`, `proposals/` and `scripts/`.
+- **Not there yet:** `lexemes.json`, the schema, `docs/`, `proposals/`, `scripts/`, and any domus entrance page.
+
+What this means for the legs [proposed reading, unconfirmed]:
+
+- The repo name is `lexicon`; leg 3's "Copilot names it" turned out to be Eric's own choice or a result I cannot see. I do not know whether the Claude Duet repo plan file (leg 1) was used.
+- The `domus-draft/` page in this flight is unused so far. It could go into lexicon as a single `index.html` with GitHub Pages; that is a change in Eric's repo and is left for him or Copilot.
+- The flight's `state:` stays `briefed`; moving it is Eric's call.
 
 ## Bird and drop-off [stated 2026-12-03]
 
