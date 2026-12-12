@@ -62,6 +62,16 @@ by:          eaprime1 (owner; asked in the thread, "please seal and merge pr 6 w
 note:        seals the PR package for merge only. The Columba Primoris submission stays Proposed / Unsealed and nothing is submitted to custos. "sigillum" as a word is a draft from Probatio et Sigillum, not yet ruled; this entry records the owner's seal in plain terms. Tier proposed 5; the pending questions in maw/doves/PENDING.md stay open.
 ```
 
+```yaml
+prima_clock: 202612120825
+event:       arrive
+item:        maw/working/202612120025_taylinor-location-ledger/ (ARRIVAL.md, ledger.md, markers.md)
+from:        Drive portaque/now (Gemini notebook pass, 2026-12-11) via Navigo
+to:          1/3 PLANK / WORK (working)
+by:          Navigo (wrote the ledger on Eric's ask, 202612120004 PT)
+note:        Navigo-written ledger and marker report only; the 25 Drive files stay in Drive until Eric rules on the open questions in markers.md. Personal and account details left out because the repo is public. Draft PR, not sealed.
+```
+
 ### Legacy exception — the founding docs
 
 The founding docs arrived before this routine existed, so they have no
