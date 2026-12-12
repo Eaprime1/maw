@@ -62,6 +62,26 @@ by:          eaprime1 (owner; asked in the thread, "please seal and merge pr 6 w
 note:        seals the PR package for merge only. The Columba Primoris submission stays Proposed / Unsealed and nothing is submitted to custos. "sigillum" as a word is a draft from Probatio et Sigillum, not yet ruled; this entry records the owner's seal in plain terms. Tier proposed 5; the pending questions in maw/doves/PENDING.md stay open.
 ```
 
+```yaml
+prima_clock: 202610172135
+event:       arrive
+item:        maw/working/202610172135_origin-shadow-seed/
+from:        device primehaven, old eaprime1/radix clones (~/radix, ~/mandelbrot/repo/radix), via ~/primehaven/vetting/radix/
+to:          1/3 PLANK / WORK, pool working
+by:          eaprime1, nav1 (Claude)
+note:        radix seed material needing upgrade; 7 source files + 1 witness copy. First carried in PR #3; recorded here with the clean restart at 202612111745.
+```
+
+```yaml
+prima_clock: 202612111745
+event:       redact
+item:        maw/working/202610172135_origin-shadow-seed/
+from:        public arrival (PR #3, closed for a clean restart)
+to:          1/3 PLANK / WORK (no plank change)
+by:          eaprime1 (chose the clean restart), nav1 (Claude, made the edit)
+note:        the NotebookLM page-save held account details and no notes; ORIGIN - NotebookLM.carbonite.md stands in for it. The txt Works Cited Drive link and a session link are withheld. Masters kept in private custody. Nothing deleted.
+```
+
 ### Legacy exception — the founding docs
 
 The founding docs arrived before this routine existed, so they have no
