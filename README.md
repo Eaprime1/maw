@@ -15,6 +15,7 @@ Carbonite state: 1/3 PLANK / WORK · Chain of Custody: OPEN
 | [`maw/ARRIVAL.md`](maw/ARRIVAL.md) | **Bringing content in**: the arrival routine and record template |
 | [`maw/registry/custody_log.md`](maw/registry/custody_log.md) | Chain of custody for everything that has entered |
 | [`maw/particles/particle_table.md`](maw/particles/particle_table.md) | The particle table |
+| [`maw/doves/README.md`](maw/doves/README.md) | Dove missions: small test missions, the flock, the roost, and what is still open |
 
 ## Place in the constellation
 
