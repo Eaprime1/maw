@@ -74,12 +74,12 @@ note:        radix seed material needing upgrade; 7 source files + 1 witness cop
 
 ```yaml
 prima_clock: 202612111745
-event:       carbonize
-item:        maw/working/202610172135_origin-shadow-seed/ORIGIN - NotebookLM.html, txt_Building Radix Repo Seed Document.txt
+event:       redact
+item:        maw/working/202610172135_origin-shadow-seed/
 from:        public arrival (PR #3, closed for a clean restart)
-to:          masters in private custody; carbonites in this repo
+to:          1/3 PLANK / WORK (no plank change)
 by:          eaprime1 (chose the clean restart), nav1 (Claude, made the edit)
-note:        the page-save held account details and no notes; a carbonite stands in for it. The txt Drive link is withheld. Nothing deleted.
+note:        the NotebookLM page-save held account details and no notes; ORIGIN - NotebookLM.carbonite.md stands in for it. The txt Works Cited Drive link and a session link are withheld. Masters kept in private custody. Nothing deleted.
 ```
 
 ### Legacy exception — the founding docs

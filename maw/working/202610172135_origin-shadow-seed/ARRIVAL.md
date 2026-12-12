@@ -17,7 +17,7 @@ Chain of Custody: OPEN
   - `gemini-code-1777862614897.json`: Gemini code output
   - `Gemini_Generated_Image_nfwawynfwawynfwa.png`: Gemini image, 2816x1536
   - `README-was-overwritten-by-this-image.png`: arrived named `README.md` (a PNG saved over the README by mistake). Renamed so it opens as an image; content unedited.
-- **Redaction (202612111745):** the txt Works Cited link to a private Drive doc is withheld; unredacted master kept privately.
+- **Redaction (202612111745, 202612120140):** in the txt Works Cited, the link to a private Drive doc and a private session link are withheld; unredacted master kept privately.
 - **Pool:** working
 - **One-line signal:** Radix seed material, "shadow of origin": good, but needs upgrading before it can go to radix.
 
