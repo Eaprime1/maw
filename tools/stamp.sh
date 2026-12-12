@@ -29,7 +29,7 @@ while [ $# -gt 0 ]; do
     --key) mode="key"; [ $# -ge 3 ] || die "--key needs SOURCE and COUNTER"; src="$2"; seq="$3"; shift 2 ;;
     --at) [ $# -ge 2 ] || die "--at needs an instant"; at="$2"; shift ;;
     --sector) [ $# -ge 2 ] || die "--sector needs a value"; sector="$2"; shift ;;
-    -h|--help) sed -n '2,13p' "$0"; exit 0 ;;
+    -h|--help) sed -n '2,12p' "$0"; exit 0 ;;
     *) die "unknown option: $1" ;;
   esac
   shift
