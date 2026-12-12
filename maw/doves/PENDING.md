@@ -8,7 +8,7 @@ Eric is resting [stated 202612030419 Pacific]. Everything below is left open, no
 
 | # | Question | Where it matters | Navigo's lean |
 | --- | --- | --- | --- |
-| 1 | Is the **dove** a bird (PR #6) or a badge on a hand-carry mission (the Columba packet)? | `README.md`, `flock.md`, `columba/reconciliation.md` | badge; birds keep their own names |
+| 1 | Is the **dove** a bird (PR #6) or a badge on a hand-carry mission (the Columba packet)? **Overnight 2026-12-12: drafted as a badge**, in its own commit; drop that commit to undo. | `README.md`, `flock.md`, `columba/reconciliation.md` | badge; birds keep their own names |
 | 2 | ~~Drive and conversation links in the received packet~~ **Answered 2026-12-09: option (a), stripped from this copy.** New question: the PR branch's earlier commits still hold the original text. Squash-merge and delete the branch, rewrite the branch history, or accept it? | `maw/working/202612031035_columba-primoris-packet/received/` | squash-merge and delete the branch; rewrite only if the Drive files are shared by link |
 | 3 | ~~Is `myrtle-gnb` Eric's icon?~~ **Answered 2026-12-09:** use **gνb** (Greek nu, no "&"). Still open: what do g and b stand for? | `flock.md`, `columba/` | Eric's words |
 | 4 | Which file is **PSITTACUS-001** bound to? New candidate 2026-12-12: lexicon's seed (`seed/custos/`) or its `.github/copilot-instructions.md` | `roost/psittacus-001.md` | the lexeme repo seed document; Eric names the file |

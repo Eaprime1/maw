@@ -2,7 +2,8 @@
 
 prima-clock: YYYYMMDDHHMM
 state: briefed | launched | returned | lost
-bird: dove | crow | raven | woodstock | other
+bird: psittacus | crow | raven | woodstock | other (the carrier; see roost/)
+badge: dove (hand-carry mission) | none
 job: fetch | fill | build | wiki
 leg: <1 of N>
 
