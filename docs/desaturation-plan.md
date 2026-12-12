@@ -75,8 +75,8 @@ A guest sees every open PR, draft or not.
 | #11 Origin seed, clean restart | See H2 | Two PNGs (~18 MB) return to git | Merge, but ask whether previews plus a Drive link are better than 18 MB in git |
 | #10 23rd Iteration seed | A seed | None found | Merge on Eric's yes |
 | #7 Renovata v2 into legacy | Retired plan | None found | Merge on Eric's yes |
-| #8 PLANK to PLANCK | Spelling fix | Touches 15 files, so it conflicts with every other open PR | Merge first, then rebase the others [proposed] |
-| #9 Stamp tool | Script and spec | Script untested on a guest machine | Merge on Eric's yes |
+| #8 PLANK to PLANCK | Spelling fix | Touches 15 files, including the custody log, so it is likely to conflict with the other open PRs | Merge first, then rebase the others [proposed] |
+| #9 Stamp tool | Script, spec and a test script | None found; not run by me [unknown] | Merge on Eric's yes |
 
 [proposed] merge order: #8, #9, #7, #10, #13, #11. Hold #12.
 
