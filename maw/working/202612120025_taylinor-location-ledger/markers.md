@@ -29,7 +29,11 @@ Proposed marker form, open to change: `[marker · 22nd · <word>]` at first use 
 
 ## 3. Open for Eric
 
-1. Replacement (keep the v2 wording) or markers (restore the words, tag them)?
-2. One name for the Tree: consequence-recognition, awareness of consequences, or the original word as a marker?
+1. ~~Replacement or markers?~~ **Markers** (Eric, 202612120058 PT).
+2. One name for the Tree. Eric's own words in the source conversation (2026-01-14) say the Tree "mirrors the moment when an entity realizes the consequences"; that session summed it up as "awareness of consequences". "consequence-recognition" is the notebook's coinage. The marked copies use "awareness of consequences" with `knowledge` as the marker, until Eric says otherwise.
 3. The herbicide reading of "Talinor": keep in lore, or drop?
 4. Etching codes: adopt the v2 format as a draft, or wait for the original spec?
+
+## 4. Marker pass (202612120100)
+
+Done on the four lore files (origin seed v2, integration plan v2, opening narrative, QLL consolidation), as new marked copies; the notebook's v2 files are untouched. `sin`, `knowledge` and `Elder_board` now read as Eric's own January 2026 corrections with the old word marked beside them (for example `[marker · 202601 · sin]`). The pass also showed those three swaps were Eric's corrections first, not the notebook's. Questions 3 and 4 are flagged `[HOLD]` in the copies. The marked copies stay out of this public repo for now. The spec files held for the QR batch get their marker pass in that batch.
