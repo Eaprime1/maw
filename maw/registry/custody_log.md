@@ -62,6 +62,16 @@ by:          eaprime1 (owner; asked in the thread, "please seal and merge pr 6 w
 note:        seals the PR package for merge only. The Columba Primoris submission stays Proposed / Unsealed and nothing is submitted to custos. "sigillum" as a word is a draft from Probatio et Sigillum, not yet ruled; this entry records the owner's seal in plain terms. Tier proposed 5; the pending questions in maw/doves/PENDING.md stay open.
 ```
 
+```yaml
+prima_clock: 202612120812
+event:       arrive
+item:        maw/working/202612120812_jira-nexus-kan-custody/
+from:        Jira primalshadow.atlassian.net, projects NEXUS and KAN (read-only export via the Atlassian connector)
+to:          1/3 PLANK / WORK
+by:          eaprime1 (asked, 2026-12-12 08:10 UTC), Navigo (exported and recorded)
+note:        NEXUS 33 issues and KAN 22 issues as markdown plus JSON, counts checked against Jira. One home network prefix redacted at export; attachments by name only. iteration-index.md is a proposed 21st/22nd/23rd sort, not ruled.
+```
+
 ### Legacy exception — the founding docs
 
 The founding docs arrived before this routine existed, so they have no
