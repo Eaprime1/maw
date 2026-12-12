@@ -55,7 +55,7 @@ Totals on the sheet: 5 approved, 8 pending, 7 needs change, 13 retire, 1 defer.
 
 ## 3. Seek list (Quaerenda)
 
-Q1 talinor-character-metrics.json · Q2 talinor-windstride-consolidated-profile.json · Q3 talinor-gap-analysis.json · Q4 talinor-enhanced-profile.json · Q5 sdwg-final-steps-and-talinor-profile-development.md · Q6 full Content Pack (#1 is a stub).
+Q1 talinor-character-metrics.json · Q2 talinor-windstride-consolidated-profile.json · Q3 talinor-gap-analysis.json · Q4 talinor-enhanced-profile.json · Q5 sdwg-final-steps-and-talinor-profile-development.md · Q6 full Content Pack (#1 is a stub). · Q7 Eric's original etching-code and sparkle-tracking spec (the notebook's format is not used; Eric, 202612121114 PT).
 
 ## 4. Readiness gates — two readings
 
