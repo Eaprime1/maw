@@ -15,7 +15,7 @@ prima_clock: YYYYMMDDHHMM
 event:       arrive | route | fracture | advance | flush | leave | pinnacle | correction
 item:        <arrival folder, e.g. working/202609230702_example>
 from:        <source, or prior pool for a route>
-to:          <pool or plank reached>
+to:          <pool or planck reached>
 by:          <who — e.g. eaprime1, nav1>
 note:        <one line>
 ```
@@ -40,6 +40,16 @@ from:        ChatGPT Atelier (Columba Primoris packet, SUB-COLUMBA-000-PENUMBRA,
 to:          1/3 PLANK / WORK
 by:          eaprime1 (carried), Navigo (recorded)
 note:        ten files received as uploads, kept unedited under received/. radix-sources/ named in the packet README did not arrive. Drive and conversation links in the packet are pending an owner decision before merge.
+```
+
+```yaml
+prima_clock: 202612031135
+event:       correction
+item:        spelling of "PLANK" in maw/ docs and in the entry above
+from:        PLANK (misspelling, long-running)
+to:          PLANCK
+by:          eaprime1, nav1
+note:        spelling corrected to Planck (Eric, 202612031135 UTC); earlier entries stay as written
 ```
 
 ```yaml

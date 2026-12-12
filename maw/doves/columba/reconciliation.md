@@ -1,7 +1,7 @@
 # reconciliation: the packet and PR #6
 
 Carbonite Timestamp: 202612031035 (UTC)
-State: 1/3 PLANK / WORK · Chain of Custody: OPEN
+State: 1/3 PLANCK / WORK · Chain of Custody: OPEN
 All of this is [proposed] unless marked. Eric rules.
 
 ## 1. Where the words meet

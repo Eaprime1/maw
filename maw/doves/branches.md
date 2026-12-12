@@ -3,7 +3,7 @@
 Eric's wording [stated 2026-12-03]: what a returning bird carries is a **sprig**, not a branch. Sprigs are per person: a myrtle sprig from Eric is his; someone else's myrtle sprig is theirs. Below, "branch type" and "sprig type" mean the same list.
 
 Carbonite Timestamp: 202612030415 (system stamp, UTC)
-State: 1/3 PLANK / WORK · Chain of Custody: OPEN
+State: 1/3 PLANCK / WORK · Chain of Custody: OPEN
 The list below is **open**, not fixed [stated 2026-12-03]: Eric's four names (olive, myrtle, mustard, mandelbrot) were examples, and this makes room for anyone to develop more. Navigo's extra names are [proposed] and are also just starting slots.
 
 Two kinds of sprig:

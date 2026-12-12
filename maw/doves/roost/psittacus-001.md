@@ -1,7 +1,7 @@
 # PSITTACUS-001 🦜
 
 Carbonite Timestamp: 202612031146 (UTC; Eric's local 202612030346)
-State: 1/3 PLANK / WORK · Chain of Custody: OPEN
+State: 1/3 PLANCK / WORK · Chain of Custody: OPEN
 Tags: [stated] Eric · [proposed] Navigo · [unknown]
 
 bird:        psittacus (parrot; Latin *psittacus*, the project's name is Eric's to change)
