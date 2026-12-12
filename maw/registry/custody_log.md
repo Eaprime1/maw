@@ -62,6 +62,16 @@ by:          eaprime1 (owner; asked in the thread, "please seal and merge pr 6 w
 note:        seals the PR package for merge only. The Columba Primoris submission stays Proposed / Unsealed and nothing is submitted to custos. "sigillum" as a word is a draft from Probatio et Sigillum, not yet ruled; this entry records the owner's seal in plain terms. Tier proposed 5; the pending questions in maw/doves/PENDING.md stay open.
 ```
 
+```yaml
+prima_clock: 202612121116
+event:       arrive
+item:        maw/working/202612121116_wishing-well/
+from:        project files (design draft 202612082219, Pacific)
+to:          1/3 PLANK / WORK
+by:          eaprime1 (picked the maw branch, noted as public, 2026-12-12), Navigo (carried)
+note:        wishing-well seed intake design, public carbonite. Drive folder inventory left out of this copy. For testing with Eric's own seeds only while the repo is public.
+```
+
 ### Legacy exception — the founding docs
 
 The founding docs arrived before this routine existed, so they have no
