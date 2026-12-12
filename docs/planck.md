@@ -79,3 +79,20 @@ What is useful [proposed]: the homing-sprig idea. A small coded marker left in e
 - **Project files:** the stardate briefing (doc ID `STARDATE-PLANK-AWD-001`; the ID is kept and "now spelled Planck" noted), `idle-explorer-protocol.md`, the Chronomantic spec ("Plank Fraction"), the seed, the portal JSON, `prima-draft/prima.yaml`.
 - **custos** (115 files, 130+ hits; hodie 13 files; nullus 1 file. Counted 2026-12-03 with a full grep; an earlier "about 40" was a truncated count): `world/suit-and-plank.md` is the home of the ladder there, the Linear label group is named "Plank", and the shadow-well and `incoming/pre-nullus/` hold dated records. This is another repo and another system. Renaming it is a separate, owner-ruled change. The custos "Adding a lexeme" checklist (step 7, the grep across repos) is the guide.
 - **Not scanned:** fleet-commander, armarium, mandelbrot, the Drive folder. The sorted file list and a rename plan are in the project files (`planck/custos-rename-plan.md`).
+
+---
+
+## 8. Open items and working assumptions (2026-12-12)
+
+**Open, waiting on Eric. Nothing below is decided.**
+- Name for the 5th zone (5/3 and up): Primoris, Wild or Margin.
+- Meaning of "6/3 = 2, shadow / wild and douce".
+- Whether 5/3 follows 4/3 as a further step (Eric said it follows, taken as settled) and how 4/3 relates to it.
+- Doc ID `STARDATE-PLANK-AWD-001`: keep with an alias, or rename.
+- custos, hodie, nullus rename: scope (live rules only, or everything), the file `world/suit-and-plank.md`, and `NOTICE.md`. See `planck/custos-rename-plan.md` in the project files.
+
+**Assumptions made, each easy to undo.**
+- The 5th is the enclosed space of a tetrahedron, not a fifth face (square pyramid dropped after Eric's "metaphysical" note).
+- Records stay as written (custody log entries, the Columba packet arrival); only live docs were respelled.
+- The doc ID keeps the old spelling with an alias note in the corrected project-file copies.
+- No changes were made in custos, hodie or nullus.
