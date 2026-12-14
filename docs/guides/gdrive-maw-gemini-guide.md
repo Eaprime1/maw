@@ -131,6 +131,3 @@ process has a home. Do not set up per-process repos unless Eric says so.
 4. Add gateways and tanks for sparklization, pixelization, fractalization.
 5. Add the cradle link.
 6. Report back what was built so the repo can list the location.
-
-Respectfully
-Eric Pace
