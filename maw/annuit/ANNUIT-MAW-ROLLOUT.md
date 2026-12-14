@@ -11,12 +11,12 @@ All locations that hold or will hold THE/UNEXUS material: repos (custos, lexicon
 
 ## The ask (part 1: make your maw)
 
-Make a maw in your location. Every location gets one; it is the intake for special processes. It does not need to be large. The guide is `maw/guides/MAW_BUILD_GUIDE.md` in `Eaprime1/maw`. Smallest version: an entrance, a gateway per process you use, a tank per gateway plus `tank-unassigned`, an append-only custody log, and a README.
+Make a maw in your location. Every location gets one; it is the intake for special processes. It does not need to be large. The guide is `docs/guides/location-maw-build-guide.md` in `Eaprime1/maw` (draft in maw PR #20, not yet merged; for Google Drive also `docs/guides/gdrive-maw-gemini-guide.md`). Smallest version: an entrance, a gateway per process you use, a tank per gateway plus `tank-unassigned`, an append-only custody log, and a pointer to your cradle.
 
 Do:
 - Work on copies. Never edit originals.
 - Log every arrival.
-- Keep private and distress content out (guide section 7).
+- Keep private and distress content out (see the guide's Privacy and sharing section).
 - Adapt the guide to your place, and say what you changed.
 
 Do not:
@@ -24,7 +24,7 @@ Do not:
 - Start a cradle. Maw first, cradle second.
 - Seal, merge or send anything onward because of this message.
 
-When your maw stands, report in one paragraph (guide section 11).
+When your maw stands, report in one paragraph: location type, what you built, the stamp, what you changed from the guide, and the one question your maw leaves open.
 
 ## The ask (part 2: Convergence Call, thesis seeds)
 
@@ -63,6 +63,6 @@ A seed is a thesis. It carries no authority. Eric reads them together and decide
 - Recipient list and delivery route (repo issue, PR, dove, paste into each project)?
 - Does this go as "annuit" (approval) or as a plain call until your seal?
 - Deadline: none proposed. [proposed] open call, reviewed at the next turn.
-- Does the Drive maw (Gemini) get the guide as-is, or a shorter Drive-only extract?
+- PR #20 already has a Drive-specific guide for Gemini; merge #20 before this goes out, so the links resolve.
 
 ∞
