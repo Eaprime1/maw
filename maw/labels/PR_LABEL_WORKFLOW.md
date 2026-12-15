@@ -2,7 +2,7 @@
 
 **Status:** DRAFT proposal for Eric. Nothing in this document is installed. No labels, workflows or
 settings were created on GitHub. Every label below is a proposal until Eric approves it.
-**Stamp:** 202612150540 UTC (revision 2; Eric's inline notes folded in, review findings fixed)
+**Stamp:** 202612150659 UTC (revision 3; Eric's answers folded in)
 **Raised by:** Eric, 2026-12-15 (fielding ideas, not final).
 **Rule of the house:** the maw is sovereign. It reads custos and the lexicon to learn what exists,
 and copies neither.
@@ -48,21 +48,22 @@ in the repo as long as it keeps making sense.
 Colours are by stream so a PR list reads at a glance. Names are working names. Eric's ruling: plain names
 with stream colours; colours can be changed later when that helps.
 
-**Core set for the hand trial (14):** streams A to E below, written in bold. Streams F to H are named so
+**Core set for the hand trial (15):** streams A to E below, written in bold. Streams F to H are named so
 the design leaves room, but they are not part of the first trial.
 
 ### Stream A: stage (exclusive)
 
-Eric's alpha and omega spectrum: *prima*, a spectrum between, *ultima*.
+Eric's ruling: the alpha and omega spectrum is the Planck thirds. `prima` is 1/3, the middle is 2/3, `ultima` is 3/3.
 
-| Label | Meaning | Applied |
-|---|---|---|
-| `prima` | First stage. Pre-flight before leaving draft: get ready, subscribe, witness. Then the first review of the documents. | Opening a PR. A `prima` label already exists in the repo, so this reuses it. |
-| *(between)* | The spectrum between. Not chosen yet. Candidates: the Planck thirds `1/3`, `2/3`, `3/3` (germ, structure forming, ready) as the middle, or a single word. | Later; see stream F and open question 3. |
-| `ultima` | Finishing stage. No new scope. Close loose ends, final review, seal, then Eric's merge word. | By Eric when it is time to finish. Replaces the earlier stage label. |
+| Label | Third | Meaning | Applied |
+|---|---|---|---|
+| `prima` | 1/3 | First stage. Pre-flight before leaving draft: get ready, subscribe, witness. Then the first review of the documents. | Opening a PR. A `prima` label already exists in the repo, so this reuses it. |
+| `underway` (working name) | 2/3 | The middle: the place where stuff is happening. Serious play, existence in progress. | When the PR is past pre-flight and the work is under way. Replaces `prima`. |
+| `ultima` | 3/3 | Finishing stage. No new scope. Close loose ends, final review, seal, then the merge word. | By Eric when it is time to finish. Replaces `underway`. |
 
-For the first trial only `prima` and `ultima` exist, so the middle is just "neither label": use `engaged`
-or `holding` (stream B) to say what is happening.
+The middle's name is open (`underway` is mine, chosen because `in-progress` is already a custos mission label;
+Latin candidates are in section 7). Stream B (activity) is separate: stage says where the PR is in its life,
+activity says what is going on with it right now.
 
 Lexicon check: `prima` and `ultima` are live modifiers in `lexemes.json` (orient only / final stage, no new
 scope, not itself a merge). The label meanings match them, no conflict.
@@ -85,8 +86,8 @@ Eric's chain, one step at a time, moving forward as the PR matures:
 
 | Label | Meaning | In Eric's vector terms |
 |---|---|---|
-| `witness` | The witness is owed or open: the pre-flight list. Set at the start. | The empty vector: the space where something could happen. The monarch seed makes the room. |
-| `witnessed` | Witnessing is done, with its record (below). Set when the PR leaves draft. | The witness turns potential into probability: the quanta can gather. |
+| `witness` | The witness is owed or open: the pre-flight list. Set at the start. Comes off when `witnessed` goes on. | The empty vector: the space where something could happen. The monarch seed makes the room. |
+| `witnessed` | Witnessing is done, with its record (below). Set when the PR leaves draft; `witness` comes off at the same time. | The witness turns potential into probability: the quanta can gather. |
 | `observation` | The observation is being worked on (reviewing the documents and files). | The anti-vector: all the possibilities finding their probabilities. |
 | `observed` | The observation is complete and on record. This is the point where *probatio* can begin. | The turn from anti-vector to vector. |
 
@@ -118,14 +119,21 @@ the owner's final seal there and is not reused for these.
 
 ### Later streams (named, not built)
 
-- **Stream F: Planck thirds.** The standard Planck development steps `1/3`, `2/3`, `3/3` as the middle of
-  stream A. Custos has several label streams already; maw adds the Planck stream to them. The label system
-  has grown past thirds (5/3, 6/3, 7/3), but we start with thirds.
+- **Stream F: Planck beyond thirds.** Stream A already carries the thirds (1/3, 2/3, 3/3). The Planck label
+  system has grown past thirds (5/3, 6/3, 7/3, which is stream G), and custos has several label streams
+  already, so there may be more streams worth borrowing for the maw. A look at the custos streams for this
+  is still to do; we start with thirds.
 - **Stream G: the fifth third.** `probatio` (5/3), `sigillum` (6/3) and `coniunctio` (7/3), as the PR's overall
   soft, final and merge steps. Development happens in the standard Planck model; this stream belongs to the
   5th suit and runs as a separate Planck process, an inversion point, rather like the line between enlisted
-  and officer. The probatio labels would say soft, middle or final (open question 5). The merge-request
-  label of rule 4 lives here.
+  and officer. *Probatio* needs no labels of its own for its level: if possible it checks the stage label.
+  Probatio at `prima`, at `underway` and at `ultima` are three kinds of probatio; they are not all needed,
+  and the one at `ultima` is enough in most cases. The merge-request label of rule 4 lives here.
+- **Stream I: the idle adventurer.** Eric's idea: while `idling` is on a PR, an idle adventure character
+  (the idle explorer) is triggered, and launches again from time to time while the label stays, so an idling
+  PR does not go stale. A schedule that reads only the label state still fits rule 1, but it is a new kind
+  of trigger and needs its own design. Its output should go in one place that is updated (not a new comment
+  each time), so it adds no clutter. See the idle explorer protocol in the project files.
 - **Stream H: destination processes.** Some content will go on to other processes (sparklization,
   gamification, pixelization and others). The files move through those; the whole PR may too. Labels for
   the process a PR is bound for could be set by hand to start. Not needed yet.
@@ -140,7 +148,7 @@ stateDiagram-v2
     ReadyForReview --> Observation: observation label on
     Observation --> Review: observed, then review labels on
     Review --> Review: a kind finishes, review label off, sealed label on
-    Review --> Finishing: all kinds sealed, stage becomes ultima
+    Review --> Finishing: all kinds sealed, stage becomes ultima (3/3)
     Finishing --> Merged: Eric's merge word (no label does this)
     Merged --> [*]
 ```
@@ -205,7 +213,7 @@ GitHub label state machines are common. What the public examples agree on:
 
 - **Prefix or stream, exclusive within it.** Status labels with a shared prefix are standard, for example
   [Nebari's conventions](https://nebari.dev/community/maintainers/github-conventions/).
-  Open question 6 asks whether the maw wants prefixes (Eric has leaned to plain names and stream colours).
+  Eric decided on plain names with stream colours instead of prefixes.
 - **One writer.** One script owns the status labels so the label never contradicts the real state
   ([gc-toolkit PR 805](https://github.com/zookanalytics/gc-toolkit/pull/805)). Here: the Phase 1 reconciler.
   Eric asks whether to use an existing label-manager GitHub app, build our own, or combine them (one module
@@ -249,8 +257,8 @@ maw uses plain English until the owner accepts a word.
 | `idling` | none | `quiescens` (resting) or `otiosus` (at leisure) | proposal only, unconfirmed |
 | `witness`, `witnessed` | none; custos has a `witnessed` label and a witness workflow | none | the maw witness is its own thing, keep the name |
 | `observation`, `observed` | `observatio` is a words-only lexeme (the record) | maybe `observatum` | an earlier draft word from Eric's notes; unconfirmed |
-| spectrum between prima and ultima | none | `media` (suggested by a reviewer bot), or the Planck thirds | open, question 3 |
-| merge-request label | `coniunctio` is the merge call and stays the owner's | a word of need or request, to find | open, question 4 |
+| the middle (2/3) | none | `media` (suggested by a reviewer bot) or another; working name `underway` | Eric: the place where stuff is happening, serious play; name open, question 1 |
+| ready-for-merge label | `coniunctio` is the merge call and stays the owner's | a "ready for" form with *coniunctio*, to find | Eric: "request" blurs with merge, "ready for" is closer; open, question 2 |
 | `<kind>-sealed` | `sigillum` is the custos seal word | none | deliberately not reused |
 
 Latin glosses above are my own reading, not checked with a Latin source. Labels can be renamed later on
@@ -259,30 +267,34 @@ GitHub and PRs keep them, so starting in English costs nothing.
 ## 8. Decided, and open questions
 
 **Decided by Eric (2026-12-15):**
-- Plain names with stream colours.
+- Plain names with stream colours (the prefix question is closed).
 - This lives in the maw (`maw/labels/`), not in the lexicon, for now.
 - Phase 0 first, by hand; checklist boxes ticked by hand, no helper script yet.
 - `holding` always has a known purpose.
 - Review and ethica are separate labels.
 - Post-seal push flags the review (`renovata-review`); it does not remove the seal.
+- Witness chain: `witness` comes off and `witnessed` goes on when the PR leaves draft.
+- Seal document: option (a) with one request comment, and (c) as an opt-in for basic PRs.
+- Stage spectrum: the Planck thirds, `prima` 1/3, a middle 2/3, `ultima` 3/3.
+- Probatio kinds follow the stage label (prima, middle, ultima); the one at `ultima` is usually enough.
+- Label manager: decide at Phase 1 (existing app, our own, or a mix).
+- Origin documents carry the ankh symbol: it marks our system's origin, not necessarily the original.
 
 **Open:**
-1. **Witness chain.** Is the four-step chain (`witness`, `witnessed`, `observation`, `observed`) what you want
-   in place of two stacking labels? Does `witness` come off when `witnessed` goes on?
-2. **Seal document.** Option (a) with one request comment, and (c) as an opt-in for basic PRs. Agreed?
-3. **The spectrum between `prima` and `ultima`.** Planck thirds (`1/3`, `2/3`, `3/3`), or a single word like
-   `media`, or both?
-4. **Merge-request label.** The label applied when everything is green. A name, and a Latin word of need.
-5. **Probatio levels.** Which labels say soft, middle and final, and does the probatio call read them?
-6. **Prefixes.** Confirmed plain names; shall this be closed?
-7. **Label manager.** Existing app, build our own, a mix, or one per stream? Decide at Phase 1.
-8. **Origin of in-PR content.** The suggestion in section 6, or something else?
-9. **Idle-explorer protocol.** "Idling" here follows the clutch wording. Does it need reconciling with the
-   protocol in the project files?
+1. **The middle stage's name** (2/3). `underway` is a working name; Latin candidate `media`. Eric's description:
+   the place where stuff is happening, serious play, existence in progress.
+2. **The ready-for-merge label's name.** "Ready for" is closer than "request". A plain name such as
+   `ready-for-merge`, and a Latin form with *coniunctio*.
+3. **Ankh in practice.** Where does the ankh go: on the first document in a PR that carries the content, in its
+   header or in the custody entry? And my section 6 suggestion (content made in the PR originates in the PR;
+   attached files keep their own origin) is still unanswered on its own.
+4. **The idle adventurer.** Stream I: first as a hand-run idea, and which character to start with? The idle
+   explorer protocol exists in the project files (Liminal Dwell State, Idle Explorers); I read it only in part,
+   so "idling" here follows the clutch wording and may need reconciling with it.
 
 ## 9. Not done
 
 - No labels created, no workflow added, no setting changed. The existing repo labels were not touched.
 - The custos workflows were read, not run.
-- The idle-explorer protocol in the project files was not re-read for this.
+- The idle-explorer protocol in the project files was only skimmed (its opening), not studied.
 - The GitHub Viewed behaviour in section 5 is from memory and was not tested.
