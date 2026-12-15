@@ -2,7 +2,7 @@
 
 **Status:** DRAFT proposal for Eric. Nothing in this document is installed. No labels, workflows or
 settings were created on GitHub. Every label below is a proposal until Eric approves it.
-**Stamp:** 202612150240 UTC
+**Stamp:** 202612150229 UTC
 **Raised by:** Eric, 2026-12-15 (fielding ideas, not final).
 **Rule of the house:** the maw is sovereign. It reads custos and the lexicon to learn what exists,
 and copies neither.
