@@ -17,7 +17,7 @@ ruled by Eric, then entered in `lexemes.json`.
 
 | Item | Where | State |
 |---|---|---|
-| Master vocabulary | `Eaprime1/lexicon` `lexemes.json`, v1.0.0-candidate | 48 entries: 15 actions, 8 names, 8 modifiers, 7 signa, 4 verbs, 3 nods, 2 check-ins, 1 seal phrase, plus `sigillum` |
+| Master vocabulary | `Eaprime1/lexicon` `lexemes.json`, v1.0.0-candidate | 48 entries: 15 actions, 8 names, 8 modifiers, 7 signa, 4 verbs, 3 nods, 2 check-ins, 1 seal phrase (`sigillum` is among the actions) |
 | Road to merge | `lexemes.json` `road` | recensio, ultima recensio, probatio, inspectio, emenda, ultima probatio, coniunctio; owner-only: probatio, ultima probatio, coniunctio |
 | Call form | `notation` | `^^^<trigger> [modifiers] [name]`; triggers: probatio, renovata, sigillum, recensio, observatio |
 | Origin records | lexicon `seed/custos/`, custos `docs/latin-workflow-v2.md` | read-only |
