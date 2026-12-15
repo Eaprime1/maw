@@ -257,8 +257,8 @@ maw uses plain English until the owner accepts a word.
 | `idling` | none | `quiescens` (resting) or `otiosus` (at leisure) | proposal only, unconfirmed |
 | `witness`, `witnessed` | none; custos has a `witnessed` label and a witness workflow | none | the maw witness is its own thing, keep the name |
 | `observation`, `observed` | `observatio` is a words-only lexeme (the record) | maybe `observatum` | an earlier draft word from Eric's notes; unconfirmed |
-| the middle (2/3) | none | `media` (suggested by a reviewer bot) or another; working name `underway` | Eric: the place where stuff is happening, serious play; name open, question 1 |
-| ready-for-merge label | `coniunctio` is the merge call and stays the owner's | a "ready for" form with *coniunctio*, to find | Eric: "request" blurs with merge, "ready for" is closer; open, question 2 |
+| the middle (2/3) | none | `media` (suggested by a reviewer bot) or another; working name `underway` | Eric: the place where stuff is happening, serious play; name `underway` accepted as the working name |
+| ready-for-merge label | `coniunctio` is the merge call and stays the owner's | a "ready for" form with *coniunctio*, to find | Eric: "request" blurs with merge, "ready for" is closer; working name `ready-for-merge` accepted |
 | `<kind>-sealed` | `sigillum` is the custos seal word | none | deliberately not reused |
 
 Latin glosses above are my own reading, not checked with a Latin source. Labels can be renamed later on
@@ -278,19 +278,20 @@ GitHub and PRs keep them, so starting in English costs nothing.
 - Stage spectrum: the Planck thirds, `prima` 1/3, a middle 2/3, `ultima` 3/3.
 - Probatio kinds follow the stage label (prima, middle, ultima); the one at `ultima` is usually enough.
 - Label manager: decide at Phase 1 (existing app, our own, or a mix).
-- Origin documents carry the ankh symbol: it marks our system's origin, not necessarily the original.
+- Origin documents carry the ankh symbol (☥) as the first character of the title, like `☥title`. It marks our
+  system's origin, not necessarily the original.
+- Middle stage working name `underway` works (2/3).
+- Ready-for-merge label: the "ready for" form works; working name `ready-for-merge`.
+- The idle adventurer (stream I) can wait.
 
-**Open:**
-1. **The middle stage's name** (2/3). `underway` is a working name; Latin candidate `media`. Eric's description:
-   the place where stuff is happening, serious play, existence in progress.
-2. **The ready-for-merge label's name.** "Ready for" is closer than "request". A plain name such as
-   `ready-for-merge`, and a Latin form with *coniunctio*.
-3. **Ankh in practice.** Where does the ankh go: on the first document in a PR that carries the content, in its
-   header or in the custody entry? And my section 6 suggestion (content made in the PR originates in the PR;
-   attached files keep their own origin) is still unanswered on its own.
-4. **The idle adventurer.** Stream I: first as a hand-run idea, and which character to start with? The idle
-   explorer protocol exists in the project files (Liminal Dwell State, Idle Explorers); I read it only in part,
-   so "idling" here follows the clutch wording and may need reconciling with it.
+**Still open (small):**
+1. **Latin forms.** Latin words for `underway` (candidate `media`) and for ready-for-merge (a "ready for" form
+   with *coniunctio*) go to the lexicon as proposals together with the other words in section 7.
+2. **In-PR origin.** The section 6 suggestion (content made in the PR originates in the PR; attached files keep
+   their own origin) has no ruling yet. It does not block the hand trial.
+3. **Idle explorer protocol.** To reconcile with "idling" when stream I is designed; not needed now.
+
+Nothing blocks Phase 0.
 
 ## 9. Not done
 
