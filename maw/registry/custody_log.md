@@ -12,13 +12,21 @@ One fenced block per entry:
 
 ```yaml
 prima_clock: YYYYMMDDHHMM
-event:       arrive | route | fracture | advance | flush | leave | pinnacle | correction
+event:       arrive | route | fracture | advance | flush | leave | pinnacle | correction | redact | seal
 item:        <arrival folder, e.g. working/202609230702_example>
 from:        <source, or prior pool for a route>
 to:          <pool or plank reached>
 by:          <who — e.g. eaprime1, nav1>
 note:        <one line>
 ```
+
+Two events were added after the first entries, and both are already in use
+below:
+
+- `redact`: text in an arrival was replaced with visible markers (for example
+  because the repo is public). Originals stay in the carrier's pack.
+- `seal`: the owner's seal of a PR as a package, for merge only. It changes no
+  plank.
 
 ## Entries
 
