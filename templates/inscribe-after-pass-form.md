@@ -1,16 +1,16 @@
 ---
 concept:   Inscribe — After-Pass Form
-date:      2026-12-12
-prime:     ♦️ Diamond (seed) · 2/3 plank
-entity:    Eric (visionary) · navigo (Claude)
+date:      YYYY-MM-DD
+prime:     [current prime state]
+entity:    [contributor handle or name]
 witnessed: false
 ---
+
+<!-- Template: replace every bracketed value and YYYY placeholder when you copy this form. -->
 
 # Inscribe — After-Pass Form
 
 > Each conversation fills this out after a pass and brings the results back to the maw.
-
-**Custody stamp:** `202612120044`
 
 **Public note:** this repository is public. A filled form placed here is public too. Leave out anything private.
 
@@ -22,7 +22,7 @@ At the end of a pass, the conversation calls **inscribe** (the lexeme call for "
 
 ```
 INSCRIBE — AFTER-PASS FORM
-Stamp (YYYYMMDDHHMM):
+Prima-clock (YYYYMMDDHHMM):
 Conversation ID:
 Navigo / platform:
 Iteration · Turn:
@@ -55,6 +55,7 @@ Iteration · Turn:
 
 ## Origin
 
+Template made 202612120044 (♦️ Diamond seed, 2/3 plank). 
 From Eric's note of 20261203: "have each conversation fill out a form about this process we just went through.. bring results" and "take back results, eval, awards, valuation". Name chosen by Eric on 20261212.
 
 ## Still open
