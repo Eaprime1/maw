@@ -73,3 +73,33 @@ git ls-tree -r --name-only f49467b maw/
 ```
 
 Files added to `maw/` after that commit are not part of this arrival.
+
+```yaml
+prima_clock: 202612031045
+event:       arrive
+item:        legacy/holding/202612031045_renovata-plan-v2
+from:        "Drive: RENOVATA_PLAN.md (.md master 1ReuIbzk…; Google Doc carbonite 1fBtZRUl…)"
+to:          1/3 PLANCK / legacy holding (maw of legacy)
+by:          eaprime1, Claude
+note:        "retired Renovata v2 plan carbonized: master picked, one carbonite, nothing deleted; suit and Planck are eaprime1's"
+```
+
+```yaml
+prima_clock: 202612031159
+event:       fracture
+item:        seeds/202612031159_renovata-toolset.md
+from:        legacy/holding/202612031045_renovata-plan-v2
+to:          1/3 PLANCK / seed (penumbra sacred seed type)
+by:          eaprime1, Claude
+note:        "Renovata tools do not exist yet; seed written from the plan at eaprime1's request (PR #7 review); source untouched"
+```
+
+```yaml
+prima_clock: 202612190734
+event:       seal
+item:        "PR #7 as a package: maw/legacy/, the Renovata v2 arrival (202612031045), maw/seeds/ and the renovata-toolset seed (202612031159)"
+from:        1/3 PLANCK / legacy holding (maw of legacy)
+to:          1/3 PLANCK / legacy holding (no plank change)
+by:          "eaprime1 (owner; asked in the project chat, 'unless there are issues 13 and 7 can be sealed .. so they are ready to merge', 202612190728 UTC; said yes to this entry 202612190733 UTC), Navigo (recorded)"
+note:        "seals the PR package for merge only. Adding legacy/ as a pool in prima.yaml and maw/ARRIVAL.md stays eaprime1's call; legacy/README.md marks it out-of-band for now. Seal cue posted on the PR as ^^^sigillum, which triggers nothing yet."
+```
