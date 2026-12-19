@@ -64,7 +64,7 @@ Q1 talinor-character-metrics.json · Q2 talinor-windstride-consolidated-profile.
 | G-01 custody decision for every source | No | Cleared |
 | G-02 living Google Doc per stream | No | In progress |
 | G-03 domus folder in tabbed Docs | No | In progress |
-| G-04 distressed-lexeme pass | No | Cleared (by replacement — see `markers.md`) |
+| G-04 distressed-lexeme pass | No | Cleared (by replacement — superseded, see note) |
 | G-05 owner name and address out of raw logs | No | Cleared |
 | G-06 third-party and family data separated | No | Pending move |
 | G-07 chunk-101 security finding closed | No | Action required (own task) |
@@ -75,4 +75,4 @@ Q1 talinor-character-metrics.json · Q2 talinor-windstride-consolidated-profile.
 | G-12 QR terms queued for batch refactor | No | Cleared |
 | G-13 orphan copies preserved first | No | Cleared |
 
-Navigo's reading: G-04 cannot count as cleared until Eric rules on the replacement question in `markers.md`.
+Navigo's reading (updated 202612190740 PT): the two columns are the 2026-12-11 readings and stay as written. Eric ruled **markers** on 2026-12-12, so the notebook's replacement does not clear G-04. Current state of G-04: lore files done (marked copies, 202612120100, see `markers.md` §4); spec files held for the QR batch get their marker pass in that batch. G-04 is partly cleared until then.
