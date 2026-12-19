@@ -26,6 +26,8 @@ The **Maw** is principium territory: first cause, not just first moment. It mode
 - `sacred_pools/`
 - `mobius_rings/`
 - `feeds/`
+- `legacy/` — the maw of legacy: a holding area for retired documents (out-of-band store, not a routing pool; see `legacy/README.md`)
+- `seeds/` — seeds the Maw makes (see `seeds/README.md`)
 - `charge_tank_mechanics.md`
 
 ## Operational Note
