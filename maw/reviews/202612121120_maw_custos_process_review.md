@@ -135,7 +135,7 @@ Counted today on `main`: 26 lines containing "plank" in 15 files (`README.md`, `
 
 ## 6. Suggested order (all proposals; Eric decides)
 
-1. **Delete the stale PR #3 branch** (`arrival/202610172135-origin-shadow-seed`), then ask GitHub Support to purge `refs/pull/3/head`. Finding 1. **Do not delete `claude/project-thread-0yhdv6` as written on 2026-12-12:** by 2026-12-19 it is the head of open draft PR #17, and deleting it would close that PR. Finding 2 needs another route: move PR #17's commits to a fresh branch cut from current main, repoint the PR, then delete the old branch. Eric's call; I have not touched either branch.
+1. **Delete the stale PR #3 branch** (`arrival/202610172135-origin-shadow-seed`), then ask GitHub Support to purge `refs/pull/3/head`. Finding 1. **Do not delete `claude/project-thread-0yhdv6` as written on 2026-12-12:** by 2026-12-19 it is the head of open draft PR #17, and deleting it would close that PR. Finding 2 needs another route: move PR #17's commits to a fresh branch cut from current main, open a replacement PR that links to #17, then close #17 and delete the old branch (a PR's head branch cannot be changed). The alternative is a history rewrite that keeps the branch name. Eric's call; I have not touched either branch.
 2. **[Done 2026-12-19] Merge PR #8 (Planck)** first. It touches the most files and none of the arrival folders, so it conflicts least, and it makes later PRs use the right spelling.
 3. **[Still open 2026-12-19] Merge PR #9 (stamp tool)** next; it adds files only and gives the one stamp rule.
 4. **Then the arrival PRs one at a time.** On 2026-12-19 only #11 and #12 remain of that list (the rest merged), and both need a rebase on `custody_log.md`. Ask me to do the rebases; they are mechanical.
