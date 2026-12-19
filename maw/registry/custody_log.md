@@ -63,3 +63,13 @@ to:          1/3 PLANCK / seed (penumbra sacred seed type)
 by:          eaprime1, Claude
 note:        "Renovata tools do not exist yet; seed written from the plan at eaprime1's request (PR #7 review); source untouched"
 ```
+
+```yaml
+prima_clock: 202612190734
+event:       seal
+item:        "PR #7 as a package: maw/legacy/, the Renovata v2 arrival (202612031045), maw/seeds/ and the renovata-toolset seed (202612031159)"
+from:        1/3 PLANCK / legacy holding (maw of legacy)
+to:          1/3 PLANCK / legacy holding (no plank change)
+by:          "eaprime1 (owner; asked in the project chat, 'unless there are issues 13 and 7 can be sealed .. so they are ready to merge', 202612190728 UTC; said yes to this entry 202612190733 UTC), Navigo (recorded)"
+note:        "seals the PR package for merge only. Adding legacy/ as a pool in prima.yaml and maw/ARRIVAL.md stays eaprime1's call; legacy/README.md marks it out-of-band for now. Seal cue posted on the PR as ^^^sigillum, which triggers nothing yet."
+```
