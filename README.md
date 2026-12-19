@@ -4,7 +4,7 @@ The **Maw** of THE/UNEXUS: a pool where what enters is transformed. It is
 principium territory: material crosses the waterfall threshold, is fractured
 into component parts, and seeds later Gravitar dynamics.
 
-Carbonite state: 1/3 PLANK / WORK · Chain of Custody: OPEN
+Carbonite state: 1/3 PLANCK / WORK · Chain of Custody: OPEN
 
 ## Start here
 
