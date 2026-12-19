@@ -127,7 +127,7 @@ note:        "seals the PR package for merge only. Adding legacy/ as a pool in p
 ```yaml
 prima_clock: 202612190800
 event:       correction
-item:        spelling of "PLANK" in maw/ live docs (README.md, maw/README.md, maw/ARRIVAL.md, maw/working/README.md, maw/doves/, prima.yaml, docs/planck.md) and in the template line of this log; corrects the entries dated 202605191645, 202612031035, 202612091130 and 202612091135, which carry "PLANK" and stay as written
+item:        spelling of "PLANK" in maw/ live docs (README.md, maw/README.md, maw/ARRIVAL.md, maw/working/README.md, maw/doves/, prima.yaml, docs/planck.md) and in the template line of this log; corrects the entries dated 202605191645, 202612031035, 202612091130, 202612091135, 202612120825 and 202612190734, which carry "PLANK" and stay as written
 from:        PLANK (misspelling, long-running)
 to:          PLANCK
 by:          eaprime1 (asked, project chat 202612030358 UTC), Navigo (recorded)
