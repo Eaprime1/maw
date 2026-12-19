@@ -191,3 +191,13 @@ to:          1/3 PLANCK / WORK (no planck change)
 by:          eaprime1 (chose the clean restart), nav1 (Claude, made the edit)
 note:        the NotebookLM page-save held account details and no notes; ORIGIN - NotebookLM.carbonite.md stands in for it. The txt Works Cited Drive link and a session link are withheld. Masters kept in private custody. Nothing deleted.
 ```
+
+```yaml
+prima_clock: 202612120812
+event:       arrive
+item:        maw/working/202612120812_jira-nexus-kan-custody/
+from:        Jira primalshadow.atlassian.net, projects NEXUS and KAN (read-only export via the Atlassian connector)
+to:          1/3 PLANCK / WORK
+by:          eaprime1 (asked, 2026-12-12 08:10 UTC), Navigo (exported and recorded)
+note:        NEXUS 33 issues and KAN 22 issues as markdown plus JSON, counts checked against Jira. One home network prefix redacted at export; attachments by name only. iteration-index.md is a proposed 21st/22nd/23rd sort, not ruled. Appended at the end of the log when main moved under PR #12 (append only).
+```
