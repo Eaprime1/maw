@@ -49,7 +49,7 @@ What is real [observed]:
 | Intake, second door | `intake/` (THEE, YOD, EMBER) from the prima template. `intake/incoming.md` is empty, `turns/log.md` has one entry from 2026-05-11. Unused. | files |
 | Record | `custody_log.md`: 4 entries on main (`arrive` x2, `redact`, `seal`). | file |
 | Route | Zero `route` entries ever. `mobius_rings/` and `sacred_pools/` hold only READMEs. | tree |
-| Transform / advance | Zero `fracture` or `advance` on main (one `fracture` in open PR #7). Every item sits at 1/3. | log |
+| Transform / advance | Zero `fracture` or `advance` on main (one `fracture` entry, from PR #7, which merged on 2026-12-19). Every item sits at 1/3. | log |
 | Leave (to Nullus) | Never used; the carrier format is still undecided. | `ARRIVAL.md` open questions |
 | Cradle | **Does not exist in the repo.** Eric's rule is "each repo gets a maw and a cradle" [stated]. RFC-0002 and the Cradle Atlas live only in project files. | tree, project files |
 | Doves | Drafted (PR #6): flight sheet, flock, roost, one flight (lexeme repo seed). One roost file, PSITTACUS-001. A returned leaf is meant to enter through the same arrival routine. | `maw/doves/` |
@@ -135,7 +135,7 @@ Counted today on `main`: 26 lines containing "plank" in 15 files (`README.md`, `
 
 ## 6. Suggested order (all proposals; Eric decides)
 
-1. **Delete the two stale branches** (`arrival/202610172135-origin-shadow-seed`, `claude/project-thread-0yhdv6`), then ask GitHub Support to purge `refs/pull/3/head`. Findings 1 and 2.
+1. **Delete the stale PR #3 branch** (`arrival/202610172135-origin-shadow-seed`), then ask GitHub Support to purge `refs/pull/3/head`. Finding 1. **Do not delete `claude/project-thread-0yhdv6` as written on 2026-12-12:** by 2026-12-19 it is the head of open draft PR #17, and deleting it would close that PR. Finding 2 needs another route: move PR #17's commits to a fresh branch cut from current main, repoint the PR, then delete the old branch. Eric's call; I have not touched either branch.
 2. **[Done 2026-12-19] Merge PR #8 (Planck)** first. It touches the most files and none of the arrival folders, so it conflicts least, and it makes later PRs use the right spelling.
 3. **[Still open 2026-12-19] Merge PR #9 (stamp tool)** next; it adds files only and gives the one stamp rule.
 4. **Then the arrival PRs one at a time.** On 2026-12-19 only #11 and #12 remain of that list (the rest merged), and both need a rebase on `custody_log.md`. Ask me to do the rebases; they are mechanical.
