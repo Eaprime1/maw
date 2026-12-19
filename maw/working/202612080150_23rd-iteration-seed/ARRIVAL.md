@@ -12,7 +12,7 @@ Chain of Custody: OPEN
 
 ## Master and carbonites
 
-- Master: `SEED_23rd-iteration_zero-point.md` on branch `23rd-iteration-seed`
+- Master: `SEED_23rd-iteration_zero-point.md` on `main` (merged from branch `23rd-iteration-seed` in PR #10, Dec 19)
 - Carbonite pointers: Linear (team QRU) and Jira (project NEXUS); keys recorded below once made
 
 ## Carbonite pointers
