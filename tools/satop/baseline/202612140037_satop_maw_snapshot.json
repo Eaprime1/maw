@@ -1,0 +1,2977 @@
+{
+ "stamp": "202612140037",
+ "name": "maw",
+ "main": {
+  "words": 20709,
+  "D": 0.72,
+  "F": 0.33,
+  "F_pair": "pattern+recognition",
+  "T": 6.52,
+  "T_over": [
+   [
+    "protocol",
+    2.12,
+    0.8
+   ]
+  ],
+  "P": 16,
+  "D_working": 0.08,
+  "D_records": 1.63
+ },
+ "themes": {
+  "quantum/runic": {
+   "group": "era",
+   "count": 14,
+   "per_k": 0.68,
+   "spread": 0.02,
+   "sat": 0.01
+  },
+  "sacred": {
+   "group": "era",
+   "count": 20,
+   "per_k": 0.97,
+   "spread": 0.15,
+   "sat": 0.15
+  },
+  "resonance/harmonic": {
+   "group": "era",
+   "count": 12,
+   "per_k": 0.58,
+   "spread": 0.09,
+   "sat": 0.05
+  },
+  "crystal/halide": {
+   "group": "era",
+   "count": 1,
+   "per_k": 0.05,
+   "spread": 0.02,
+   "sat": 0.0
+  },
+  "triad": {
+   "group": "era",
+   "count": 16,
+   "per_k": 0.77,
+   "spread": 0.06,
+   "sat": 0.05
+  },
+  "aether": {
+   "group": "era",
+   "count": 15,
+   "per_k": 0.72,
+   "spread": 0.08,
+   "sat": 0.06
+  },
+  "living system": {
+   "group": "era",
+   "count": 1,
+   "per_k": 0.05,
+   "spread": 0.02,
+   "sat": 0.0
+  },
+  "fractal": {
+   "group": "era",
+   "count": 5,
+   "per_k": 0.24,
+   "spread": 0.05,
+   "sat": 0.01
+  },
+  "pinnacle/primoris": {
+   "group": "era",
+   "count": 34,
+   "per_k": 1.64,
+   "spread": 0.23,
+   "sat": 0.38
+  },
+  "sovran/sovereign": {
+   "group": "era",
+   "count": 6,
+   "per_k": 0.29,
+   "spread": 0.05,
+   "sat": 0.01
+  },
+  "mythic": {
+   "group": "era",
+   "count": 8,
+   "per_k": 0.39,
+   "spread": 0.05,
+   "sat": 0.02
+  },
+  "boundary": {
+   "group": "drift",
+   "count": 5,
+   "per_k": 0.24,
+   "spread": 0.05,
+   "sat": 0.01
+  },
+  "signal": {
+   "group": "drift",
+   "count": 6,
+   "per_k": 0.29,
+   "spread": 0.06,
+   "sat": 0.02
+  },
+  "governance": {
+   "group": "drift",
+   "count": 0,
+   "per_k": 0.0,
+   "spread": 0.0,
+   "sat": 0.0
+  },
+  "strategic": {
+   "group": "drift",
+   "count": 3,
+   "per_k": 0.14,
+   "spread": 0.02,
+   "sat": 0.0
+  },
+  "triage": {
+   "group": "drift",
+   "count": 0,
+   "per_k": 0.0,
+   "spread": 0.0,
+   "sat": 0.0
+  },
+  "journey": {
+   "group": "drift",
+   "count": 20,
+   "per_k": 0.97,
+   "spread": 0.14,
+   "sat": 0.13
+  },
+  "ritual/ceremony": {
+   "group": "drift",
+   "count": 4,
+   "per_k": 0.19,
+   "spread": 0.02,
+   "sat": 0.0
+  },
+  "witness": {
+   "group": "drift",
+   "count": 34,
+   "per_k": 1.64,
+   "spread": 0.29,
+   "sat": 0.48
+  },
+  "superlatives": {
+   "group": "superlative",
+   "count": 0,
+   "per_k": 0.0,
+   "spread": 0.0,
+   "sat": 0.0
+  },
+  "filler": {
+   "group": "ai-filler",
+   "count": 0,
+   "per_k": 0.0,
+   "spread": 0.0,
+   "sat": 0.0
+  },
+  "seed": {
+   "group": "own",
+   "count": 70,
+   "per_k": 3.38,
+   "spread": 0.38,
+   "sat": 1.3
+  },
+  "carbonite": {
+   "group": "own",
+   "count": 23,
+   "per_k": 1.11,
+   "spread": 0.25,
+   "sat": 0.27
+  },
+  "custody": {
+   "group": "own",
+   "count": 55,
+   "per_k": 2.66,
+   "spread": 0.32,
+   "sat": 0.86
+  },
+  "maw": {
+   "group": "own",
+   "count": 164,
+   "per_k": 7.92,
+   "spread": 0.49,
+   "sat": 3.9
+  },
+  "navigo": {
+   "group": "own",
+   "count": 36,
+   "per_k": 1.74,
+   "spread": 0.23,
+   "sat": 0.4
+  },
+  "penumbra": {
+   "group": "own",
+   "count": 20,
+   "per_k": 0.97,
+   "spread": 0.11,
+   "sat": 0.1
+  },
+  "iteration": {
+   "group": "own",
+   "count": 8,
+   "per_k": 0.39,
+   "spread": 0.12,
+   "sat": 0.05
+  },
+  "plank": {
+   "group": "own",
+   "count": 19,
+   "per_k": 0.92,
+   "spread": 0.2,
+   "sat": 0.18
+  },
+  "card/suit": {
+   "group": "own",
+   "count": 5,
+   "per_k": 0.24,
+   "spread": 0.05,
+   "sat": 0.01
+  },
+  "sparklization": {
+   "group": "own",
+   "count": 19,
+   "per_k": 0.92,
+   "spread": 0.05,
+   "sat": 0.04
+  },
+  "domus": {
+   "group": "own",
+   "count": 10,
+   "per_k": 0.48,
+   "spread": 0.06,
+   "sat": 0.03
+  },
+  "arrival": {
+   "group": "own",
+   "count": 110,
+   "per_k": 5.31,
+   "spread": 0.43,
+   "sat": 2.29
+  },
+  "stream": {
+   "group": "own",
+   "count": 11,
+   "per_k": 0.53,
+   "spread": 0.08,
+   "sat": 0.04
+  },
+  "origin/radix": {
+   "group": "own",
+   "count": 55,
+   "per_k": 2.66,
+   "spread": 0.35,
+   "sat": 0.94
+  },
+  "neurodivergent (watched, never cut)": {
+   "group": "own",
+   "count": 2,
+   "per_k": 0.1,
+   "spread": 0.02,
+   "sat": 0.0
+  }
+ },
+ "folders": {
+  ".agents/skills": {
+   "words": 101,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 9.9,
+   "T_over": [],
+   "P": 0
+  },
+  ".claude": {
+   "words": 451,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 2.22,
+   "T_over": [],
+   "P": 0
+  },
+  ".claude/homunculus": {
+   "words": 635,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 23.62,
+   "T_over": [
+    [
+     "pattern",
+     23.62,
+     3.0
+    ]
+   ],
+   "P": 15
+  },
+  ".claude/skills": {
+   "words": 63,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0
+  },
+  ".codex": {
+   "words": 248,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 4.03,
+   "T_over": [],
+   "P": 0
+  },
+  ".codex/agents": {
+   "words": 120,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 8.33,
+   "T_over": [],
+   "P": 0
+  },
+  ".github": {
+   "words": 56,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 17.86,
+   "T_over": [],
+   "P": 0
+  },
+  ".github/workflows": {
+   "words": 346,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0
+  },
+  "(root)": {
+   "words": 1389,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0
+  },
+  "docs/origin": {
+   "words": 2231,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.9,
+   "T_over": [],
+   "P": 0
+  },
+  "intake": {
+   "words": 174,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 5.75,
+   "T_over": [],
+   "P": 0
+  },
+  "intake/chambers": {
+   "words": 357,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0
+  },
+  "maw": {
+   "words": 1051,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 1.9,
+   "T_over": [],
+   "P": 1
+  },
+  "maw/doves": {
+   "words": 5399,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.37,
+   "T_over": [],
+   "P": 0
+  },
+  "maw/events": {
+   "words": 90,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0
+  },
+  "maw/feeds": {
+   "words": 4449,
+   "D": 3.15,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 22.93,
+   "T_over": [
+    [
+     "framework",
+     5.39,
+     4.1
+    ],
+    [
+     "enhance",
+     0.9,
+     0.8
+    ],
+    [
+     "integration",
+     3.6,
+     2.3
+    ],
+    [
+     "protocol",
+     9.22,
+     0.8
+    ]
+   ],
+   "P": 0
+  },
+  "maw/mobius_rings": {
+   "words": 20,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 50.0,
+   "T_over": [],
+   "P": 0
+  },
+  "maw/particles": {
+   "words": 194,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0
+  },
+  "maw/registry": {
+   "words": 194,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 5.15,
+   "T_over": [],
+   "P": 0
+  },
+  "maw/sacred_pools": {
+   "words": 93,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0
+  },
+  "maw/working": {
+   "words": 2307,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.87,
+   "T_over": [],
+   "P": 0
+  },
+  "quests": {
+   "words": 138,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0
+  },
+  "templates": {
+   "words": 20,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0
+  },
+  "tools": {
+   "words": 121,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 16.53,
+   "T_over": [],
+   "P": 0
+  },
+  "turns": {
+   "words": 105,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0
+  },
+  "world": {
+   "words": 357,
+   "D": 2.8,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0
+  }
+ },
+ "prs": {
+  "PR 3": {
+   "title": "2026-10-17 arrive: origin-shadow-seed (radix seed material from primehaven)",
+   "files": 7,
+   "words": 8016,
+   "D": 2.0,
+   "F": 1.0,
+   "F_pair": "consciousness+collaboration",
+   "T": 10.23,
+   "T_over": [
+    [
+     "protocol",
+     1.37,
+     0.8
+    ],
+    [
+     "pattern",
+     4.24,
+     3.0
+    ],
+    [
+     "substrate",
+     1.12,
+     0.0
+    ]
+   ],
+   "P": 12,
+   "themes": {
+    "quantum/runic": {
+     "group": "era",
+     "count": 14,
+     "per_k": 1.75,
+     "spread": 0.4,
+     "sat": 0.7
+    },
+    "sacred": {
+     "group": "era",
+     "count": 3,
+     "per_k": 0.37,
+     "spread": 0.6,
+     "sat": 0.22
+    },
+    "resonance/harmonic": {
+     "group": "era",
+     "count": 6,
+     "per_k": 0.75,
+     "spread": 0.6,
+     "sat": 0.45
+    },
+    "crystal/halide": {
+     "group": "era",
+     "count": 4,
+     "per_k": 0.5,
+     "spread": 0.4,
+     "sat": 0.2
+    },
+    "triad": {
+     "group": "era",
+     "count": 5,
+     "per_k": 0.62,
+     "spread": 0.6,
+     "sat": 0.37
+    },
+    "living system": {
+     "group": "era",
+     "count": 6,
+     "per_k": 0.75,
+     "spread": 0.6,
+     "sat": 0.45
+    },
+    "pinnacle/primoris": {
+     "group": "era",
+     "count": 13,
+     "per_k": 1.62,
+     "spread": 0.8,
+     "sat": 1.3
+    },
+    "sovran/sovereign": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.12,
+     "spread": 0.2,
+     "sat": 0.02
+    },
+    "mythic": {
+     "group": "era",
+     "count": 20,
+     "per_k": 2.5,
+     "spread": 0.6,
+     "sat": 1.5
+    },
+    "boundary": {
+     "group": "drift",
+     "count": 10,
+     "per_k": 1.25,
+     "spread": 0.4,
+     "sat": 0.5
+    },
+    "signal": {
+     "group": "drift",
+     "count": 15,
+     "per_k": 1.87,
+     "spread": 0.8,
+     "sat": 1.5
+    },
+    "governance": {
+     "group": "drift",
+     "count": 5,
+     "per_k": 0.62,
+     "spread": 0.6,
+     "sat": 0.37
+    },
+    "strategic": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.12,
+     "spread": 0.2,
+     "sat": 0.02
+    },
+    "journey": {
+     "group": "drift",
+     "count": 10,
+     "per_k": 1.25,
+     "spread": 0.6,
+     "sat": 0.75
+    },
+    "ritual/ceremony": {
+     "group": "drift",
+     "count": 10,
+     "per_k": 1.25,
+     "spread": 0.4,
+     "sat": 0.5
+    },
+    "witness": {
+     "group": "drift",
+     "count": 40,
+     "per_k": 4.99,
+     "spread": 0.8,
+     "sat": 3.99
+    },
+    "filler": {
+     "group": "ai-filler",
+     "count": 1,
+     "per_k": 0.12,
+     "spread": 0.2,
+     "sat": 0.02
+    },
+    "seed": {
+     "group": "own",
+     "count": 27,
+     "per_k": 3.37,
+     "spread": 1.0,
+     "sat": 3.37
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.12,
+     "spread": 0.2,
+     "sat": 0.02
+    },
+    "custody": {
+     "group": "own",
+     "count": 4,
+     "per_k": 0.5,
+     "spread": 0.8,
+     "sat": 0.4
+    },
+    "maw": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.12,
+     "spread": 0.0,
+     "sat": 0.0
+    },
+    "iteration": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.12,
+     "spread": 0.2,
+     "sat": 0.02
+    },
+    "plank": {
+     "group": "own",
+     "count": 2,
+     "per_k": 0.25,
+     "spread": 0.2,
+     "sat": 0.05
+    },
+    "arrival": {
+     "group": "own",
+     "count": 4,
+     "per_k": 0.5,
+     "spread": 0.2,
+     "sat": 0.1
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 240,
+     "per_k": 29.94,
+     "spread": 1.0,
+     "sat": 29.94
+    }
+   },
+   "flags": [
+    "maw/working/202610172135_origin-shadow-seed/Platform Podium Radix Guide v0.1.docx",
+    "maw/working/202610172135_origin-shadow-seed/Platform Podium Radix Guide v0.1.witness.md",
+    "maw/working/202610172135_origin-shadow-seed/txt_Building Radix Repo Seed Document.txt"
+   ]
+  },
+  "PR 7": {
+   "title": "2026-12-03 Quote custody entry values, index legacy and seeds, mark legacy as out-of-band",
+   "files": 7,
+   "words": 2482,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.4,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "sacred": {
+     "group": "era",
+     "count": 7,
+     "per_k": 2.82,
+     "spread": 0.6,
+     "sat": 1.69
+    },
+    "pinnacle/primoris": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.4,
+     "spread": 0.2,
+     "sat": 0.08
+    },
+    "signal": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.4,
+     "spread": 0.2,
+     "sat": 0.08
+    },
+    "witness": {
+     "group": "drift",
+     "count": 2,
+     "per_k": 0.81,
+     "spread": 0.4,
+     "sat": 0.32
+    },
+    "seed": {
+     "group": "own",
+     "count": 30,
+     "per_k": 12.09,
+     "spread": 1.0,
+     "sat": 12.09
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 9,
+     "per_k": 3.63,
+     "spread": 1.0,
+     "sat": 3.63
+    },
+    "custody": {
+     "group": "own",
+     "count": 6,
+     "per_k": 2.42,
+     "spread": 0.8,
+     "sat": 1.93
+    },
+    "maw": {
+     "group": "own",
+     "count": 13,
+     "per_k": 5.24,
+     "spread": 0.8,
+     "sat": 4.19
+    },
+    "navigo": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.4,
+     "spread": 0.2,
+     "sat": 0.08
+    },
+    "penumbra": {
+     "group": "own",
+     "count": 8,
+     "per_k": 3.22,
+     "spread": 0.4,
+     "sat": 1.29
+    },
+    "iteration": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.4,
+     "spread": 0.2,
+     "sat": 0.08
+    },
+    "plank": {
+     "group": "own",
+     "count": 6,
+     "per_k": 2.42,
+     "spread": 0.2,
+     "sat": 0.48
+    },
+    "card/suit": {
+     "group": "own",
+     "count": 9,
+     "per_k": 3.63,
+     "spread": 0.6,
+     "sat": 2.18
+    },
+    "arrival": {
+     "group": "own",
+     "count": 7,
+     "per_k": 2.82,
+     "spread": 0.6,
+     "sat": 1.69
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 4,
+     "per_k": 1.61,
+     "spread": 0.6,
+     "sat": 0.97
+    }
+   },
+   "flags": []
+  },
+  "PR 8": {
+   "title": "2026-12-12 Add open items and assumptions to docs/planck.md",
+   "files": 15,
+   "words": 1147,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.87,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "triad": {
+     "group": "era",
+     "count": 3,
+     "per_k": 2.62,
+     "spread": 1.0,
+     "sat": 2.62
+    },
+    "pinnacle/primoris": {
+     "group": "era",
+     "count": 10,
+     "per_k": 8.72,
+     "spread": 1.0,
+     "sat": 8.72
+    },
+    "seed": {
+     "group": "own",
+     "count": 3,
+     "per_k": 2.62,
+     "spread": 1.0,
+     "sat": 2.62
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 3,
+     "per_k": 2.62,
+     "spread": 1.0,
+     "sat": 2.62
+    },
+    "custody": {
+     "group": "own",
+     "count": 14,
+     "per_k": 12.21,
+     "spread": 1.0,
+     "sat": 12.21
+    },
+    "maw": {
+     "group": "own",
+     "count": 8,
+     "per_k": 6.97,
+     "spread": 1.0,
+     "sat": 6.97
+    },
+    "navigo": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.87,
+     "spread": 1.0,
+     "sat": 0.87
+    },
+    "iteration": {
+     "group": "own",
+     "count": 2,
+     "per_k": 1.74,
+     "spread": 1.0,
+     "sat": 1.74
+    },
+    "plank": {
+     "group": "own",
+     "count": 8,
+     "per_k": 6.97,
+     "spread": 1.0,
+     "sat": 6.97
+    },
+    "card/suit": {
+     "group": "own",
+     "count": 4,
+     "per_k": 3.49,
+     "spread": 1.0,
+     "sat": 3.49
+    },
+    "domus": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.87,
+     "spread": 1.0,
+     "sat": 0.87
+    },
+    "arrival": {
+     "group": "own",
+     "count": 6,
+     "per_k": 5.23,
+     "spread": 1.0,
+     "sat": 5.23
+    },
+    "stream": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.87,
+     "spread": 1.0,
+     "sat": 0.87
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 3,
+     "per_k": 2.62,
+     "spread": 1.0,
+     "sat": 2.62
+    }
+   },
+   "flags": []
+  },
+  "PR 9": {
+   "title": "2026-12-12 202612121120 Trim --help output to the header comment",
+   "files": 1,
+   "words": 692,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 2.89,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "boundary": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 1.45,
+     "spread": 1.0,
+     "sat": 1.45
+    },
+    "witness": {
+     "group": "drift",
+     "count": 3,
+     "per_k": 4.34,
+     "spread": 1.0,
+     "sat": 4.34
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.45,
+     "spread": 1.0,
+     "sat": 1.45
+    },
+    "custody": {
+     "group": "own",
+     "count": 2,
+     "per_k": 2.89,
+     "spread": 1.0,
+     "sat": 2.89
+    },
+    "maw": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.45,
+     "spread": 1.0,
+     "sat": 1.45
+    },
+    "navigo": {
+     "group": "own",
+     "count": 2,
+     "per_k": 2.89,
+     "spread": 1.0,
+     "sat": 2.89
+    },
+    "iteration": {
+     "group": "own",
+     "count": 3,
+     "per_k": 4.34,
+     "spread": 1.0,
+     "sat": 4.34
+    },
+    "plank": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.45,
+     "spread": 1.0,
+     "sat": 1.45
+    },
+    "arrival": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.45,
+     "spread": 1.0,
+     "sat": 1.45
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.45,
+     "spread": 1.0,
+     "sat": 1.45
+    }
+   },
+   "flags": []
+  },
+  "PR 10": {
+   "title": "2026-12-09 23rd seed: reconcile sources and mark the seed as a derived summary",
+   "files": 3,
+   "words": 937,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 1.07,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "quantum/runic": {
+     "group": "era",
+     "count": 4,
+     "per_k": 4.27,
+     "spread": 0.5,
+     "sat": 2.13
+    },
+    "sacred": {
+     "group": "era",
+     "count": 4,
+     "per_k": 4.27,
+     "spread": 0.5,
+     "sat": 2.13
+    },
+    "triad": {
+     "group": "era",
+     "count": 2,
+     "per_k": 2.13,
+     "spread": 0.5,
+     "sat": 1.07
+    },
+    "fractal": {
+     "group": "era",
+     "count": 1,
+     "per_k": 1.07,
+     "spread": 0.5,
+     "sat": 0.53
+    },
+    "pinnacle/primoris": {
+     "group": "era",
+     "count": 10,
+     "per_k": 10.67,
+     "spread": 0.5,
+     "sat": 5.34
+    },
+    "signal": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 1.07,
+     "spread": 0.5,
+     "sat": 0.53
+    },
+    "witness": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 1.07,
+     "spread": 0.5,
+     "sat": 0.53
+    },
+    "seed": {
+     "group": "own",
+     "count": 26,
+     "per_k": 27.75,
+     "spread": 1.0,
+     "sat": 27.75
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 10,
+     "per_k": 10.67,
+     "spread": 1.0,
+     "sat": 10.67
+    },
+    "custody": {
+     "group": "own",
+     "count": 2,
+     "per_k": 2.13,
+     "spread": 1.0,
+     "sat": 2.13
+    },
+    "maw": {
+     "group": "own",
+     "count": 4,
+     "per_k": 4.27,
+     "spread": 0.5,
+     "sat": 2.13
+    },
+    "navigo": {
+     "group": "own",
+     "count": 10,
+     "per_k": 10.67,
+     "spread": 1.0,
+     "sat": 10.67
+    },
+    "penumbra": {
+     "group": "own",
+     "count": 10,
+     "per_k": 10.67,
+     "spread": 0.5,
+     "sat": 5.34
+    },
+    "iteration": {
+     "group": "own",
+     "count": 16,
+     "per_k": 17.08,
+     "spread": 1.0,
+     "sat": 17.08
+    },
+    "plank": {
+     "group": "own",
+     "count": 2,
+     "per_k": 2.13,
+     "spread": 1.0,
+     "sat": 2.13
+    },
+    "card/suit": {
+     "group": "own",
+     "count": 2,
+     "per_k": 2.13,
+     "spread": 0.5,
+     "sat": 1.07
+    },
+    "arrival": {
+     "group": "own",
+     "count": 2,
+     "per_k": 2.13,
+     "spread": 0.5,
+     "sat": 1.07
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 3,
+     "per_k": 3.2,
+     "spread": 0.5,
+     "sat": 1.6
+    }
+   },
+   "flags": []
+  },
+  "PR 11": {
+   "title": "2026-12-12 withhold the session link in Works Cited; log the restart as a redact",
+   "files": 7,
+   "words": 8133,
+   "D": 1.97,
+   "F": 1.0,
+   "F_pair": "consciousness+collaboration",
+   "T": 10.08,
+   "T_over": [
+    [
+     "protocol",
+     1.35,
+     0.8
+    ],
+    [
+     "pattern",
+     4.18,
+     3.0
+    ],
+    [
+     "substrate",
+     1.11,
+     0.0
+    ]
+   ],
+   "P": 12,
+   "themes": {
+    "quantum/runic": {
+     "group": "era",
+     "count": 14,
+     "per_k": 1.72,
+     "spread": 0.33,
+     "sat": 0.57
+    },
+    "sacred": {
+     "group": "era",
+     "count": 3,
+     "per_k": 0.37,
+     "spread": 0.5,
+     "sat": 0.18
+    },
+    "resonance/harmonic": {
+     "group": "era",
+     "count": 6,
+     "per_k": 0.74,
+     "spread": 0.5,
+     "sat": 0.37
+    },
+    "crystal/halide": {
+     "group": "era",
+     "count": 4,
+     "per_k": 0.49,
+     "spread": 0.33,
+     "sat": 0.16
+    },
+    "triad": {
+     "group": "era",
+     "count": 5,
+     "per_k": 0.61,
+     "spread": 0.5,
+     "sat": 0.31
+    },
+    "living system": {
+     "group": "era",
+     "count": 6,
+     "per_k": 0.74,
+     "spread": 0.5,
+     "sat": 0.37
+    },
+    "pinnacle/primoris": {
+     "group": "era",
+     "count": 13,
+     "per_k": 1.6,
+     "spread": 0.67,
+     "sat": 1.07
+    },
+    "sovran/sovereign": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.12,
+     "spread": 0.17,
+     "sat": 0.02
+    },
+    "mythic": {
+     "group": "era",
+     "count": 20,
+     "per_k": 2.46,
+     "spread": 0.5,
+     "sat": 1.23
+    },
+    "boundary": {
+     "group": "drift",
+     "count": 10,
+     "per_k": 1.23,
+     "spread": 0.33,
+     "sat": 0.41
+    },
+    "signal": {
+     "group": "drift",
+     "count": 15,
+     "per_k": 1.84,
+     "spread": 0.67,
+     "sat": 1.23
+    },
+    "governance": {
+     "group": "drift",
+     "count": 5,
+     "per_k": 0.61,
+     "spread": 0.5,
+     "sat": 0.31
+    },
+    "strategic": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.12,
+     "spread": 0.17,
+     "sat": 0.02
+    },
+    "journey": {
+     "group": "drift",
+     "count": 10,
+     "per_k": 1.23,
+     "spread": 0.5,
+     "sat": 0.61
+    },
+    "ritual/ceremony": {
+     "group": "drift",
+     "count": 10,
+     "per_k": 1.23,
+     "spread": 0.33,
+     "sat": 0.41
+    },
+    "witness": {
+     "group": "drift",
+     "count": 39,
+     "per_k": 4.8,
+     "spread": 0.67,
+     "sat": 3.2
+    },
+    "filler": {
+     "group": "ai-filler",
+     "count": 1,
+     "per_k": 0.12,
+     "spread": 0.17,
+     "sat": 0.02
+    },
+    "seed": {
+     "group": "own",
+     "count": 25,
+     "per_k": 3.07,
+     "spread": 0.83,
+     "sat": 2.56
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 4,
+     "per_k": 0.49,
+     "spread": 0.33,
+     "sat": 0.16
+    },
+    "custody": {
+     "group": "own",
+     "count": 5,
+     "per_k": 0.61,
+     "spread": 0.83,
+     "sat": 0.51
+    },
+    "iteration": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.12,
+     "spread": 0.17,
+     "sat": 0.02
+    },
+    "plank": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.12,
+     "spread": 0.17,
+     "sat": 0.02
+    },
+    "arrival": {
+     "group": "own",
+     "count": 4,
+     "per_k": 0.49,
+     "spread": 0.33,
+     "sat": 0.16
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 240,
+     "per_k": 29.51,
+     "spread": 1.0,
+     "sat": 29.51
+    }
+   },
+   "flags": [
+    "maw/working/202610172135_origin-shadow-seed/Platform Podium Radix Guide v0.1.docx",
+    "maw/working/202610172135_origin-shadow-seed/Platform Podium Radix Guide v0.1.witness.md",
+    "maw/working/202610172135_origin-shadow-seed/txt_Building Radix Repo Seed Document.txt"
+   ]
+  },
+  "PR 12": {
+   "title": "2026-12-12 Arrive Jira NEXUS and KAN custody copy in working",
+   "files": 7,
+   "words": 44709,
+   "D": 0.04,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 2.53,
+   "T_over": [],
+   "P": 2,
+   "themes": {
+    "quantum/runic": {
+     "group": "era",
+     "count": 14,
+     "per_k": 0.31,
+     "spread": 0.33,
+     "sat": 0.1
+    },
+    "sacred": {
+     "group": "era",
+     "count": 10,
+     "per_k": 0.22,
+     "spread": 0.33,
+     "sat": 0.07
+    },
+    "resonance/harmonic": {
+     "group": "era",
+     "count": 6,
+     "per_k": 0.13,
+     "spread": 0.67,
+     "sat": 0.09
+    },
+    "triad": {
+     "group": "era",
+     "count": 6,
+     "per_k": 0.13,
+     "spread": 0.33,
+     "sat": 0.04
+    },
+    "pinnacle/primoris": {
+     "group": "era",
+     "count": 18,
+     "per_k": 0.4,
+     "spread": 0.33,
+     "sat": 0.13
+    },
+    "sovran/sovereign": {
+     "group": "era",
+     "count": 16,
+     "per_k": 0.36,
+     "spread": 0.67,
+     "sat": 0.24
+    },
+    "boundary": {
+     "group": "drift",
+     "count": 16,
+     "per_k": 0.36,
+     "spread": 0.33,
+     "sat": 0.12
+    },
+    "signal": {
+     "group": "drift",
+     "count": 3,
+     "per_k": 0.07,
+     "spread": 0.5,
+     "sat": 0.03
+    },
+    "governance": {
+     "group": "drift",
+     "count": 8,
+     "per_k": 0.18,
+     "spread": 0.33,
+     "sat": 0.06
+    },
+    "strategic": {
+     "group": "drift",
+     "count": 2,
+     "per_k": 0.04,
+     "spread": 0.33,
+     "sat": 0.01
+    },
+    "triage": {
+     "group": "drift",
+     "count": 2,
+     "per_k": 0.04,
+     "spread": 0.33,
+     "sat": 0.01
+    },
+    "journey": {
+     "group": "drift",
+     "count": 38,
+     "per_k": 0.85,
+     "spread": 0.83,
+     "sat": 0.71
+    },
+    "witness": {
+     "group": "drift",
+     "count": 58,
+     "per_k": 1.3,
+     "spread": 0.33,
+     "sat": 0.43
+    },
+    "superlatives": {
+     "group": "superlative",
+     "count": 32,
+     "per_k": 0.72,
+     "spread": 0.83,
+     "sat": 0.6
+    },
+    "seed": {
+     "group": "own",
+     "count": 246,
+     "per_k": 5.5,
+     "spread": 1.0,
+     "sat": 5.5
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 13,
+     "per_k": 0.29,
+     "spread": 1.0,
+     "sat": 0.29
+    },
+    "custody": {
+     "group": "own",
+     "count": 24,
+     "per_k": 0.54,
+     "spread": 0.83,
+     "sat": 0.45
+    },
+    "maw": {
+     "group": "own",
+     "count": 6,
+     "per_k": 0.13,
+     "spread": 0.5,
+     "sat": 0.07
+    },
+    "navigo": {
+     "group": "own",
+     "count": 217,
+     "per_k": 4.85,
+     "spread": 1.0,
+     "sat": 4.85
+    },
+    "penumbra": {
+     "group": "own",
+     "count": 4,
+     "per_k": 0.09,
+     "spread": 0.5,
+     "sat": 0.04
+    },
+    "iteration": {
+     "group": "own",
+     "count": 35,
+     "per_k": 0.78,
+     "spread": 1.0,
+     "sat": 0.78
+    },
+    "plank": {
+     "group": "own",
+     "count": 49,
+     "per_k": 1.1,
+     "spread": 0.83,
+     "sat": 0.91
+    },
+    "card/suit": {
+     "group": "own",
+     "count": 38,
+     "per_k": 0.85,
+     "spread": 0.67,
+     "sat": 0.57
+    },
+    "arrival": {
+     "group": "own",
+     "count": 28,
+     "per_k": 0.63,
+     "spread": 0.83,
+     "sat": 0.52
+    },
+    "stream": {
+     "group": "own",
+     "count": 28,
+     "per_k": 0.63,
+     "spread": 0.5,
+     "sat": 0.31
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 39,
+     "per_k": 0.87,
+     "spread": 0.67,
+     "sat": 0.58
+    },
+    "neurodivergent (watched, never cut)": {
+     "group": "own",
+     "count": 2,
+     "per_k": 0.04,
+     "spread": 0.33,
+     "sat": 0.01
+    }
+   },
+   "flags": [
+    "maw/working/202612120812_jira-nexus-kan-custody/received/202612120150Z_jira-NEXUS.json",
+    "maw/working/202612120812_jira-nexus-kan-custody/received/202612120150Z_jira-NEXUS.md"
+   ]
+  },
+  "PR 13": {
+   "title": "2026-12-12 taylinor-location-ledger: etching spec waits for Eric's original (Q7)",
+   "files": 4,
+   "words": 1418,
+   "D": 1.41,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 7.76,
+   "T_over": [
+    [
+     "integration",
+     4.94,
+     2.3
+    ]
+   ],
+   "P": 0,
+   "themes": {
+    "quantum/runic": {
+     "group": "era",
+     "count": 4,
+     "per_k": 2.82,
+     "spread": 0.67,
+     "sat": 1.88
+    },
+    "pinnacle/primoris": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.71,
+     "spread": 0.33,
+     "sat": 0.24
+    },
+    "signal": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.71,
+     "spread": 0.33,
+     "sat": 0.24
+    },
+    "triage": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.71,
+     "spread": 0.33,
+     "sat": 0.24
+    },
+    "witness": {
+     "group": "drift",
+     "count": 3,
+     "per_k": 2.12,
+     "spread": 1.0,
+     "sat": 2.12
+    },
+    "seed": {
+     "group": "own",
+     "count": 7,
+     "per_k": 4.94,
+     "spread": 1.0,
+     "sat": 4.94
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.71,
+     "spread": 0.33,
+     "sat": 0.24
+    },
+    "custody": {
+     "group": "own",
+     "count": 6,
+     "per_k": 4.23,
+     "spread": 0.67,
+     "sat": 2.82
+    },
+    "maw": {
+     "group": "own",
+     "count": 2,
+     "per_k": 1.41,
+     "spread": 0.33,
+     "sat": 0.47
+    },
+    "navigo": {
+     "group": "own",
+     "count": 4,
+     "per_k": 2.82,
+     "spread": 1.0,
+     "sat": 2.82
+    },
+    "plank": {
+     "group": "own",
+     "count": 3,
+     "per_k": 2.12,
+     "spread": 1.0,
+     "sat": 2.12
+    },
+    "card/suit": {
+     "group": "own",
+     "count": 2,
+     "per_k": 1.41,
+     "spread": 0.67,
+     "sat": 0.94
+    },
+    "domus": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.71,
+     "spread": 0.33,
+     "sat": 0.24
+    },
+    "arrival": {
+     "group": "own",
+     "count": 3,
+     "per_k": 2.12,
+     "spread": 0.33,
+     "sat": 0.71
+    },
+    "stream": {
+     "group": "own",
+     "count": 3,
+     "per_k": 2.12,
+     "spread": 0.33,
+     "sat": 0.71
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 12,
+     "per_k": 8.46,
+     "spread": 1.0,
+     "sat": 8.46
+    }
+   },
+   "flags": [
+    "maw/working/202612120025_taylinor-location-ledger/markers.md"
+   ]
+  },
+  "PR 14": {
+   "title": "2026-12-12 Add Inscribe after-pass form template",
+   "files": 1,
+   "words": 159,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "journey": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 6.29,
+     "spread": 1.0,
+     "sat": 6.29
+    },
+    "witness": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 6.29,
+     "spread": 1.0,
+     "sat": 6.29
+    },
+    "seed": {
+     "group": "own",
+     "count": 1,
+     "per_k": 6.29,
+     "spread": 1.0,
+     "sat": 6.29
+    },
+    "custody": {
+     "group": "own",
+     "count": 1,
+     "per_k": 6.29,
+     "spread": 1.0,
+     "sat": 6.29
+    },
+    "maw": {
+     "group": "own",
+     "count": 4,
+     "per_k": 25.16,
+     "spread": 1.0,
+     "sat": 25.16
+    },
+    "navigo": {
+     "group": "own",
+     "count": 1,
+     "per_k": 6.29,
+     "spread": 1.0,
+     "sat": 6.29
+    },
+    "plank": {
+     "group": "own",
+     "count": 1,
+     "per_k": 6.29,
+     "spread": 1.0,
+     "sat": 6.29
+    },
+    "card/suit": {
+     "group": "own",
+     "count": 1,
+     "per_k": 6.29,
+     "spread": 1.0,
+     "sat": 6.29
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 1,
+     "per_k": 6.29,
+     "spread": 1.0,
+     "sat": 6.29
+    }
+   },
+   "flags": []
+  },
+  "PR 15": {
+   "title": "2026-12-12 arrive: wishing-well seed intake design (Diamond, 1/3)",
+   "files": 3,
+   "words": 1638,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "crystal/halide": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.61,
+     "spread": 0.5,
+     "sat": 0.31
+    },
+    "triad": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.61,
+     "spread": 0.5,
+     "sat": 0.31
+    },
+    "signal": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.61,
+     "spread": 0.5,
+     "sat": 0.31
+    },
+    "journey": {
+     "group": "drift",
+     "count": 4,
+     "per_k": 2.44,
+     "spread": 1.0,
+     "sat": 2.44
+    },
+    "seed": {
+     "group": "own",
+     "count": 52,
+     "per_k": 31.75,
+     "spread": 1.0,
+     "sat": 31.75
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 6,
+     "per_k": 3.66,
+     "spread": 1.0,
+     "sat": 3.66
+    },
+    "custody": {
+     "group": "own",
+     "count": 2,
+     "per_k": 1.22,
+     "spread": 1.0,
+     "sat": 1.22
+    },
+    "maw": {
+     "group": "own",
+     "count": 10,
+     "per_k": 6.11,
+     "spread": 1.0,
+     "sat": 6.11
+    },
+    "navigo": {
+     "group": "own",
+     "count": 6,
+     "per_k": 3.66,
+     "spread": 1.0,
+     "sat": 3.66
+    },
+    "penumbra": {
+     "group": "own",
+     "count": 8,
+     "per_k": 4.88,
+     "spread": 1.0,
+     "sat": 4.88
+    },
+    "iteration": {
+     "group": "own",
+     "count": 6,
+     "per_k": 3.66,
+     "spread": 1.0,
+     "sat": 3.66
+    },
+    "plank": {
+     "group": "own",
+     "count": 10,
+     "per_k": 6.11,
+     "spread": 1.0,
+     "sat": 6.11
+    },
+    "card/suit": {
+     "group": "own",
+     "count": 4,
+     "per_k": 2.44,
+     "spread": 1.0,
+     "sat": 2.44
+    },
+    "arrival": {
+     "group": "own",
+     "count": 5,
+     "per_k": 3.05,
+     "spread": 1.0,
+     "sat": 3.05
+    },
+    "stream": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.61,
+     "spread": 0.5,
+     "sat": 0.31
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.61,
+     "spread": 0.5,
+     "sat": 0.31
+    }
+   },
+   "flags": []
+  },
+  "PR 16": {
+   "title": "2026-12-12 Add maw and custos process review (draft)",
+   "files": 1,
+   "words": 2502,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 2.0,
+   "T_over": [
+    [
+     "protocol",
+     1.6,
+     0.8
+    ]
+   ],
+   "P": 0,
+   "themes": {
+    "sacred": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.4,
+     "spread": 1.0,
+     "sat": 0.4
+    },
+    "resonance/harmonic": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.4,
+     "spread": 1.0,
+     "sat": 0.4
+    },
+    "pinnacle/primoris": {
+     "group": "era",
+     "count": 2,
+     "per_k": 0.8,
+     "spread": 1.0,
+     "sat": 0.8
+    },
+    "journey": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.4,
+     "spread": 1.0,
+     "sat": 0.4
+    },
+    "witness": {
+     "group": "drift",
+     "count": 2,
+     "per_k": 0.8,
+     "spread": 1.0,
+     "sat": 0.8
+    },
+    "seed": {
+     "group": "own",
+     "count": 7,
+     "per_k": 2.8,
+     "spread": 1.0,
+     "sat": 2.8
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 3,
+     "per_k": 1.2,
+     "spread": 1.0,
+     "sat": 1.2
+    },
+    "custody": {
+     "group": "own",
+     "count": 17,
+     "per_k": 6.79,
+     "spread": 1.0,
+     "sat": 6.79
+    },
+    "maw": {
+     "group": "own",
+     "count": 44,
+     "per_k": 17.59,
+     "spread": 1.0,
+     "sat": 17.59
+    },
+    "navigo": {
+     "group": "own",
+     "count": 4,
+     "per_k": 1.6,
+     "spread": 1.0,
+     "sat": 1.6
+    },
+    "penumbra": {
+     "group": "own",
+     "count": 2,
+     "per_k": 0.8,
+     "spread": 1.0,
+     "sat": 0.8
+    },
+    "plank": {
+     "group": "own",
+     "count": 6,
+     "per_k": 2.4,
+     "spread": 1.0,
+     "sat": 2.4
+    },
+    "arrival": {
+     "group": "own",
+     "count": 31,
+     "per_k": 12.39,
+     "spread": 1.0,
+     "sat": 12.39
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 10,
+     "per_k": 4.0,
+     "spread": 1.0,
+     "sat": 4.0
+    }
+   },
+   "flags": []
+  },
+  "PR 17": {
+   "title": "2026-12-12 Draft: dove as a mission badge, not a bird (separate commit; drop to undo)",
+   "files": 9,
+   "words": 1329,
+   "D": 0.75,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "sacred": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.75,
+     "spread": 0.25,
+     "sat": 0.19
+    },
+    "pinnacle/primoris": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.75,
+     "spread": 0.0,
+     "sat": 0.0
+    },
+    "seed": {
+     "group": "own",
+     "count": 9,
+     "per_k": 6.77,
+     "spread": 0.75,
+     "sat": 5.08
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 2,
+     "per_k": 1.5,
+     "spread": 0.5,
+     "sat": 0.75
+    },
+    "custody": {
+     "group": "own",
+     "count": 5,
+     "per_k": 3.76,
+     "spread": 0.5,
+     "sat": 1.88
+    },
+    "maw": {
+     "group": "own",
+     "count": 6,
+     "per_k": 4.51,
+     "spread": 0.5,
+     "sat": 2.26
+    },
+    "navigo": {
+     "group": "own",
+     "count": 3,
+     "per_k": 2.26,
+     "spread": 0.75,
+     "sat": 1.69
+    },
+    "plank": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.75,
+     "spread": 0.25,
+     "sat": 0.19
+    },
+    "domus": {
+     "group": "own",
+     "count": 8,
+     "per_k": 6.02,
+     "spread": 0.75,
+     "sat": 4.51
+    },
+    "arrival": {
+     "group": "own",
+     "count": 3,
+     "per_k": 2.26,
+     "spread": 0.0,
+     "sat": 0.0
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 2,
+     "per_k": 1.5,
+     "spread": 0.5,
+     "sat": 0.75
+    }
+   },
+   "flags": [
+    "maw/doves/vocabulary-clearance.md"
+   ]
+  },
+  "PR 18": {
+   "title": "2026-12-12 Desaturation plan: soften two claims",
+   "files": 1,
+   "words": 1780,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.56,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "resonance/harmonic": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.56,
+     "spread": 1.0,
+     "sat": 0.56
+    },
+    "journey": {
+     "group": "drift",
+     "count": 2,
+     "per_k": 1.12,
+     "spread": 1.0,
+     "sat": 1.12
+    },
+    "witness": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.56,
+     "spread": 1.0,
+     "sat": 0.56
+    },
+    "seed": {
+     "group": "own",
+     "count": 7,
+     "per_k": 3.93,
+     "spread": 1.0,
+     "sat": 3.93
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 2,
+     "per_k": 1.12,
+     "spread": 1.0,
+     "sat": 1.12
+    },
+    "custody": {
+     "group": "own",
+     "count": 7,
+     "per_k": 3.93,
+     "spread": 1.0,
+     "sat": 3.93
+    },
+    "maw": {
+     "group": "own",
+     "count": 13,
+     "per_k": 7.3,
+     "spread": 1.0,
+     "sat": 7.3
+    },
+    "navigo": {
+     "group": "own",
+     "count": 2,
+     "per_k": 1.12,
+     "spread": 1.0,
+     "sat": 1.12
+    },
+    "iteration": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.56,
+     "spread": 1.0,
+     "sat": 0.56
+    },
+    "plank": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.56,
+     "spread": 1.0,
+     "sat": 0.56
+    },
+    "sparklization": {
+     "group": "own",
+     "count": 4,
+     "per_k": 2.25,
+     "spread": 1.0,
+     "sat": 2.25
+    },
+    "domus": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.56,
+     "spread": 1.0,
+     "sat": 0.56
+    },
+    "arrival": {
+     "group": "own",
+     "count": 4,
+     "per_k": 2.25,
+     "spread": 1.0,
+     "sat": 2.25
+    },
+    "stream": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.56,
+     "spread": 1.0,
+     "sat": 0.56
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 5,
+     "per_k": 2.81,
+     "spread": 1.0,
+     "sat": 2.81
+    }
+   },
+   "flags": []
+  },
+  "PR 19": {
+   "title": "2026-12-14 Draft Navigo cadence manual trial kit and adaptation sheet",
+   "files": 3,
+   "words": 774,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "boundary": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 1.29,
+     "spread": 0.5,
+     "sat": 0.65
+    },
+    "seed": {
+     "group": "own",
+     "count": 2,
+     "per_k": 2.58,
+     "spread": 0.5,
+     "sat": 1.29
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.29,
+     "spread": 0.5,
+     "sat": 0.65
+    },
+    "maw": {
+     "group": "own",
+     "count": 4,
+     "per_k": 5.17,
+     "spread": 1.0,
+     "sat": 5.17
+    },
+    "navigo": {
+     "group": "own",
+     "count": 20,
+     "per_k": 25.84,
+     "spread": 1.0,
+     "sat": 25.84
+    },
+    "penumbra": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.29,
+     "spread": 0.5,
+     "sat": 0.65
+    },
+    "card/suit": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.29,
+     "spread": 0.5,
+     "sat": 0.65
+    },
+    "arrival": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.29,
+     "spread": 0.5,
+     "sat": 0.65
+    }
+   },
+   "flags": []
+  },
+  "PR 20": {
+   "title": "2026-12-14 Drop signature line from Drive guide",
+   "files": 2,
+   "words": 1430,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 2.1,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "quantum/runic": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.7,
+     "spread": 0.5,
+     "sat": 0.35
+    },
+    "fractal": {
+     "group": "era",
+     "count": 3,
+     "per_k": 2.1,
+     "spread": 1.0,
+     "sat": 2.1
+    },
+    "signal": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.7,
+     "spread": 0.5,
+     "sat": 0.35
+    },
+    "journey": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.7,
+     "spread": 0.5,
+     "sat": 0.35
+    },
+    "seed": {
+     "group": "own",
+     "count": 2,
+     "per_k": 1.4,
+     "spread": 1.0,
+     "sat": 1.4
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 2,
+     "per_k": 1.4,
+     "spread": 1.0,
+     "sat": 1.4
+    },
+    "custody": {
+     "group": "own",
+     "count": 12,
+     "per_k": 8.39,
+     "spread": 1.0,
+     "sat": 8.39
+    },
+    "maw": {
+     "group": "own",
+     "count": 35,
+     "per_k": 24.48,
+     "spread": 1.0,
+     "sat": 24.48
+    },
+    "navigo": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.7,
+     "spread": 0.5,
+     "sat": 0.35
+    },
+    "penumbra": {
+     "group": "own",
+     "count": 2,
+     "per_k": 1.4,
+     "spread": 0.5,
+     "sat": 0.7
+    },
+    "sparklization": {
+     "group": "own",
+     "count": 3,
+     "per_k": 2.1,
+     "spread": 1.0,
+     "sat": 2.1
+    },
+    "arrival": {
+     "group": "own",
+     "count": 10,
+     "per_k": 6.99,
+     "spread": 1.0,
+     "sat": 6.99
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 6,
+     "per_k": 4.2,
+     "spread": 1.0,
+     "sat": 4.2
+    }
+   },
+   "flags": []
+  },
+  "PR 21": {
+   "title": "2026-12-14 Drop duplicate build guide; point ANNUIT at PR #20 guides",
+   "files": 3,
+   "words": 703,
+   "D": 0.0,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.0,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "fractal": {
+     "group": "era",
+     "count": 3,
+     "per_k": 4.27,
+     "spread": 1.0,
+     "sat": 4.27
+    },
+    "boundary": {
+     "group": "drift",
+     "count": 2,
+     "per_k": 2.84,
+     "spread": 0.5,
+     "sat": 1.42
+    },
+    "seed": {
+     "group": "own",
+     "count": 14,
+     "per_k": 19.91,
+     "spread": 1.0,
+     "sat": 19.91
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.42,
+     "spread": 0.5,
+     "sat": 0.71
+    },
+    "custody": {
+     "group": "own",
+     "count": 4,
+     "per_k": 5.69,
+     "spread": 1.0,
+     "sat": 5.69
+    },
+    "maw": {
+     "group": "own",
+     "count": 19,
+     "per_k": 27.03,
+     "spread": 1.0,
+     "sat": 27.03
+    },
+    "plank": {
+     "group": "own",
+     "count": 3,
+     "per_k": 4.27,
+     "spread": 1.0,
+     "sat": 4.27
+    },
+    "sparklization": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.42,
+     "spread": 0.5,
+     "sat": 0.71
+    },
+    "arrival": {
+     "group": "own",
+     "count": 2,
+     "per_k": 2.84,
+     "spread": 0.5,
+     "sat": 1.42
+    },
+    "stream": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.42,
+     "spread": 0.5,
+     "sat": 0.71
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 1,
+     "per_k": 1.42,
+     "spread": 0.5,
+     "sat": 0.71
+    }
+   },
+   "flags": []
+  },
+  "PR 22": {
+   "title": "2026-12-14 Seed the system dictionary repo as a draft under maw/seeds",
+   "files": 33,
+   "words": 1804,
+   "D": 2.77,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 0.55,
+   "T_over": [],
+   "P": 0,
+   "themes": {
+    "triad": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.55,
+     "spread": 0.09,
+     "sat": 0.05
+    },
+    "aether": {
+     "group": "era",
+     "count": 2,
+     "per_k": 1.11,
+     "spread": 0.09,
+     "sat": 0.1
+    },
+    "fractal": {
+     "group": "era",
+     "count": 6,
+     "per_k": 3.33,
+     "spread": 0.0,
+     "sat": 0.0
+    },
+    "journey": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.55,
+     "spread": 0.09,
+     "sat": 0.05
+    },
+    "witness": {
+     "group": "drift",
+     "count": 2,
+     "per_k": 1.11,
+     "spread": 0.18,
+     "sat": 0.2
+    },
+    "seed": {
+     "group": "own",
+     "count": 33,
+     "per_k": 18.29,
+     "spread": 0.82,
+     "sat": 14.97
+    },
+    "carbonite": {
+     "group": "own",
+     "count": 10,
+     "per_k": 5.54,
+     "spread": 0.27,
+     "sat": 1.51
+    },
+    "custody": {
+     "group": "own",
+     "count": 3,
+     "per_k": 1.66,
+     "spread": 0.27,
+     "sat": 0.45
+    },
+    "maw": {
+     "group": "own",
+     "count": 42,
+     "per_k": 23.28,
+     "spread": 0.82,
+     "sat": 19.05
+    },
+    "navigo": {
+     "group": "own",
+     "count": 3,
+     "per_k": 1.66,
+     "spread": 0.18,
+     "sat": 0.3
+    },
+    "penumbra": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.55,
+     "spread": 0.09,
+     "sat": 0.05
+    },
+    "iteration": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.55,
+     "spread": 0.09,
+     "sat": 0.05
+    },
+    "plank": {
+     "group": "own",
+     "count": 6,
+     "per_k": 3.33,
+     "spread": 0.27,
+     "sat": 0.91
+    },
+    "sparklization": {
+     "group": "own",
+     "count": 7,
+     "per_k": 3.88,
+     "spread": 0.09,
+     "sat": 0.35
+    },
+    "arrival": {
+     "group": "own",
+     "count": 3,
+     "per_k": 1.66,
+     "spread": 0.09,
+     "sat": 0.15
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.55,
+     "spread": 0.09,
+     "sat": 0.05
+    }
+   },
+   "flags": [
+    "maw/seeds/system-dictionary/README.md",
+    "maw/seeds/system-dictionary/concordance/consciousness.md",
+    "maw/seeds/system-dictionary/entries/consciousness.md"
+   ]
+  },
+  "PR 23": {
+   "title": "2026-12-14 Add Copilot setup guide for the healing sanctuary repo (draft)",
+   "files": 1,
+   "words": 2100,
+   "D": 0.95,
+   "F": 0.0,
+   "F_pair": "-",
+   "T": 2.38,
+   "T_over": [
+    [
+     "validation",
+     1.43,
+     0.9
+    ]
+   ],
+   "P": 0,
+   "themes": {
+    "sacred": {
+     "group": "era",
+     "count": 1,
+     "per_k": 0.48,
+     "spread": 1.0,
+     "sat": 0.48
+    },
+    "sovran/sovereign": {
+     "group": "era",
+     "count": 7,
+     "per_k": 3.33,
+     "spread": 1.0,
+     "sat": 3.33
+    },
+    "boundary": {
+     "group": "drift",
+     "count": 1,
+     "per_k": 0.48,
+     "spread": 1.0,
+     "sat": 0.48
+    },
+    "seed": {
+     "group": "own",
+     "count": 6,
+     "per_k": 2.86,
+     "spread": 1.0,
+     "sat": 2.86
+    },
+    "maw": {
+     "group": "own",
+     "count": 2,
+     "per_k": 0.95,
+     "spread": 1.0,
+     "sat": 0.95
+    },
+    "navigo": {
+     "group": "own",
+     "count": 5,
+     "per_k": 2.38,
+     "spread": 1.0,
+     "sat": 2.38
+    },
+    "penumbra": {
+     "group": "own",
+     "count": 1,
+     "per_k": 0.48,
+     "spread": 1.0,
+     "sat": 0.48
+    },
+    "arrival": {
+     "group": "own",
+     "count": 3,
+     "per_k": 1.43,
+     "spread": 1.0,
+     "sat": 1.43
+    },
+    "origin/radix": {
+     "group": "own",
+     "count": 8,
+     "per_k": 3.81,
+     "spread": 1.0,
+     "sat": 3.81
+    }
+   },
+   "flags": [
+    "docs/guides/202612140430_sanctuary-repo-copilot-setup.md"
+   ]
+  }
+ },
+ "emerging": [
+  [
+   "repo",
+   152,
+   7.34,
+   0.32
+  ],
+  [
+   "template",
+   110,
+   5.31,
+   0.25
+  ],
+  [
+   "state",
+   57,
+   2.75,
+   0.48
+  ],
+  [
+   "open",
+   61,
+   2.95,
+   0.42
+  ],
+  [
+   "proposed",
+   70,
+   3.38,
+   0.35
+  ],
+  [
+   "eric",
+   95,
+   4.59,
+   0.25
+  ],
+  [
+   "source",
+   71,
+   3.43,
+   0.31
+  ],
+  [
+   "prima",
+   70,
+   3.38,
+   0.31
+  ],
+  [
+   "working",
+   46,
+   2.22,
+   0.37
+  ],
+  [
+   "stated",
+   83,
+   4.01,
+   0.17
+  ],
+  [
+   "concept",
+   55,
+   2.66,
+   0.25
+  ],
+  [
+   "content",
+   52,
+   2.51,
+   0.22
+  ],
+  [
+   "world",
+   49,
+   2.37,
+   0.23
+  ],
+  [
+   "custos",
+   42,
+   2.03,
+   0.25
+  ],
+  [
+   "readme",
+   39,
+   1.88,
+   0.26
+  ]
+ ],
+ "flags": [
+  [
+   ".claude/homunculus/instincts/inherited/repo_template_prima-instincts.yaml",
+   635,
+   [
+    "T 23.62",
+    "P? 15"
+   ]
+  ],
+  [
+   ".github/PULL_REQUEST_TEMPLATE.md",
+   56,
+   [
+    "T 17.86",
+    "theme resonance/harmonic, witness"
+   ]
+  ],
+  [
+   "maw/feeds/sparklization/The First Sparklization Journey.docx",
+   4383,
+   [
+    "D 3.19",
+    "T 23.04"
+   ]
+  ],
+  [
+   "intake/README.md",
+   63,
+   [
+    "theme triad"
+   ]
+  ],
+  [
+   "intake/chambers/the-the/README.md",
+   168,
+   [
+    "theme mythic"
+   ]
+  ],
+  [
+   "maw/charge_tank_mechanics.md",
+   81,
+   [
+    "theme sacred, resonance/harmonic"
+   ]
+  ],
+  [
+   "maw/doves/columba/README.md",
+   154,
+   [
+    "theme pinnacle/primoris"
+   ]
+  ],
+  [
+   "maw/working/202612031035_columba-primoris-packet/received/README.md",
+   172,
+   [
+    "theme pinnacle/primoris"
+   ]
+  ],
+  [
+   "maw/working/202612031035_columba-primoris-packet/received/columba-primoris.md",
+   163,
+   [
+    "theme pinnacle/primoris"
+   ]
+  ],
+  [
+   "maw/working/202612031035_columba-primoris-packet/received/columba-seed.yaml",
+   98,
+   [
+    "theme pinnacle/primoris"
+   ]
+  ],
+  [
+   "maw/working/202612031035_columba-primoris-packet/received/first-flight.yaml",
+   133,
+   [
+    "theme pinnacle/primoris"
+   ]
+  ],
+  [
+   "maw/working/202612031035_columba-primoris-packet/received/open-questions.md",
+   175,
+   [
+    "theme witness"
+   ]
+  ],
+  [
+   "maw/working/202612031035_columba-primoris-packet/received/primoris-feather.md",
+   98,
+   [
+    "theme pinnacle/primoris, journey"
+   ]
+  ],
+  [
+   "maw/working/202612031035_columba-primoris-packet/received/woodstock-witness.md",
+   137,
+   [
+    "theme witness"
+   ]
+  ],
+  [
+   "tools/ethics_check.md",
+   121,
+   [
+    "T 16.53"
+   ]
+  ],
+  [
+   "turns/TURN_SCHEMA.md",
+   63,
+   [
+    "theme resonance/harmonic, boundary, witness"
+   ]
+  ],
+  [
+   "world/the-the.md",
+   357,
+   [
+    "D 2.8"
+   ]
+  ]
+ ],
+ "files": 93
+}
