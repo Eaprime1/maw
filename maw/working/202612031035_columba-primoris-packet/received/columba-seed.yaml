@@ -1,0 +1,37 @@
+# Proposed working copy for review.
+schema_version: "0.1"
+id: Pandora-Columba
+status: proposed
+seal: unsealed
+kind: lineage_pandora_container
+founder: COLUMBA-000
+archetype: Columba Tabellaria
+genesis_record: Primoris-Feather
+home_repository: Eaprime1/maw
+radix_foundational_seeds:
+  - Ankh of Origin
+  - Woodstock Tracker
+  - Aether
+suits:
+  spades:
+    principle: constraint
+    scope: [home, consent, custody]
+  diamonds:
+    principle: inception
+    scope: [individual_carrier_creation]
+  clubs:
+    principle: attention
+    scope: [authorized_transport]
+  hearts:
+    principle: flow
+    scope: [return, reconciliation, intentional_release]
+descendants:
+  inherit: carrier_specification
+  reference: Primoris-Feather
+  require: [individual_identity, assigned_home, authorized_mission]
+  instantiation_status: pending_review
+first_deposit:
+  intended_repository: Eaprime1/maw
+  requires: witnessed_first_arrival
+  status: pending
+  evidence: null
