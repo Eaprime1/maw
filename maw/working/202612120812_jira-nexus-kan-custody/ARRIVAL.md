@@ -20,6 +20,7 @@ The four files in `received/` move together: each markdown file has a JSON twin 
 - Redactions, made at export: one home network prefix in a NEXUS-1 comment replaced with a visible marker. Account emails and ids left out; comment authors kept by display name.
 - Attachments listed by name only. The NEXUS-1 PDF (custos_conversation_launch_202610270923.pdf) was not saved: the download host was out of reach. Its source document is in eaprime1's Drive. The NEXUS-11 photo (moonring1_20261123_043730510.NIGHT.jpg) was not saved.
 - NEXUS-29 to 32 and a NEXUS-11 comment and photo were added under eaprime1's account on 2026-11-30, just after the first export; who or what added them is not recorded here.
+- The NEXUS export's `supersedes: 202611300915Z_jira-NEXUS` names the earlier NEXUS export (28 issues, taken 2026-11-30). It was not carried into the Maw and stays in the Claude project's custody/jira folder. This copy holds all 28 of those issues plus NEXUS-29 to 33 and one newer NEXUS-11 comment. The received files stay as exported.
 - `iteration-index.md` is Navigo's proposed sort of each issue into the 21st, 22nd or 23rd Iteration, by creation date. Not ruled.
 
 ## Components
