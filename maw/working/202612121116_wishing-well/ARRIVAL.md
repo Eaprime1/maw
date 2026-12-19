@@ -1,7 +1,7 @@
 # wishing-well
 
 Carbonite Timestamp: 202612121116 (UTC; Eric's local time 202612120316 Pacific)  
-State: 1/3 PLANK / WORK · ♦️ Diamond of Aces (Seed)  
+State: 1/3 PLANCK / WORK · ♦️ Diamond of Aces (Seed)  
 Chain of Custody: OPEN
 
 > **Public repo.** The maw repo is public. This well is for testing with Eric's own seeds. No guest seeds, names, keys, passwords, addresses or location data go here; guests wait for a private home.
@@ -10,7 +10,7 @@ Chain of Custody: OPEN
 - **Carried by:** Navigo, on Eric's pick of 2026-12-12: "maw branch with a note that it is public repo. we will be testing it with some of seeds."
 - **Form on arrival:** one Markdown file in `received/`. It is a public carbonite of the project-files draft: a public-repo note was added, the home line was updated, and a Drive folder inventory (and the call about it) was left out. The full draft stays in the project files.
 - **Pool:** working
-- **One-line signal:** a hope-themed seed intake: toss a seed with a wish, it holds in the well, the contributor gets a keepsake with a claim code, and only Eric's placet plants it as a bud in the cedar chest, with a growth log per plank.
+- **One-line signal:** a hope-themed seed intake: toss a seed with a wish, it holds in the well, the contributor gets a keepsake with a claim code, and only Eric's placet plants it as a bud in the cedar chest, with a growth log per planck.
 
 ## Testa Membrane
 

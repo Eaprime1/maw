@@ -3,7 +3,7 @@
 > **Public repo.** This copy lives in the public maw repo. Anything tossed into this well can be read by anyone. Test with your own seeds only; no guest names, keys, passwords, addresses or location data.
 
 - **Custody stamp:** `202612082219` (Pacific) · `202612090619` UTC
-- **Suit / plank:** ♦️ Diamond of Aces (Seed) · 1/3 PLANK (germ)
+- **Suit / planck:** ♦️ Diamond of Aces (Seed) · 1/3 PLANCK (germ)
 - **Status:** DRAFT for Eric's review. Dry run on paper only. Nothing was created, moved or changed in Drive, GitHub, Linear, Slack or anywhere else.
 - **Home:** maw repo, branch `wishing-well` (Eric's pick, 2026-12-12: "maw branch with a note that it is public repo. we will be testing it with some of seeds"). Public carbonite of the project-files draft `202612082219_wishing-well_seed-intake_DRAFT.md`.
 
@@ -29,7 +29,7 @@ So this draft keeps the wishing well and the hope theme, drops penumbra_stream a
 
 ## 2. What the intake does, in one paragraph
 
-Someone (you first, later a guest or another navigo) drops a seed into the well with a short wish attached. The well **holds** it; holding is the default, and nothing is planted on arrival. The contributor gets a keepsake back straight away, with a claim code to follow the seed. On your nod (placet), a seed is planted as a bud in the cedar chest and gets a growth log. Every time the bud moves a plank, the log gets one line, and the contributor can see it by their claim code. Seeds you don't plant stay in the well, dated and untouched; nothing is deleted.
+Someone (you first, later a guest or another navigo) drops a seed into the well with a short wish attached. The well **holds** it; holding is the default, and nothing is planted on arrival. The contributor gets a keepsake back straight away, with a claim code to follow the seed. On your nod (placet), a seed is planted as a bud in the cedar chest and gets a growth log. Every time the bud moves a planck, the log gets one line, and the contributor can see it by their claim code. Seeds you don't plant stay in the well, dated and untouched; nothing is deleted.
 
 ---
 
@@ -38,7 +38,7 @@ Someone (you first, later a guest or another navigo) drops a seed into the well 
 ```
  1 TOSS        2 HOLD           3 GIFT BACK        4 PLANT (your nod)     5 GROW
  contributor → the well keeps → keepsake returned → bud placed in the  → growth log line
- pastes seed   it, dated        with claim code      cedar chest           per plank move
+ pastes seed   it, dated        with claim code      cedar chest           per planck move
  + wish        (judicium)       (right away)         (placet)              (Germ → 3/3)
 ```
 
@@ -46,7 +46,7 @@ Someone (you first, later a guest or another navigo) drops a seed into the well 
 2. **Hold.** The toss lands in the well's holding list with its stamp. Status `judicium` (hold). Holding is cheap and safe; this is the brake on over-seeding.
 3. **Gift back.** Made at toss time, not at planting, so every contributor gets something even if the seed rests in the well a long while. See section 5.
 4. **Plant.** Only you move a seed from well to chest, with `placet`. A seed that needs work gets `emenda` and a note. You can plant several at once, at the pace you choose.
-5. **Grow.** A planted bud gets a growth log (section 6). Each plank move adds one dated line. The contributor's claim code shows them the log.
+5. **Grow.** A planted bud gets a growth log (section 6). Each planck move adds one dated line. The contributor's claim code shows them the log.
 
 **Brake (for "seeding more than we can build"):** the chest has a soft cap on buds in growth at once (suggest 3, matching the triad; your call). When the cap is full, new seeds still get their keepsake and wait in the well. Later this can read from the saturation tracker task ("htop for the project") so the cap follows how full things are.
 
@@ -105,17 +105,17 @@ Each planted bud gets one append-only growth log. Lines are never edited or remo
 GROWTH LOG · <seed name> · claim WW-<stamp>-<code>
 202612xxxxxx  tossed, holding (Germ)            judicium
 202612xxxxxx  planted as a bud in the cedar chest  placet
-202612xxxxxx  1/3 plank: <one line on what grew>
-202612xxxxxx  2/3 plank: ...
-202612xxxxxx  3/3 plank: ready for Prima Iteration
+202612xxxxxx  1/3 planck: <one line on what grew>
+202612xxxxxx  2/3 planck: ...
+202612xxxxxx  3/3 planck: ready for Prima Iteration
 ```
 
 Ways a contributor can follow it, simplest first:
 1. Open the log link on their keepsake (works if the home is a private repo they can see, or a page we publish without the seed text).
 2. Send their claim code back to the well and get the latest line (works for anyone, nothing shared).
-3. Later: a milestone ping to #custos in Slack when a plank moves (your call; needs the Slack hub).
+3. Later: a milestone ping to #custos in Slack when a planck moves (your call; needs the Slack hub).
 
-Plank names stay the ones you already use (Germ, 1/3, 2/3, 3/3, Crystallized), so no new words are added for growth stages.
+Planck names stay the ones you already use (Germ, 1/3, 2/3, 3/3, Crystallized), so no new words are added for growth stages.
 
 ---
 
@@ -154,7 +154,7 @@ The real dry run would do exactly this as files on a scratch branch, with your g
 | placet / judicium / emenda as statuses | your Latin lexeme list, as used in the after-pass form |
 | Stamp, conversation and navigo header lines | after-pass form draft (Dec 4) |
 | "What this is NOT" line → "must NOT be done with it" | Chachunk content request template |
-| Suit and plank labels; optional Linear mirror | custos seed-intake skill (the copy in the Drive folders) |
+| Suit and planck labels; optional Linear mirror | custos seed-intake skill (the copy in the Drive folders) |
 | Milestone ping shape | Custos Journey Management, item 10 |
 
 New words in this draft: **wishing well, keepsake, claim code, first ring.** The first three are plain English; "first ring" is the only coined term, and it can go if you'd rather say "first link".
@@ -167,6 +167,6 @@ New words in this draft: **wishing well, keepsake, claim code, first ring.** The
 2. **Who tosses:** only you and your navigo conversations at first, or guests too? (Guests push us to B.)
 3. **Chest cap:** how many buds growing at once? (Suggest 3.)
 4. **The gift back:** is one "first ring" line enough to start, or do you want a small hope-themed piece with each keepsake?
-5. **Following:** claim code only, or also #custos pings on plank moves?
+5. **Following:** claim code only, or also #custos pings on planck moves?
 
 *Enjoy the journey.*
