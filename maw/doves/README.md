@@ -1,7 +1,7 @@
 # doves: small missions that fly out and bring something back
 
 Carbonite Timestamp: 202612030415 (system stamp, UTC)
-State: 1/3 PLANK / WORK · Chain of Custody: OPEN
+State: 1/3 PLANCK / WORK · Chain of Custody: OPEN
 Tags: [stated] Eric · [proposed] Navigo · [observed] verified this session · [unknown]
 
 A **dove** is a mission small enough to run inside one conversation (or two

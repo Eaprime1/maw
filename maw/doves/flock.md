@@ -1,7 +1,7 @@
 # the flock: birds, markers and the roost
 
 Carbonite Timestamp: 202612030525 (system stamp, UTC)
-State: 1/3 PLANK / WORK · Chain of Custody: OPEN
+State: 1/3 PLANCK / WORK · Chain of Custody: OPEN
 Tags: [stated] Eric · [proposed] Navigo · [unknown]
 Everything here grows from Eric's note of 2026-12-03; nothing is ruled.
 
