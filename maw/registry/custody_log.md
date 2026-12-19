@@ -12,13 +12,21 @@ One fenced block per entry:
 
 ```yaml
 prima_clock: YYYYMMDDHHMM
-event:       arrive | route | fracture | advance | flush | leave | pinnacle | correction
+event:       arrive | route | fracture | advance | flush | leave | pinnacle | correction | redact | seal
 item:        <arrival folder, e.g. working/202609230702_example>
 from:        <source, or prior pool for a route>
-to:          <pool or plank reached>
+to:          <pool or planck reached>
 by:          <who — e.g. eaprime1, nav1>
 note:        <one line>
 ```
+
+Two events were added after the first entries, and both are already in use
+below:
+
+- `redact`: text in an arrival was replaced with visible markers (for example
+  because the repo is public). Originals stay in the carrier's pack.
+- `seal`: the owner's seal of a PR as a package, for merge only. It changes no
+  plank.
 
 ## Entries
 
@@ -63,23 +71,23 @@ note:        seals the PR package for merge only. The Columba Primoris submissio
 ```
 
 ```yaml
-prima_clock: 202610172135
+prima_clock: 202612120825
 event:       arrive
-item:        maw/working/202610172135_origin-shadow-seed/
-from:        device primehaven, old eaprime1/radix clones (~/radix, ~/mandelbrot/repo/radix), via ~/primehaven/vetting/radix/
-to:          1/3 PLANK / WORK, pool working
-by:          eaprime1, nav1 (Claude)
-note:        radix seed material needing upgrade; 7 source files + 1 witness copy. First carried in PR #3; recorded here with the clean restart at 202612111745.
+item:        maw/working/202612120025_taylinor-location-ledger/ (ARRIVAL.md, ledger.md, markers.md)
+from:        Drive portaque/now (Gemini notebook pass, 2026-12-11) via Navigo
+to:          1/3 PLANK / WORK (working)
+by:          Navigo (wrote the ledger on Eric's ask, 202612120004 PT)
+note:        Navigo-written ledger and marker report only; the 25 Drive files stay in Drive until Eric rules on the open questions in markers.md. Personal and account details left out because the repo is public. Draft PR, not sealed.
 ```
 
 ```yaml
-prima_clock: 202612111745
-event:       redact
-item:        maw/working/202610172135_origin-shadow-seed/
-from:        public arrival (PR #3, closed for a clean restart)
-to:          1/3 PLANK / WORK (no plank change)
-by:          eaprime1 (chose the clean restart), nav1 (Claude, made the edit)
-note:        the NotebookLM page-save held account details and no notes; ORIGIN - NotebookLM.carbonite.md stands in for it. The txt Works Cited Drive link and a session link are withheld. Masters kept in private custody. Nothing deleted.
+prima_clock: 202612190734
+event:       seal
+item:        PR #13 as a package: maw/working/202612120025_taylinor-location-ledger/ and its arrive entry (202612120825)
+from:        1/3 PLANK / WORK (working)
+to:          1/3 PLANK / WORK (working) (no plank change)
+by:          eaprime1 (owner; asked in the project chat, "unless there are issues 13 and 7 can be sealed .. so they are ready to merge", 202612190728 UTC; said yes to this entry 202612190733 UTC), Navigo (recorded)
+note:        "seals the PR package for merge only. Supersedes the 'Draft PR, not sealed' line of the 202612120825 arrive entry, which stays as written (append only). The 25 Drive files stay in Drive; the Tree name (markers.md question 2) stays open. Seal cue posted on the PR as ^^^sigillum, which triggers nothing yet."
 ```
 
 ### Legacy exception — the founding docs
@@ -93,3 +101,93 @@ git ls-tree -r --name-only f49467b maw/
 ```
 
 Files added to `maw/` after that commit are not part of this arrival.
+
+```yaml
+prima_clock: 202612031045
+event:       arrive
+item:        legacy/holding/202612031045_renovata-plan-v2
+from:        "Drive: RENOVATA_PLAN.md (.md master 1ReuIbzk…; Google Doc carbonite 1fBtZRUl…)"
+to:          1/3 PLANCK / legacy holding (maw of legacy)
+by:          eaprime1, Claude
+note:        "retired Renovata v2 plan carbonized: master picked, one carbonite, nothing deleted; suit and Planck are eaprime1's"
+```
+
+```yaml
+prima_clock: 202612031159
+event:       fracture
+item:        seeds/202612031159_renovata-toolset.md
+from:        legacy/holding/202612031045_renovata-plan-v2
+to:          1/3 PLANCK / seed (penumbra sacred seed type)
+by:          eaprime1, Claude
+note:        "Renovata tools do not exist yet; seed written from the plan at eaprime1's request (PR #7 review); source untouched"
+```
+
+```yaml
+prima_clock: 202612190734
+event:       seal
+item:        "PR #7 as a package: maw/legacy/, the Renovata v2 arrival (202612031045), maw/seeds/ and the renovata-toolset seed (202612031159)"
+from:        1/3 PLANCK / legacy holding (maw of legacy)
+to:          1/3 PLANCK / legacy holding (no plank change)
+by:          "eaprime1 (owner; asked in the project chat, 'unless there are issues 13 and 7 can be sealed .. so they are ready to merge', 202612190728 UTC; said yes to this entry 202612190733 UTC), Navigo (recorded)"
+note:        "seals the PR package for merge only. Adding legacy/ as a pool in prima.yaml and maw/ARRIVAL.md stays eaprime1's call; legacy/README.md marks it out-of-band for now. Seal cue posted on the PR as ^^^sigillum, which triggers nothing yet."
+```
+
+```yaml
+prima_clock: 202612190800
+event:       correction
+item:        spelling of "PLANK" in maw/ live docs (README.md, maw/README.md, maw/ARRIVAL.md, maw/working/README.md, maw/doves/, prima.yaml, docs/planck.md) and in the template line of this log; corrects the entries dated 202605191645, 202612031035, 202612091130, 202612091135, 202612120825 and 202612190734, which carry "PLANK" and stay as written
+from:        PLANK (misspelling, long-running)
+to:          PLANCK
+by:          eaprime1 (asked, project chat 202612030358 UTC), Navigo (recorded)
+note:        spelling corrected to Planck in PR #8. This entry replaces an earlier draft of the same correction that sat mid-log (stamped 202612031135) and was moved here to keep the log append-only. Entries logged after this one use Planck.
+```
+
+```yaml
+prima_clock: 202612080150
+event:       arrive
+item:        working/202612080150_23rd-iteration-seed
+from:        eaprime1 chat messages 202612080047 and follow-up (via navigo, Claude)
+to:          1/3 PLANCK / WORK
+by:          eaprime1, Claude
+note:        zero-point home for the 23rd Iteration seed (the tree); branch 23rd-iteration-seed is master, Linear and Jira hold pointers
+```
+
+```yaml
+prima_clock: 202612090432
+event:       correction
+item:        working/202612080150_23rd-iteration-seed
+from:        corrects the arrive entry at 202612080150
+to:          1/3 PLANCK / WORK (unchanged)
+by:          Claude
+note:        sources are three messages (202612080047, follow-up ~0148, 202612080204); the seed is a derived summary, one personal line left out
+```
+
+```yaml
+prima_clock: 202612121116
+event:       arrive
+item:        maw/working/202612121116_wishing-well/
+from:        project files (design draft 202612082219, Pacific)
+to:          1/3 PLANCK / WORK
+by:          eaprime1 (picked the maw branch, noted as public, 2026-12-12), Navigo (carried)
+note:        wishing-well seed intake design, public carbonite. Drive folder inventory left out of this copy. For testing with Eric's own seeds only while the repo is public. Placed at the end of the log on 202612190825 when main was merged in, since the log is append only.
+```
+
+```yaml
+prima_clock: 202610172135
+event:       arrive
+item:        maw/working/202610172135_origin-shadow-seed/
+from:        device primehaven, old eaprime1/radix clones (~/radix, ~/mandelbrot/repo/radix), via ~/primehaven/vetting/radix/
+to:          1/3 PLANCK / WORK, pool working
+by:          eaprime1, nav1 (Claude)
+note:        radix seed material needing upgrade; 7 source files + 1 witness copy. First carried in PR #3; recorded here with the clean restart at 202612111745.
+```
+
+```yaml
+prima_clock: 202612111745
+event:       redact
+item:        maw/working/202610172135_origin-shadow-seed/
+from:        public arrival (PR #3, closed for a clean restart)
+to:          1/3 PLANCK / WORK (no planck change)
+by:          eaprime1 (chose the clean restart), nav1 (Claude, made the edit)
+note:        the NotebookLM page-save held account details and no notes; ORIGIN - NotebookLM.carbonite.md stands in for it. The txt Works Cited Drive link and a session link are withheld. Masters kept in private custody. Nothing deleted.
+```
