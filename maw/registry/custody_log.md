@@ -161,3 +161,13 @@ to:          1/3 PLANCK / WORK (unchanged)
 by:          Claude
 note:        sources are three messages (202612080047, follow-up ~0148, 202612080204); the seed is a derived summary, one personal line left out
 ```
+
+```yaml
+prima_clock: 202612121116
+event:       arrive
+item:        maw/working/202612121116_wishing-well/
+from:        project files (design draft 202612082219, Pacific)
+to:          1/3 PLANCK / WORK
+by:          eaprime1 (picked the maw branch, noted as public, 2026-12-12), Navigo (carried)
+note:        wishing-well seed intake design, public carbonite. Drive folder inventory left out of this copy. For testing with Eric's own seeds only while the repo is public. Placed at the end of the log on 202612190825 when main was merged in, since the log is append only.
+```
