@@ -59,7 +59,7 @@ Built from the Gates package header and the Chachunk content request template, c
 ```
 WISHING WELL TOSS
 Stamp (YYYYMMDDHHMM):
-From (name or handle, optional; navigo name if from a conversation):
+From (public mode: eaprime1 or a navigo name only; no guest names here):
 Seed name (a few words):
 !! PUBLIC: anyone can read what you paste below. No keys, passwords,
 !! addresses, location data or other people's details.
@@ -72,7 +72,7 @@ Keep me posted? yes / no
 
 Rules on the form:
 - No keys, passwords, addresses or location data. The warning sits right above the paste box, as shown.
-- "From" is optional. A guest can stay anonymous and still follow their seed by claim code.
+- While the well lives in this public repo, "From" takes only eaprime1 or a navigo name, and guests do not toss. Once a private home exists, "From" becomes optional for guests, who can stay anonymous and still follow their seed by claim code.
 - The well records the choices and the stamp; the seed text itself goes only to the home you pick (Call 1).
 
 ---
