@@ -9,7 +9,7 @@ Chain of Custody: OPEN
 
 | Role | Where | Holds |
 | --- | --- | --- |
-| **Master** | this file, branch `23rd-iteration-seed` in `eaprime1/maw` | the content |
+| **Master** | this file, on `main` in `eaprime1/maw` (merged from branch `23rd-iteration-seed` in PR #10, Dec 19) | the content |
 | Carbonite | Linear, QRU-41 | a pointer back here, no content |
 | Carbonite | Jira, NEXUS-33 | a pointer back here, no content |
 
