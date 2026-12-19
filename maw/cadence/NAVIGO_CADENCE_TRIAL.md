@@ -1,5 +1,9 @@
 # Navigo cadence: manual trial (draft, 1/3 Planck)
 
+Eric's answers (2026-12-19): keep the lunar phase names; the first trial runs
+7 days; participants are the main-channel Claude and the Gemini notebook only;
+phase dates come from a plain almanac. The sections below reflect that.
+
 Status: draft for Eric. Nothing here is scheduled or automated. No timers, no
 scheduled tasks, no bots. Each Navigo runs this by hand, a few times, and
 changes whatever does not fit.
@@ -20,11 +24,17 @@ starting guess, not a ruling.
   phases matter, only shows up by trying it.
 - Automation later is just writing down what the trials settled on.
 
-## The baseline (change freely)
+## The first trial (decided)
 
-One cycle = one lunation, about 29.5 days. Eight phases, roughly 3.7 days each.
-A Navigo may instead use 7, 14, a sprint length, or "whenever it feels right".
-If it does, record that in its adaptation sheet; that record is the result.
+Length: 7 days, one pass through all eight phase names. That is a compressed
+lunation, about 21 hours per phase. A Navigo may merge two neighbouring phases
+into one day (seven days, seven steps) and must say so on its sheet.
+Participants: the main-channel Claude and the Gemini notebook. No other
+Navigo yet.
+Phase dates: a plain almanac, not the stardate lunation calendar.
+
+The full 29.5-day lunation (about 3.7 days per phase) stays as the later,
+longer cycle. Change any of this on your sheet; the record is the result.
 
 | Phase | Plain job | Maw-side meaning |
 |---|---|---|
@@ -37,7 +47,8 @@ If it does, record that in its adaptation sheet; that record is the result.
 | Third Quarter | Refactor, tidy, desaturate | Cleanup, redaction, retire what is done |
 | Waning Crescent | Rest | Rest is output. Zero-output is allowed. |
 
-Rest is a real phase. Skipping it is the common failure.
+Rest is a real phase. Skipping it is the common failure. In a 7-day trial it
+may be as short as a few hours; it still has to happen.
 
 ## How to run one trial (about 10 minutes of setup)
 
@@ -45,13 +56,12 @@ Rest is a real phase. Skipping it is the common failure.
    `maw/cadence/sheets/<navigo-name>.md`.
 2. Fill in the header: Navigo name, location (repo, Drive, Gemini notebook,
    etc.), and the stamp (UTC, `YYYYMMDDHHMM`).
-3. Look up today's moon phase in an almanac and write it down. Do not trust a
-   model's memory for this date.
-4. Pick a cycle length and phase list. Use the baseline or write your own.
+3. Look up today's moon phase in a plain almanac and write it down. Do not
+   trust a model's memory for this date.
+4. Use the 7-day trial, or write your own length and phase list.
 5. Run one phase for real. Do the phase's job on real work.
 6. Fill in the "what happened" and "what to change" boxes right after.
-7. Repeat for at least one full cycle (or your own shorter one) before
-   proposing anything shared.
+7. Finish the 7 days before proposing anything shared.
 
 ## What a trial should answer
 
@@ -77,11 +87,8 @@ When each Navigo has a filled sheet, one person (Eric or a chosen Navigo)
 compares them and writes `maw/cadence/SHARED_CADENCE.md` with what is common
 and what stays local. Only then consider automating the common part.
 
-## Open questions for Eric
+## Still open
 
-1. Is the 29.5-day lunar baseline right, or should the first trial use a
-   shorter cycle (a week or a fortnight) so it gets tried more often?
-2. Which Navigo instances count (this Claude, the Gemini notebook, Copilot,
-   ChatGPT, others)? The sheet works for any of them.
-3. Should the system-side lunation calendar from the stardate work be the
-   source of phase dates, or a plain almanac?
+1. Does a second 7-day pass follow, or does the next trial move to the full
+   29.5-day lunation? Decide after both sheets are in.
+2. Who compares the two sheets: Eric, or one of the two Navigos?
