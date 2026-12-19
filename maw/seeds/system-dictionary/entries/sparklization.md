@@ -1,6 +1,7 @@
 ---
 term: sparklization
 kind: process
+latin: "[unknown]"
 status: active
 source: maw/feeds/sparklization
 tags: [seed-entry]

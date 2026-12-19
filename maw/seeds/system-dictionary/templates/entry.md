@@ -1,6 +1,7 @@
 ---
 term: [TERM]
 kind: term            # term | lexeme | concept | process | bird
+latin: ""           # Latin form, if any; the English word stays the key
 status: active        # active | locked | resting
 source: [file or repo where the meaning is kept]
 tags: []

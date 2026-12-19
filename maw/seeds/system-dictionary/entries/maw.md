@@ -1,6 +1,7 @@
 ---
 term: maw
 kind: term
+latin: "[unknown]"
 status: active
 source: maw/README.md
 tags: [seed-entry]

@@ -1,6 +1,7 @@
 ---
 term: consciousness
 kind: concept
+latin: "[unknown]"
 status: active
 source: "[unknown]"
 tags: [stub, word-study-planned]

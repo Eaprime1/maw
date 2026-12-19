@@ -1,6 +1,7 @@
 ---
 term: fractalization
 kind: process
+latin: "[unknown]"
 status: active
 source: maw/feeds/fractalization
 tags: [seed-entry]

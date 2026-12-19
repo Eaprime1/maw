@@ -1,6 +1,7 @@
 ---
 term: crow
 kind: bird
+latin: "[unknown]"
 status: active
 source: maw/doves/flock.md
 tags: [seed-entry]

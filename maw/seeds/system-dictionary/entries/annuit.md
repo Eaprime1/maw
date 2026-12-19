@@ -1,6 +1,7 @@
 ---
 term: annuit
 kind: lexeme
+latin: annuit
 status: active
 source: maw/doves/README.md
 tags: [seed-entry]

@@ -1,4 +1,4 @@
-# setup for Copilot: system dictionary repo (draft)
+# setup for Copilot: glossarium repo (draft)
 
 Carbonite Timestamp: 202612140430 (system stamp, UTC)
 State: 1/3 PLANK / WORK · Chain of Custody: OPEN
@@ -8,7 +8,8 @@ Nothing here is created. Eric presses create, or says go. [stated]
 
 ## 1. Name and rules
 
-- Repo name: **left to Eric/Copilot** [unknown]. Candidates [proposed]: `lexis`, `concordia`, `thesaurus-systemae`. Avoid: "dictionary" alone (too generic) and any title that names the healing/sanctuary repo's subject.
+- Repo name: **glossarium** [stated 2026-12-19]. Public. Eric presses create; nothing is created yet.
+- Key rule: the English word is the key; the Latin form is a `latin:` field [stated 2026-12-19].
 - One line: "Every word the system uses has one place where its meaning is kept, and that place says where the word is used."
 - Visibility: public, no personal data. Terms only; no private Drive or chat links.
 - Spelling: **Planck**, not "plank".
@@ -42,4 +43,4 @@ New-term issue: term, kind, one-line use, source, who stated it, consent to publ
 
 ## 6. Verification gate
 
-Every entry has the five front-matter keys; every definition line has a tag; no `plank` spelling in new text; no private links (`grep -r "drive.google\|chatgpt.com" .` is empty).
+Every entry has the six front-matter keys (term, kind, latin, status, source, tags); every definition line has a tag; no `plank` spelling in new text; no private links (`grep -r "drive.google\|chatgpt.com" .` is empty).

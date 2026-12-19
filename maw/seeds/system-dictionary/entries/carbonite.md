@@ -1,6 +1,7 @@
 ---
 term: carbonite
 kind: term
+latin: "[unknown]"
 status: active
 source: maw/ARRIVAL.md
 tags: [seed-entry]

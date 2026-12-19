@@ -1,6 +1,7 @@
 ---
 term: nullification
 kind: process
+latin: "[unknown]"
 status: active
 source: maw/README.md
 tags: [seed-entry]

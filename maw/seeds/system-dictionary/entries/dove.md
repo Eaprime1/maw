@@ -1,6 +1,7 @@
 ---
 term: dove
 kind: term
+latin: "[unknown]"
 status: active
 source: maw/doves/README.md
 tags: [seed-entry]

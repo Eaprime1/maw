@@ -1,6 +1,7 @@
 ---
 term: planck
 kind: term
+latin: "[unknown]"
 status: active
 source: README.md
 tags: [seed-entry]

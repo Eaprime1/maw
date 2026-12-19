@@ -1,6 +1,7 @@
 ---
 term: pixelization
 kind: process
+latin: "[unknown]"
 status: active
 source: maw/feeds/pixelization
 tags: [seed-entry]

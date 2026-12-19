@@ -1,6 +1,7 @@
 ---
 term: sprig
 kind: term
+latin: "[unknown]"
 status: active
 source: maw/doves/branches.md
 tags: [seed-entry]
