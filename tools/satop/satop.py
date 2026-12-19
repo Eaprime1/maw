@@ -22,6 +22,12 @@ REPO_DIR must be a git clone with origin/main and, for PRs, refs/remotes/pr/N
 import argparse, collections, json, os, re, subprocess, sys, zipfile, io
 
 TEXT_EXT = {'.md', '.txt', '.yaml', '.yml', '.toml', '.html', '.docx', '.prime', '.json'}
+# The tracker's own folder holds its word lists and snapshots; reading them
+# would count the gauges' vocabulary as the repo's own words.
+SKIP_PREFIXES = ("tools/satop/",)
+
+def counted(path):
+    return os.path.splitext(path)[1].lower() in TEXT_EXT and not path.startswith(SKIP_PREFIXES)
 
 # --- word lists ------------------------------------------------------------
 LEXEME = re.compile(r"\bconscious\w*", re.I)          # D (the distressed lexeme)
@@ -186,7 +192,7 @@ def bar(v, full, width=20):
 def tree_files(repo, ref):
     out = []
     for line in git(repo, "ls-tree", "-r", "--name-only", ref).splitlines():
-        if os.path.splitext(line)[1].lower() in TEXT_EXT:
+        if counted(line):
             out.append(line)
     return out
 
@@ -201,7 +207,7 @@ def pr_text(repo, ref):
         if len(parts) < 2:
             continue
         st, path = parts[0], parts[-1]
-        if os.path.splitext(path)[1].lower() not in TEXT_EXT or st.startswith("D"):
+        if not counted(path) or st.startswith("D"):
             continue
         if st.startswith("A") or path.endswith(".docx"):
             res[path] = to_text(path, git(repo, "show", f"{ref}:{path}", binary=True))
