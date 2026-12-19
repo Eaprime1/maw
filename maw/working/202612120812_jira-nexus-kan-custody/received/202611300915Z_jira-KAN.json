@@ -1,0 +1,655 @@
+{
+  "custody": {
+    "carbonite_of": "Jira project KAN",
+    "source_site": "primalshadow.atlassian.net",
+    "project_key": "KAN",
+    "issue_count": 22,
+    "comment_count": 17,
+    "attachment_count": 0,
+    "issue_link_count": 0,
+    "export_time_utc": "2026-11-30T09:15:47Z",
+    "stamp": "202611300915Z",
+    "exported_by": "navigo_claude",
+    "method": "Atlassian connector, read only (JQL search, project = KEY ORDER BY key ASC); nothing in Jira was changed",
+    "content_format": "descriptions and comments as returned by the connector in markdown",
+    "redactions": "none",
+    "redaction_policy": "key values, passwords, street addresses and location data are left out; local network addresses replaced with a marker",
+    "attachments_note": "attachments listed by name only; none downloaded",
+    "author_note": "comment authors kept by display name only; account emails and ids left out"
+  },
+  "issues": [
+    {
+      "key": "KAN-1",
+      "id": "10014",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-1",
+      "type": "Task",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "priority": null,
+      "summary": "Task 1",
+      "labels": [],
+      "created": "2026-10-18T01:56:21.995-0700",
+      "updated": "2026-10-18T01:56:22.702-0700",
+      "parent": null,
+      "issue_links": [],
+      "attachments": [],
+      "description": "",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-2",
+      "id": "10015",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-2",
+      "type": "Task",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "priority": null,
+      "summary": "Task 2",
+      "labels": [],
+      "created": "2026-10-18T01:56:23.124-0700",
+      "updated": "2026-10-18T01:56:23.716-0700",
+      "parent": null,
+      "issue_links": [],
+      "attachments": [],
+      "description": "",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-3",
+      "id": "10016",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-3",
+      "type": "Subtask",
+      "status": "Idling",
+      "status_category": "In Progress",
+      "priority": null,
+      "summary": "Subtask 2.1",
+      "labels": [],
+      "created": "2026-10-18T01:56:24.018-0700",
+      "updated": "2026-10-18T01:56:24.586-0700",
+      "parent": null,
+      "issue_links": [],
+      "attachments": [],
+      "description": "",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-4",
+      "id": "10017",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-4",
+      "type": "Task",
+      "status": "Idling",
+      "status_category": "In Progress",
+      "priority": "Medium",
+      "summary": "Fix these 8 High and Medium  issues",
+      "labels": [
+        "API",
+        "Codacy",
+        "needs-shepherd"
+      ],
+      "created": "2026-10-18T02:14:35.099-0700",
+      "updated": "2026-10-18T21:53:01.586-0700",
+      "parent": null,
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nFix the 8 High and Medium issues reported by Codacy.\n\n### Context\n\nCodacy detected multiple issues in the repository. The findings are in these files:\n\n* `tools/scan_lexeme.sh`\n* `CLAUDE.md`\n* `tools/test_cue_parser.js`\n\n### Acceptance criteria\n\n* Resolve all 8 Codacy issues.\n* Update `tools/scan_lexeme.sh:38` to avoid the reported variable replacement issue if possible.\n* Review and fix the Codacy warnings in `CLAUDE.md` at:\n\n    * line 1\n    * line 70\n    * line 77\n    * line 137\n    * line 247\n    * line 253\n    \n* Fix the redundant `use strict` directive in `tools/test_cue_parser.js:1`.\n* Ensure the reported Codacy issues no longer appear.\n\n### Other information\n\nCodacy issue links:\n\n* [https://app.codacy.com/gh/Eaprime1/custos/issues/131547071818](https://app.codacy.com/gh/Eaprime1/custos/issues/131547071818)\n* [https://app.codacy.com/gh/Eaprime1/custos/issues/131498684221](https://app.codacy.com/gh/Eaprime1/custos/issues/131498684221)\n* [https://app.codacy.com/gh/Eaprime1/custos/issues/131498684222](https://app.codacy.com/gh/Eaprime1/custos/issues/131498684222)\n* [https://app.codacy.com/gh/Eaprime1/custos/issues/131498684217](https://app.codacy.com/gh/Eaprime1/custos/issues/131498684217)\n* [https://app.codacy.com/gh/Eaprime1/custos/issues/131512669255](https://app.codacy.com/gh/Eaprime1/custos/issues/131512669255)\n* [https://app.codacy.com/gh/Eaprime1/custos/issues/131517460878](https://app.codacy.com/gh/Eaprime1/custos/issues/131517460878)\n* [https://app.codacy.com/gh/Eaprime1/custos/issues/131548871245](https://app.codacy.com/gh/Eaprime1/custos/issues/131548871245)\n* [https://app.codacy.com/gh/Eaprime1/custos/issues/131498684214](https://app.codacy.com/gh/Eaprime1/custos/issues/131498684214)\n\n",
+      "comment_total": 3,
+      "comments": [
+        {
+          "id": "10000",
+          "author": "Eric Pace",
+          "created": "2026-10-18T19:59:24.395-0700",
+          "updated": "2026-10-18T19:59:24.395-0700",
+          "body": "Fixes pushed on branch `fix/kan-4-codacy` (commit e66026d), not yet merged.\n\n* `tools/scan_lexeme.sh:38`: replaced the `sed` indent with parameter expansion (SC2001). Scan output is byte-identical to before.\n* `tools/test_cue_parser.js:1`: removed the redundant `use strict`. 67 of 67 test rows still pass.\n* `CLAUDE.md`: added blank lines around headings and lists and a language on the one fenced block (MD022, MD032, MD040). No wording changed.\n\nCaveat: I could not read the 8 Codacy findings directly, so the CLAUDE.md fixes were matched with markdownlint, and the line numbers in this ticket no longer match the current file. Codacy needs to re-analyze the branch to confirm all 8 are gone. Leaving this in To Do until then."
+        },
+        {
+          "id": "10001",
+          "author": "Eric Pace",
+          "created": "2026-10-18T21:49:33.873-0700",
+          "updated": "2026-10-18T21:49:33.873-0700",
+          "body": "Draft PR opened: https://github.com/Eaprime1/custos/pull/468 (branch fix/kan-4-codacy).\n\nMoved To Do to In Progress by Claude, with the Shepherd's yes to open the PR.\n\nWhere: the PR, as a draft.  \nNext: a Codacy re-scan on the PR to confirm the 8 findings are cleared. I could not read Codacy's own list, so this is the real check. Then the Shepherd decides when to mark it ready."
+        },
+        {
+          "id": "10004",
+          "author": "Eric Pace",
+          "created": "2026-10-18T21:52:59.748-0700",
+          "updated": "2026-10-18T21:52:59.748-0700",
+          "body": "Checks on PR #468 (head e66026d), from the bots' own comments:\n\n* Codacy: \"Up to standards\", 0 new issues, complexity 0, duplication 0.\n* DeepSource: grade A on Security, Reliability, Complexity and Hygiene; all analyzers passed.\n* Review packet and Shepherd Considers checklist posted (0 of 3 files read).\n\nCaveat: Codacy's \"0 new issues\" says this PR adds none. It does not by itself prove the 8 existing findings are cleared on main. That shows on Codacy's dashboard after the merge.\n\nMoved In Progress to Idling by Claude, with needs-shepherd.  \nWhere: https://github.com/Eaprime1/custos/pull/468 (draft)  \nNext: Shepherd reads the 3 files on the checklist, marks the PR ready when satisfied, and says whether KAN-5 (48 issues) starts after."
+        }
+      ],
+      "children": []
+    },
+    {
+      "key": "KAN-5",
+      "id": "10018",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-5",
+      "type": "Task",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Fix these 48 issues",
+      "labels": [
+        "API",
+        "Codacy"
+      ],
+      "created": "2026-10-18T02:16:43.418-0700",
+      "updated": "2026-10-21T02:30:39.617-0700",
+      "parent": null,
+      "issue_links": [],
+      "attachments": [],
+      "description": "Multiple issues were detected by Codacy:\n\n### Occurrences\n\n* dungeon-master/chronicles/202606140000_the-third-aspect-arrives.md:44 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881842)\n* CLAUDE.md:107 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881840)\n* tools/ethics_check.md:20 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881833)\n* dungeon-master/custos-chronicle-master-plan.md:162 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881727)\n* CLAUDE.md:98 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881733)\n* CLAUDE.md:142 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881903)\n* CLAUDE.md:216 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881902)\n* CLAUDE.md:266 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881837)\n* LICENSE.md:11 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881780)\n* tools/ethics_check.md:25 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881760)\n* dungeon-master/chronicles/202606140000_the-third-aspect-arrives.md:63 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881853)\n* dungeon-master/chronicles/202607090707_the-atelier-door-opens.md:76 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881881)\n* dungeon-master/DM_RETURN.md:52 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881723)\n* dungeon-master/DM_RETURN.md:63 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881757)\n* tools/ethics_check.md:12 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881789)\n* CLAUDE.md:240 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881758)\n* CLAUDE.md:115 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881891)\n* .sovran/identity.md:24 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881806)\n* CLAUDE.md:74 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881772)\n* .sovran/identity.md:56 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881771)\n* dungeon-master/chronicles/202606140000_the-third-aspect-arrives.md:93 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881808)\n* dungeon-master/narrative-engine/conversation-template.md:62 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881887)\n* dungeon-master/chronicles/202606140000_the-third-aspect-arrives.md:67 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881809)\n* dungeon-master/chronicles/202606140000_the-third-aspect-arrives.md:74 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881782)\n* dungeon-master/chronicles/202607090707_the-atelier-door-opens.md:45 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881786)\n* dungeon-master/chronicles/202606140000_the-third-aspect-arrives.md:103 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881737)\n* dungeon-master/chronicles/202606140000_the-third-aspect-arrives.md:54 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881792)\n* dungeon-master/custos-chronicle-master-plan.md:200 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881851)\n* dungeon-master/chronicles/202606140000_the-third-aspect-arrives.md:85 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881867)\n* dungeon-master/chronicles/202607090707_the-atelier-door-opens.md:60 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881834)\n* dungeon-master/chronicles/202607090707_the-atelier-door-opens.md:84 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881896)\n* tools/ethics_check.md:7 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881755)\n* dungeon-master/custos-chronicle-master-plan.md:129 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881821)\n* CLAUDE.md:178 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881866)\n* CLAUDE.md:248 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881805)\n* dungeon-master/chronicles/202607090707_the-atelier-door-opens.md:125 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881892)\n* dungeon-master/custos-chronicle-master-plan.md:219 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881872)\n* CLAUDE.md:63 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881800)\n* tools/ethics_check.md:16 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881856)\n* CLAUDE.md:152 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881878)\n* dungeon-master/custos-chronicle-master-plan.md:134 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881761)\n* dungeon-master/chronicles/202607090707_the-atelier-door-opens.md:93 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881863)\n* CLAUDE.md:190 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881836)\n* LICENSE.md:16 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881795)\n* dungeon-master/chronicles/202607090707_the-atelier-door-opens.md:69 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881898)\n* LICENSE.md:34 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881803)\n* dungeon-master/chronicles/202607090707_the-atelier-door-opens.md:136 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881886)\n* .sovran/identity.md:44 - [Lists should be surrounded by blank lines](https://app.codacy.com/gh/Eaprime1/custos/issues/131548881754)\n\n",
+      "comment_total": 1,
+      "comments": [
+        {
+          "id": "10008",
+          "author": "Eric Pace",
+          "created": "2026-10-21T02:30:39.617-0700",
+          "updated": "2026-10-21T02:30:39.617-0700",
+          "body": "Where: Created draft PR [#476](https://github.com/Eaprime1/custos/pull/476) from current `main` for the 11 Markdown list-spacing findings in 3 files untouched by open cleanup PR #441. Insertions: `tools/ethics_check.md` (5), `LICENSE.md` (3), `.sovran/identity.md` (3); **non-whitespace characters preserved**. This is the first batch, not closure of all 48 findings.\n\nNext: Review PR #476's Codacy/CI report; after that reconcile the other 37 findings against PR #441 (and CLAUDE.md overlap with PR #468) before building further batches. Do not duplicate work or claim closure for findings already addressed in other branches.\n\nContributor note: this comment records work by ChatGPT Navigo and changes neither Jira status nor final seal."
+        }
+      ],
+      "children": []
+    },
+    {
+      "key": "KAN-6",
+      "id": "10019",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-6",
+      "type": "Task",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "priority": "Medium",
+      "summary": "Jira pipeline: one label vocabulary, Idling defined, ticket habits",
+      "labels": [
+        "glossary-update"
+      ],
+      "created": "2026-10-18T21:47:39.047-0700",
+      "updated": "2026-10-19T00:56:58.179-0700",
+      "parent": null,
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nBring the scattered label vocabularies (GitHub `sovran-labels.yml`, the Linear Suit and Plank groups, `CLAUDE.md` suits, and the Jira labels Codacy writes) into one document, and say what Idling means.\n\n### Context\n\n* Decided by the Shepherd on 2026-10-18: the extra pipeline stages ride on labels, not new statuses. Statuses stay To Do, In Progress, Idling, Done.\n* Idling is the Shepherd's parking spot: waiting on something, usually a flag for him, with the next step already prepared.\n* Repo labels are reused as-is wherever they exist, so one word means one thing in GitHub and in Jira.\n\n### Acceptance criteria\n\n* `docs/jira-pipeline.md` exists on a branch named for this key, with a draft PR.\n* Every label in the document names its origin: repo label, Linear, or new.\n* Open decisions are listed, not settled.\n\n### Links\n\n* Handoff: `claude/202610190355_jira_pipeline_handoff.md` (project docs)\n\n",
+      "comment_total": 2,
+      "comments": [
+        {
+          "id": "10002",
+          "author": "Eric Pace",
+          "created": "2026-10-18T21:50:51.641-0700",
+          "updated": "2026-10-18T21:50:51.641-0700",
+          "body": "Draft PR opened: https://github.com/Eaprime1/custos/pull/469 (branch docs/kan-6-jira-pipeline). Moved To Do to In Progress by Claude.\n\nWhere: the PR, as a draft; the file is docs/jira-pipeline.md.  \nNext: the Shepherd reads section 7 (what is not settled) and answers the suit-list question. Then this goes to Idling with needs-shepherd until he decides."
+        },
+        {
+          "id": "10005",
+          "author": "Eric Pace",
+          "created": "2026-10-19T00:56:58.179-0700",
+          "updated": "2026-10-19T00:56:58.179-0700",
+          "body": "The Shepherd's decisions from the conversation of 2026-10-19 (202610190754 UTC) are recorded in section 7 of docs/jira-pipeline.md, pushed to the same draft PR as commit 69c2068.\n\n* Starter tickets KAN-1 to KAN-3 stay as examples. SAM1 stays as the practice board.\n* The repo label system is primary; Jira follows it.\n* ultima recensio is the last step before oversight, then probatio. Probatio should start the soft-seal scans (proposed, not built).\n* Three words accepted but not live anywhere: refice (repair by plan), semina (sow the seed for a new conversation), sustine (hold back).\n* Checked: the held label exists but nothing reads it. The seal gate blocks only on template gaps, observation gaps, unresolved threads and failing or pending CI.\n\nWhere: https://github.com/Eaprime1/custos/pull/469 (draft), docs/jira-pipeline.md section 7. The wider notes page is in https://github.com/Eaprime1/custos/pull/471 (draft).  \nNext: the Shepherd reads section 7 and answers the suit-list question. Status stays In Progress; no status or label was changed by this comment."
+        }
+      ],
+      "children": []
+    },
+    {
+      "key": "KAN-7",
+      "id": "10020",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-7",
+      "type": "Task",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "priority": "Medium",
+      "summary": "Seed: the Machine, a Rube Goldberg test pinball for contributors",
+      "labels": [
+        "plank-germ",
+        "rube-machine",
+        "suit-seed"
+      ],
+      "created": "2026-10-18T21:47:44.536-0700",
+      "updated": "2026-11-01T17:35:54.977-0800",
+      "parent": null,
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nHold the first shape of a Rube Goldberg style automation test: a chain of small modules, one per voice or connector, that really run and are deliberately a little absurd. Contributors add their own module. Useful aspects are optional.\n\n### Context\n\n* The Shepherd's seed, 2026-10-18: humor with real function; neurodivergent-first; trauma-informed; a real emotional journey that stays inside safe bookends; a warning label on every module.\n* Anchors found in the repo: the Polar Radian System (trigonometry), the warning-label habit in `payment-demand`, the quest completion check, the Ethics Foundation.\n* Held as a Germ in the atelier. Nothing here is finished.\n\n### Acceptance criteria\n\n* `atelier/the-machine/` holds the seed, a module template, the warning-label scale and a few example modules, on a branch named for this key.\n* A draft PR is open. No module is run against a real system without the Shepherd's yes.\n* What could not be verified is said plainly.\n\n### Links\n\n* Anchors: `atelier/act-ii/The Polar Radian System.md`, `docs/plans/202609252039-rewards-and-flags-plan.md`, `atelier/ethics-foundation.md`\n\n",
+      "comment_total": 4,
+      "comments": [
+        {
+          "id": "10003",
+          "author": "Eric Pace",
+          "created": "2026-10-18T21:52:14.835-0700",
+          "updated": "2026-10-18T21:52:14.835-0700",
+          "body": "Draft PR opened: https://github.com/Eaprime1/custos/pull/470 (branch seed/kan-7-the-machine). Moved To Do to In Progress by Claude.\n\nWhere: the PR, as a draft; files are in atelier/the-machine/.  \nNext: the Shepherd reads the README's \"Open for the Shepherd\" list and answers. No module is run against a real system until he says yes in the PR."
+        },
+        {
+          "id": "10006",
+          "author": "Eric Pace",
+          "created": "2026-10-19T00:56:58.838-0700",
+          "updated": "2026-10-19T00:56:58.838-0700",
+          "body": "Two ideas from the Shepherd's conversation of 2026-10-19, held here as the seed grows. Nothing built.\n\n* **An expert Unexusi per tool.** The Codacy Unexusi would know all things Codacy, the project, and what they can do together with the other tools. The same for DeepSource. Open tools such as opencode or ollama could join the same way. DeepSource gives AI review on request (limits unchecked); Codacy offers requested scans, and its AI support was premium when last checked. Those settings are the Shepherd's to check.\n* **A socket for the testing facility.** A UL-inspired type-certification process is being built. The Machine keeps a spot where that facility connects. A draft station contract is in the notes page: input is the PR head commit; output is pass, fail or needs-shepherd with a one-line report; plus a cost class and the cue that calls it.\n\nWhere: draft PR https://github.com/Eaprime1/custos/pull/471 (.shepherd/notes.md, section \"Testing while in momentum\").  \nNext: the Shepherd decides whether this seed becomes the Epic for the Machine as a method. No status or label was changed."
+        },
+        {
+          "id": "10007",
+          "author": "Eric Pace",
+          "created": "2026-10-21T02:30:37.618-0700",
+          "updated": "2026-10-21T02:30:37.618-0700",
+          "body": "Where: PR [#470](https://github.com/Eaprime1/custos/pull/470) contains the Germ-stage Machine seed and has passed its contributor verification. GitHub checks including Codacy and GitGuardian reported success; no inline review threads were found. The PR has now been marked ready for formal review (no live modules executed).\n\nNext: Shepherd's **owner-authored soft readiness cue**, then independent oversight observation. First real module selection and any access to external systems remain separate owner decisions; not required to complete this seed.\n\nContributor note: this comment is a ChatGPT Navigo work record, not the owner's seal or merge instruction."
+        },
+        {
+          "id": "10034",
+          "author": "Eric Pace",
+          "created": "2026-11-01T17:35:54.977-0800",
+          "updated": "2026-11-01T17:35:54.977-0800",
+          "body": "Nine Germ subtasks added under this seed (KAN-14 to KAN-22) from the Narrative Engine conversation of 2026-11-01: three paths, narrative block, yield rule, Pandora soil loop, AI lens candidates, engine ladder, standard battery, sorter, and Practice build 1 (prima-clock stamp on a Wikipedia page).\n\nWhere: Jira only. No files, branch or PR were touched. Existing scope of this seed and PR #470 are unchanged.    \nNext: the Shepherd answers the open items in KAN-14, KAN-18, KAN-20 and KAN-22; Practice build 1 runs next."
+        }
+      ],
+      "children": [
+        "KAN-14",
+        "KAN-15",
+        "KAN-16",
+        "KAN-17",
+        "KAN-18",
+        "KAN-19",
+        "KAN-20",
+        "KAN-21",
+        "KAN-22"
+      ]
+    },
+    {
+      "key": "KAN-8",
+      "id": "10027",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-8",
+      "type": "Epic",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Epic: Harmony, a server format where every server has a UI for the Shepherd",
+      "labels": [
+        "harmony",
+        "plank-germ",
+        "suit-seed"
+      ],
+      "created": "2026-10-30T18:45:21.994-0700",
+      "updated": "2026-10-31T04:17:12.719-0700",
+      "parent": null,
+      "issue_links": [],
+      "attachments": [],
+      "description": "**Opened 202610310145 UTC (18:45 Pacific, 2026-10-30, as Jira stamped it) at the Shepherd's yes**, from his review comments on custos PR 471 (`.shepherd/liminal-jira-202610310011.md`). Corrected: the first text gave 01:50 by guess.\n\n**The Shepherd's words, kept close**\n\n* Discord is not a server. It is a good idea, and it starts from a **harmony server format**.\n* **Every server must give the Shepherd a way to interact: a simple UI at minimum.**\n* The Discord server would be a Discord server built from the harmony format.\n* A server he thinks is running, and restarts on its own, may already exist. It is likely something he has not finished.\n* It is a large build. Open the Epic now; tackle the PRs as a group later.\n\n**What is not known yet (nothing here is a finding)**\n\n* What \"harmony\" is. It is not in this session's material, so the format is not described here.\n* Which server is the self-restarting one, where it runs, and what state it is in.\n\n**Children: none yet.** First candidates, only if the Shepherd agrees:\n\n1. Inventory the self-restarting server (where, what it does, what is unfinished).\n2. Write down the harmony server format, in the Shepherd's words.\n3. Define the \"simple UI at minimum\" every server must meet.\n4. Discord as the first harmony server.\n\nMade in conversation, stage 1/3 plank-germ. Recorded here by the Claude navigo (nav1).",
+      "comment_total": 3,
+      "comments": [
+        {
+          "id": "10020",
+          "author": "Eric Pace",
+          "created": "2026-10-30T20:15:30.972-0700",
+          "updated": "2026-10-30T20:15:30.972-0700",
+          "body": "**202610310315 UTC (Claude navigo, nav1). Record only, not a seal.**\n\nThe Shepherd asked, in a review comment on custos PR 471, for the working copy of this Epic to go to the antigravity navigo, in a dotfolder `.antigravity`. Done in the custos repo (PR 471, commit `ebc1650`): `.antigravity/README.md` and `.antigravity/harmony-discord-semina.md`. No secrets or addresses in either.\n\nThe Shepherd also gave the larger build three stages: 1/3 voices of navigo, 2/3 manos of navigo, 3/3 open. Recorded in the semina as he said it. No Jira structure was changed for this.\n\nThe antigravity navigo is not signed in to Jira yet, so notes on its work will be mirrored here by the Claude navigo or the Shepherd. Still unknown: what harmony is, and where the self-restarting server runs."
+        },
+        {
+          "id": "10021",
+          "author": "Eric Pace",
+          "created": "2026-10-30T23:13:40.572-0700",
+          "updated": "2026-10-30T23:13:40.572-0700",
+          "body": "Claude navigo, 2026-10-31: at the Shepherd's yes, the server custos is woven into this Epic. It is a queen concept at the 1/3 plank, the womb where new server ideas start (not where all servers end up). Seed: `atelier/server-custos-queen-seed.md` in custos. Also recorded: the Shepherd's descriptor for the voices of navigo, `navigo(shepherd)_gemini(undershepherd)`, as a partial one. The description of this Epic was not changed."
+        },
+        {
+          "id": "10028",
+          "author": "Eric Pace",
+          "created": "2026-10-31T04:17:12.719-0700",
+          "updated": "2026-10-31T04:17:12.719-0700",
+          "body": "**A thought from the Shepherd, 202610311109 UTC** (review comment on custos#503, on the PR-observer divergence seed): the project is in shadow; when **primal** launches, much of the shadow content launches in primal's \"31 cents flat\" spectrum, so the launch spreads out. Primal breaks the trail and the rest follows in its wake, near simultaneously. The jazz/music idea becomes a spectrum layer, or a first discordance that can learn to harmonize: a harmonization process, primal as the first note of a large symphony.\n\nRecorded in `atelier/divergence/pr-observer-seed.md` under \"Added later\". Nothing defined or built; \"31 cents flat\" is not yet grounded in the repo. Related to this Epic's harmony theme."
+        }
+      ],
+      "children": []
+    },
+    {
+      "key": "KAN-9",
+      "id": "10028",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-9",
+      "type": "Epic",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Feed: open items from PR 471",
+      "labels": [],
+      "created": "2026-10-30T23:13:20.037-0700",
+      "updated": "2026-10-30T23:13:54.874-0700",
+      "parent": null,
+      "issue_links": [],
+      "attachments": [],
+      "description": "A feed (a well) for things that need doing, in the Shepherd's words \"something specific to Jira\". Opened at the Shepherd's yes on 2026-10-31. Each child is a seed or open item filed in the repo; none is built.\n\nRepo seeds: `atelier/` (queen, risk level, balance and pressure, connector experts), `.perplexity/system-email-seed.md`, `.claude/conversations.md`.",
+      "comment_total": 1,
+      "comments": [
+        {
+          "id": "10022",
+          "author": "Eric Pace",
+          "created": "2026-10-30T23:13:54.874-0700",
+          "updated": "2026-10-30T23:13:54.874-0700",
+          "body": "Claude navigo, 2026-10-31: opened at the Shepherd's yes (\"yes on jira feed\"). Children created with it: KAN-10 (content risk level), KAN-11 (balance and pressure), KAN-12 (mulberry repo plan for Copilot), KAN-13 (system email, Perplexity). All are To Do, with no status or label changes. The Shepherd's print-option idea is deferred until the Latin lexeme update and has no ticket. The Windows offline word processor was proposed and not yet answered, so it has no ticket either."
+        }
+      ],
+      "children": [
+        "KAN-10",
+        "KAN-11",
+        "KAN-12",
+        "KAN-13"
+      ]
+    },
+    {
+      "key": "KAN-10",
+      "id": "10029",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-10",
+      "type": "Task",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Content risk level: ask the creator, strict fail-to-safe default",
+      "labels": [],
+      "created": "2026-10-30T23:13:35.099-0700",
+      "updated": "2026-10-30T23:13:35.189-0700",
+      "parent": "KAN-9",
+      "issue_links": [],
+      "attachments": [],
+      "description": "Seed: `atelier/risk-level-seed.md`. Levels, where the level is recorded and who can lower it are not scoped. Nothing built.",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-11",
+      "id": "10030",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-11",
+      "type": "Task",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Balance and pressure: take it as a conversation seed",
+      "labels": [],
+      "created": "2026-10-30T23:13:36.403-0700",
+      "updated": "2026-10-30T23:13:36.484-0700",
+      "parent": "KAN-9",
+      "issue_links": [],
+      "attachments": [],
+      "description": "Seed: `atelier/balance-pressure-seed.md`. Ground the term through a lexeme issue before claiming it is a peer of pressure.",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-12",
+      "id": "10031",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-12",
+      "type": "Task",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Mulberry repo plan, for GitHub Copilot to build",
+      "labels": [],
+      "created": "2026-10-30T23:13:37.769-0700",
+      "updated": "2026-11-02T18:09:55.977-0800",
+      "parent": "KAN-9",
+      "issue_links": [],
+      "attachments": [],
+      "description": "The Shepherd wants a mulberry repo built and would give the plan to GitHub Copilot (a possible navigo for it). The plan is not yet written. A commission needs the four items in CLAUDE.md (mission, files to read, completion check, PR format).",
+      "comment_total": 1,
+      "comments": [
+        {
+          "id": "10037",
+          "author": "Eric Pace",
+          "created": "2026-11-02T17:58:27.371-0800",
+          "updated": "2026-11-02T18:09:55.959-0800",
+          "body": "^omnes \n\nThe Mulberry repo is set up and available. Please review the repository, evaluate its current state, and produce a report that will inform the development of a forward plan for the repository."
+        }
+      ],
+      "children": []
+    },
+    {
+      "key": "KAN-13",
+      "id": "10032",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-13",
+      "type": "Task",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "System email for the project, started by Navigo Perplexity",
+      "labels": [],
+      "created": "2026-10-30T23:13:38.968-0700",
+      "updated": "2026-10-30T23:13:39.337-0700",
+      "parent": "KAN-9",
+      "issue_links": [],
+      "attachments": [],
+      "description": "Seed: `.perplexity/system-email-seed.md`. Provider, one-account-per-person terms and forwarding rules are not known.",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-14",
+      "id": "10045",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-14",
+      "type": "Subtask",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Three paths: normal (a spectrum), short, long/ludicrous",
+      "labels": [
+        "plank-germ",
+        "rube-machine",
+        "suit-seed"
+      ],
+      "created": "2026-11-01T17:35:36.256-0800",
+      "updated": "2026-11-01T17:35:36.494-0800",
+      "parent": "KAN-7",
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nStart here. Every iteration can go the normal way, the short way, or the long way. The choice has a solution already, so the choice can be made.\n\n### From Eric (202611011734)\n\n* Normal is itself a spectrum. In math and statistics there are several kinds of \"normal\" (mean, median, mode, others). The options branch out of normal.\n* One end is an instant way. The other end is the ludicrous long way.\n* Build the three options from what already exists (the normal).\n\n### Held, not filled\n\n* How many options sit inside the normal spectrum is not fixed. The AI-expanded draft listed four; those were not Eric's.\n* The draft's \"seven pathways\" is not adopted.\n\n### Acceptance (proposed)\n\n* One page that names the three paths and how each is chosen.\n* Proved on Practice build 1 (the prima-clock stamp), not on paper alone.\n\n",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-15",
+      "id": "10046",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-15",
+      "type": "Subtask",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Narrative block: a narrative section in every document",
+      "labels": [
+        "plank-germ",
+        "rube-machine",
+        "suit-seed"
+      ],
+      "created": "2026-11-01T17:35:38.065-0800",
+      "updated": "2026-11-01T17:35:38.190-0800",
+      "parent": "KAN-7",
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nEvery document gets a section for narrative. Eric has not yet put together a dedicated narrative process.\n\n### From Eric\n\n* Narrative does not have to make sense. It does need to anchor, so the risk of an issue is slim.\n* The section logs which path an iteration took.\n\n### Held, not filled\n\n* Fields (path chosen, anchor, checkpoint result, soil sent) are a proposal from the review, not decided.\n* This applies to all documents, not only the Machine.\n\n### Acceptance (proposed)\n\n* A short template that can be pasted into any document.\n* Used once on a real document.\n\n",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-16",
+      "id": "10047",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-16",
+      "type": "Subtask",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Yield rule: longer path, more and better seeds",
+      "labels": [
+        "plank-germ",
+        "rube-machine",
+        "suit-seed"
+      ],
+      "created": "2026-11-01T17:35:39.401-0800",
+      "updated": "2026-11-01T17:35:39.497-0800",
+      "parent": "KAN-7",
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nEric's own mechanic: the document enters the Pandora seed generator and chooses a path. A longer path gives more seeds and better seeds.\n\n### Why it is its own ticket\n\nThe AI-expanded Master Specification dropped this rule. It was found missing in the 202611011608 review.\n\n### Held, not filled\n\n* \"Better\" is undefined. How seeds are counted and judged is open.\n\n### Acceptance (proposed)\n\n* A stated rule linking path length to seed count and quality.\n* Checked on Practice build 1.\n\n",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-17",
+      "id": "10048",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-17",
+      "type": "Subtask",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Pandora soil loop: leftovers become soil for the next seeds",
+      "labels": [
+        "plank-germ",
+        "rube-machine",
+        "suit-seed"
+      ],
+      "created": "2026-11-01T17:35:40.802-0800",
+      "updated": "2026-11-01T17:35:40.918-0800",
+      "parent": "KAN-7",
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nContent that does not fit or lacks enough to build out becomes soil. That includes duplicate, excess and redundant material. The soil feeds the next seeds.\n\n### From Eric\n\n* Seeds come from the document plan for the concepts in the document.\n* Leftovers are kept, never discarded.\n\n### Held, not filled\n\n* Where soil is stored, and how it is searched, is open.\n* Check against existing Pandora work in the project before building anything new.\n\n### Acceptance (proposed)\n\n* One real batch sorted into seeds and soil, with the soil kept somewhere findable.\n\n",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-18",
+      "id": "10049",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-18",
+      "type": "Subtask",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Lens candidates from the AI expansion (Eric to accept or soil)",
+      "labels": [
+        "plank-germ",
+        "rube-machine",
+        "suit-seed"
+      ],
+      "created": "2026-11-01T17:35:42.210-0800",
+      "updated": "2026-11-01T17:35:42.332-0800",
+      "parent": "KAN-7",
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nFour ideas that came from the \"what ideas do you find\" prompt. They are AI-added, not Eric's. Each is held until Eric accepts it or sends it to soil.\n\n### Candidates\n\n* **Anchor ratio:** the more absurd the path, the stronger the anchor must be. Could be stated as a test.\n* **Friction as currency:** friction collected on a path raises the value of the seed. Might connect to the economy thread (NEXUS-18); that thread's content was not checked.\n* **Result-first:** define the exact output first, then build the route backward.\n* **Mycelial listening:** the soil signals what the next seeds are missing.\n\n### Acceptance (proposed)\n\n* Each candidate is marked accepted, soil, or later by Eric.\n\n",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-19",
+      "id": "10050",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-19",
+      "type": "Subtask",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Engine ladder: start from the simplest real engine",
+      "labels": [
+        "plank-germ",
+        "rube-machine",
+        "suit-seed"
+      ],
+      "created": "2026-11-01T17:35:43.717-0800",
+      "updated": "2026-11-01T17:35:43.859-0800",
+      "parent": "KAN-7",
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nStart from the simplest engine, like the one on a fireplace fan, then add random, reality and the ludicrous.\n\n### From Eric\n\n* It must have real function.\n* The function can be a simple statement built a letter at a time, a single word, or as complex as a technical manual.\n\n### Held, not filled\n\n* The ladder steps between the simplest engine and the ludicrous one are not defined.\n\n### Acceptance (proposed)\n\n* The simplest engine is built first, doing one real thing, before anything elaborate.\n\n",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-20",
+      "id": "10051",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-20",
+      "type": "Subtask",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Standard battery: one shared design so parts from different makers fit",
+      "labels": [
+        "plank-germ",
+        "suit-seed"
+      ],
+      "created": "2026-11-01T17:35:45.177-0800",
+      "updated": "2026-11-01T17:35:45.677-0800",
+      "parent": "KAN-7",
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nEric's note (202611011734): the companies that make battery-powered tools standardized their products on one battery design.\n\n### Held, not filled\n\n* What this is an analogy for is not yet stated. One possible reading is a shared interface that every path, module or connector plugs into. That is a guess for Eric to confirm or replace.\n\n### Acceptance (proposed)\n\n* Eric says what the battery stands for in this project, in his own words.\n\n",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-21",
+      "id": "10052",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-21",
+      "type": "Subtask",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Sorter: route work to the right system (Jira, Linear, GitHub, Drive)",
+      "labels": [
+        "plank-germ",
+        "suit-seed"
+      ],
+      "created": "2026-11-01T17:35:47.047-0800",
+      "updated": "2026-11-01T17:35:47.169-0800",
+      "parent": "KAN-7",
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nEric's note (202611011734): the way work was divided across the connected systems was good, and that division is one aspect of the sorter concept.\n\n### Held, not filled\n\n* No rules are written. The 202611011608 snapshot shows the current split: Jira for tracking, Linear (QRU) for the branch tracker, GitHub for files and PRs, Drive for storage.\n* Compare with the existing Custos routing role before adding anything.\n\n### Acceptance (proposed)\n\n* A short list of what goes where, confirmed by Eric.\n\n",
+      "comment_total": 0,
+      "comments": [],
+      "children": []
+    },
+    {
+      "key": "KAN-22",
+      "id": "10053",
+      "url": "https://primalshadow.atlassian.net/browse/KAN-22",
+      "type": "Subtask",
+      "status": "To Do",
+      "status_category": "To Do",
+      "priority": "Medium",
+      "summary": "Practice build 1: prima-clock stamp on a Wikipedia page, one step per digit",
+      "labels": [
+        "plank-germ",
+        "rube-machine",
+        "suit-seed"
+      ],
+      "created": "2026-11-01T17:35:48.555-0800",
+      "updated": "2026-11-01T20:01:36.057-0800",
+      "parent": "KAN-7",
+      "issue_links": [],
+      "attachments": [],
+      "description": "### Summary\n\nFirst small build, to figure out the process. Take a Wikipedia page and do something different for each digit of a prima-clock stamp (YYYYMMDDHHMM, 12 digits). Candidate steps: page metadata, the permalink, others. Setup is done now; the build is the next message.\n\n### From Eric (202611011734)\n\n* Testing on Wikipedia pages could serve two or more missions at once. Which missions is for Eric to name.\n* The prima-clock stamp is the practice process.\n\n### Plan (proposed)\n\n* Normal way: the existing stamp, done as it is today.\n* Short way: the stamp produced in one automatic step.\n* Ludicrous way: a chain with one different step per digit that ends in the same stamp.\n* Reality checkpoint: the result matches YYYYMMDDHHMM.\n* A Wikipedia permalink (the oldid URL) points to one fixed revision, so it can serve as a real anchor.\n\n### Care\n\n* Wikipedia text is CC BY-SA: keep any quoted text short and attributed. Metadata and links need no copying.\n\n### Acceptance (proposed)\n\n* All three paths run on one page and land on the same checkpoint.\n* What could not be verified is said plainly.\n\n",
+      "comment_total": 2,
+      "comments": [
+        {
+          "id": "10035",
+          "author": "Eric Pace",
+          "created": "2026-11-01T19:20:24.561-0800",
+          "updated": "2026-11-01T19:20:33.160-0800",
+          "body": "First run, 2026-11-01 evening. Source: a mobile print (PDF) of the Wikipedia page \"Rube Goldberg Machine Contest\", saved 18:31 PST. The permalink Eric sent (oldid=1382085651) is for the page \"Rube Goldberg machine\", a different page; it could not be opened with the available tools, so it is recorded but unchecked.\n\nVerified (5 of 12 fields, plus the stamp format): title; URL (from search results, not the print); 8 sections (Judging, History, International Influence, Past tasks, National collegiate contest winners, National High School Winners, References, External links); 19 references; 3 external links.  \nNot verified (7 of 12): page ID, permalink for this page, last revision date, creation date, page length, categories, language links (the print has none of this metadata).\n\nFinding: the normal path (record by hand from the print) and the 12-step chain gave the same record, so the gaps come from the source, not the path. The short path (one API call) is blocked for the assistant's tools. For the template: capture the permalink and page information at gather time.\n\nWhere: Jira only. Next: Eric confirms which page counts as test 1 and sends page information for it; then the checkpoint (permalink opens the same revision) can be closed."
+        },
+        {
+          "id": "10036",
+          "author": "Eric Pace",
+          "created": "2026-11-01T20:01:36.057-0800",
+          "updated": "2026-11-01T20:01:36.057-0800",
+          "body": "**Run 2: \"Rube Goldberg machine\" (test page 1). 12-field record from Eric's Page information + printed PDF.**\n\n1. Title: Rube Goldberg machine (PDF title)\n2. URL: en.wikipedia.org/wiki/Rube_Goldberg_machine\n3. Page ID: 195353 (Page information)\n4. Permalink: oldid=1382085651 (matches the print footer; not opened by me)\n5. Last edit: 14:30, 26 October 2026, SleepyRedHair (timezone not stated)\n6. Created: 21:10, 12 March 2003, Nixdorf\n7. Sections: History, Competitions, In popular culture, See also, References, External links (6)\n8. Length: 21,162 bytes\n9. References: 34 (numbered 1-34 in print)\n10. External links: 5\n11. Categories: 8 hidden, listed in Page information. Visible categories not in the print.\n12. Language links: not shown in print. NOT VERIFIED.\n\n**Result:** 11 of 12 fields verified, 1 not (language links). Run 1 was 5 of 12, so capturing the info page + permalink at gather time fixed most of the gap.\n\n**Anchor catch:** reference 14 points to http://localhost/rube-goldberg-contests/, a broken link on the live page. This fits the hidden category \"CS1: unfit URL\".\n\n**Where:** record complete except language links and visible categories (a mobile print drops both).\n**Next:** Eric to decide whether stamp time is UTC or local; add visible categories + language count to the gather template; then run the 12-digit chain."
+        }
+      ],
+      "children": []
+    }
+  ]
+}
