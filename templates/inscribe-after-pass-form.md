@@ -6,7 +6,7 @@ entity:    [contributor handle or name]
 witnessed: false
 ---
 
-<!-- Template: replace every bracketed value and YYYY placeholder when you copy this form. -->
+<!-- Template: when you copy this form, fill in every bracketed value and every YYYY field. -->
 
 # Inscribe — After-Pass Form
 
