@@ -43,16 +43,6 @@ note:        ten files received as uploads, kept unedited under received/. radix
 ```
 
 ```yaml
-prima_clock: 202612031135
-event:       correction
-item:        spelling of "PLANK" in maw/ docs and in the entry above
-from:        PLANK (misspelling, long-running)
-to:          PLANCK
-by:          eaprime1, nav1
-note:        spelling corrected to Planck (Eric, 202612031135 UTC); earlier entries stay as written
-```
-
-```yaml
 prima_clock: 202612091130
 event:       redact
 item:        maw/working/202612031035_columba-primoris-packet/received/ (3 files)
@@ -132,4 +122,14 @@ from:        1/3 PLANCK / legacy holding (maw of legacy)
 to:          1/3 PLANCK / legacy holding (no plank change)
 by:          "eaprime1 (owner; asked in the project chat, 'unless there are issues 13 and 7 can be sealed .. so they are ready to merge', 202612190728 UTC; said yes to this entry 202612190733 UTC), Navigo (recorded)"
 note:        "seals the PR package for merge only. Adding legacy/ as a pool in prima.yaml and maw/ARRIVAL.md stays eaprime1's call; legacy/README.md marks it out-of-band for now. Seal cue posted on the PR as ^^^sigillum, which triggers nothing yet."
+```
+
+```yaml
+prima_clock: 202612190800
+event:       correction
+item:        spelling of "PLANK" in maw/ live docs (README.md, maw/README.md, maw/ARRIVAL.md, maw/working/README.md, maw/doves/, prima.yaml, docs/planck.md) and in the template line of this log; corrects the entries dated 202605191645, 202612031035, 202612091130 and 202612091135, which carry "PLANK" and stay as written
+from:        PLANK (misspelling, long-running)
+to:          PLANCK
+by:          eaprime1 (asked, project chat 202612030358 UTC), Navigo (recorded)
+note:        spelling corrected to Planck in PR #8. This entry replaces an earlier draft of the same correction that sat mid-log (stamped 202612031135) and was moved here to keep the log append-only. Entries logged after this one use Planck.
 ```
