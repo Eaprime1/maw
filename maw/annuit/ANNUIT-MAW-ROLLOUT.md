@@ -1,13 +1,13 @@
-# ANNUIT — every location makes its maw · and the Convergence Call
+# CONVERGENCE CALL — every location makes its maw, and thesis seeds are gathered
 
 Carbonite Timestamp: 202612140423 (UTC)  
 State: 1/3 PLANK / WORK  
 Chain of Custody: OPEN  
-**DRAFT. Not sent. Not ratified.** Eric approves before this goes to any other repo or location. "Annuit" is used here in the sense of the dispatch ([stated] Eric: an ANNUIT to all locations); whether it also counts as a formal ratification in the custos sense is Eric's call [unknown].
+**DRAFT. Not sent. Not sealed.** [stated] Eric (2026-12-19): this goes out as a plain Convergence Call, **not** as "annuit", until he seals it. If he seals it later, it can be reissued as an annuit then. Nothing here is sent to anyone from this draft. (The folder name `maw/annuit/` is from the first draft and can be renamed.)
 
 ## To
 
-All locations that hold or will hold THE/UNEXUS material: repos (custos, lexicon, nullus, naught, and others), the Google Drive, Claude and Gemini projects, devices. The recipient list is Eric's to confirm [unknown]; nothing is sent to anyone from this draft.
+[stated] Eric (2026-12-19): the first recipients are **custos**, **lexicon** and the **Drive maw**. Eric pastes it into each by hand; no bot, PR or dove sends it. Other locations (nullus, naught, other projects, devices) can follow later at his word.
 
 ## The ask (part 1: make your maw)
 
@@ -58,11 +58,14 @@ A seed is a thesis. It carries no authority. Eric reads them together and decide
 
 [proposed] The maw is already the intake in the custody chain. Giving each location its own keeps arrivals local, logged and recoverable, and the convergence call lets four unbuilt ideas gather before any of them hardens.
 
-## Open before sending (Eric)
+## Decided (Eric, 2026-12-19)
 
-- Recipient list and delivery route (repo issue, PR, dove, paste into each project)?
-- Does this go as "annuit" (approval) or as a plain call until your seal?
+- Goes out as a plain Convergence Call, not "annuit", until he seals it.
+- Recipients: custos, lexicon, Drive maw. Delivery: pasted by hand. Nothing is sent yet.
+
+## Still open
+
 - Deadline: none proposed. [proposed] open call, reviewed at the next turn.
-- PR #20 already has a Drive-specific guide for Gemini; merge #20 before this goes out, so the links resolve.
+- Merge order is Eric's: PR #20 (the guides this call links to) comes before this one, so the links resolve.
 
 ∞
