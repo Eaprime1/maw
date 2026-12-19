@@ -1,6 +1,7 @@
 # Maw and custos process review
 
 Carbonite Timestamp: 202612121120 (UTC; Eric's local 202612120320 PST)
+Snapshot note: written 2026-12-12. By 2026-12-19 PRs #7, #8, #10, #13 and #27 (log vocabulary now lists `redact` and `seal`) have merged, so parts of sections 1, 4 and 5 are history. Section 3 corrected 2026-12-19 after a review comment.
 State: 1/3 Planck / WORK (a draft review, not a pinnacle) · Chain of Custody: OPEN
 Prepared by: Navigo (Claude), overnight batch, while Eric sleeps.
 Tags: [observed] checked this session · [stated] Eric's words, from project notes · [proposed] Navigo's lean · [unknown] could not check
@@ -68,14 +69,14 @@ All three matchers below are in custos [observed in `latin-workflow` skill, `cue
 | Matcher | Fires on | Where in the comment | Skips | Effect if it misfires |
 |---|---|---|---|---|
 | Caret parser (`probatio-label.yml`) | `^name` plus cue words | start of a line only | code, quotes, bot, non-owner, Claude Code footer | sets `ready-for-oversight` (a push clears it) |
-| Cue recorder (`latin-cue-record.yml`) | any whole action or modifier word, with no caret and no name | anywhere in the prose | code, quotes, non-owner, footer | adds one log row. Harmless but noisy |
-| Seal gate (`finalize-pr.yml`) | the mention of Claude plus the word "finalize", or the mention plus the two-word final-seal phrase | anywhere, even a page apart | code, quotes, non-owner, footer | **seals the PR** if the template, threads, CI and filed observation pass, applies a label, commits a journey doc |
+| Cue recorder (`latin-cue-record.yml`) | any whole action word, with no caret and no name; a modifier counts only when it sits next to an action, and a bare `renovata` counts alone | anywhere in the prose | code, quotes, non-owner, footer | adds one log row. Harmless but noisy |
+| Seal gate (`finalize-pr.yml`) | the mention of Claude directly followed by the word "finalize"; or the mention anywhere plus the two-word final-seal phrase written as one phrase, anywhere else in the comment (so those two can be a page apart) | anywhere in the prose | code, quotes, the Claude Code footer, and anyone who is not OWNER, MEMBER or COLLABORATOR (the workflow also names `github-actions[bot]` but excludes that actor in the same condition) | **seals the PR** if the template, threads, CI and filed observation pass, applies a label, commits a journey doc |
 
 Specific ways it can go wrong:
 
 1. **Paste.** Eric copies a maw doc, a Navigo draft, or a ChatGPT answer into a custos PR comment. If it contains the mention and the two seal words anywhere, it seals. The footer guard only protects comments that carry the Claude Code footer. A paste from another tool, or a comment typed on the phone, has none.
 2. **Navigo comments post under Eric's login.** The footer is the only thing that stops them counting as Eric. Any comment path that drops the footer (a connector, a manual copy) removes the guard.
-3. **The cue recorder has no caret and no name.** The word "recensio" in an ordinary sentence logs a row. This is the safest of the three, but it is why a description of a cue is not neutral.
+3. **The cue recorder has no caret and no name.** The word "recensio" in an ordinary sentence logs a row; a lone "prima" or "ultima" does not. This is the safest of the three, but it is why a description of a cue is not neutral.
 4. **Quotes and code protect nothing you would want them to.** They are skipped on purpose. Wrapping a cue in backticks makes it inert, which is useful, and it also means a real cue wrapped by accident does nothing.
 5. **Eric's new "seal" word is not read by anything.** `sigillum`/"seal" is absent from custos `main` [observed: no hit in `docs/latin-lexemes.txt` or the parser lists]. A call using it today would be rejected as "unrecognized words" by the caret parser (harmless) or ignored by the recorder. Whether an open custos PR adds it: [unknown].
 6. **Two meanings of "seal".** In maw, `seal` in the log means "Eric ruled this package ready to merge" (PR #6 entry). In custos it means the workflow that applies `finalized`. Same word, no link. A reader of the maw log could take it for the custos seal.
