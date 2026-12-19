@@ -1,7 +1,7 @@
 # THE/UNEXUS — Maw (Blackjack Iteration 21)
 
 Carbonite Timestamp: 202605191645  
-State: 1/3 PLANK / WORK  
+State: 1/3 PLANCK / WORK  
 Chain of Custody: OPEN
 
 The **Maw** is principium territory: first cause, not just first moment. It models the interior mechanics after waterfall entry, where incoming material is broken into component events that seed later Gravitar dynamics.
