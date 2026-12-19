@@ -13,7 +13,7 @@ its bird in the `bird` field and its work in the `job` field.
 
 | Bird | Job | Temperament [proposed] | Status |
 | --- | --- | --- | --- |
-| **dove** [stated] | carries one finished thing home; the test mission bird | steady, returns | first flight briefed |
+| **dove** 🕊 [stated; badge reading assumed 2026-12-12] | not a bird: the badge a hand-carry mission wears, whichever bird flies it (the Columba packet's reading, and Eric's "dove icon marker" on accepting). Eric hand-carries under it | n/a | badge only; first flight briefed |
 | **crow** [stated] | simple one-shot gather: asks for the content that fills its seed | quick, curious, takes what is offered | not flown |
 | **raven** [stated] | full wiki page development from a seed it brings | patient, thorough, long memory | not flown |
 | **psittacus** 🦜 [stated 2026-12-03 as "a bird with an icon"; species chosen by Navigo] | carries a seed document and keeps it exact; the lexeme repo bird | wayfinder: takes the route that serves the document, not the shortest, and re-plans when conditions change | PSITTACUS-001 created, bound |
@@ -46,7 +46,7 @@ not fit.
 ## Markers (historical marks) [stated, details proposed]
 
 ```text
-worker conversation ──bird + leaf──▶ Eric                 Eric accepts   → bird marker (🕊 dove) for Eric
+worker conversation ──bird + leaf──▶ Eric                 Eric accepts   → bird marker, with the 🕊 dove badge on a hand-carry mission, for Eric
 Eric ──bird + sprig (myrtle = complete)──▶ worker         worker accepts → sprig marker for the worker
 worker accepting the sprig ──releases the bird──▶ the roost
 ```
@@ -69,7 +69,7 @@ The doves' home. One file per bird in `roost/`, named by bird and stamp
 It can grow:
 
 ```text
-bird:        dove
+bird:        psittacus
 flights:     one line per flight: stamp | mission | where it flew | leaf | sprig
 experience:  a count of flights, plus notes on what it got good at (grows)
 temperament: how it flies

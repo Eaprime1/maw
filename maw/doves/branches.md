@@ -71,5 +71,7 @@ checked [unknown], so treat all as candidates until Eric clears them.
 | silva | wood, forest | the whole set of groves |
 | domus | house, home | an entrance or home page of a repo (already used once in custos) |
 
+Update 2026-12-12: the wider public custody chain was searched; see `vocabulary-clearance.md`.
+
 If a word is already in use in chain of custody, drop it and pick another;
 ask a **wiki** dove for more candidates.

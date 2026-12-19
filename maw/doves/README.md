@@ -8,6 +8,8 @@ A **dove** is a mission small enough to run inside one conversation (or two
 short hops) and to return with **one usable thing**. The image is the ark's
 dove: it goes out, and what matters is what it carries back (a leaf).
 
+The 🕊 dove is also the badge a hand-carry mission wears, whichever bird flies it [assumed 2026-12-12 from the Columba packet and Eric's "dove icon marker"; see `flock.md` and `PENDING.md` row 1].
+
 Doves are the first of a **flock**: other birds do other jobs (crow, raven,
 woodstock; see `flock.md`). Doves are a *test mission type* [stated]. They are meant to be cheap to send,
 easy to judge, and safe to lose. If a dove does not return, that is recorded
