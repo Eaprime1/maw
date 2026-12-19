@@ -141,3 +141,23 @@ to:          PLANCK
 by:          eaprime1 (asked, project chat 202612030358 UTC), Navigo (recorded)
 note:        spelling corrected to Planck in PR #8. This entry replaces an earlier draft of the same correction that sat mid-log (stamped 202612031135) and was moved here to keep the log append-only. Entries logged after this one use Planck.
 ```
+
+```yaml
+prima_clock: 202612080150
+event:       arrive
+item:        working/202612080150_23rd-iteration-seed
+from:        eaprime1 chat messages 202612080047 and follow-up (via navigo, Claude)
+to:          1/3 PLANCK / WORK
+by:          eaprime1, Claude
+note:        zero-point home for the 23rd Iteration seed (the tree); branch 23rd-iteration-seed is master, Linear and Jira hold pointers
+```
+
+```yaml
+prima_clock: 202612090432
+event:       correction
+item:        working/202612080150_23rd-iteration-seed
+from:        corrects the arrive entry at 202612080150
+to:          1/3 PLANCK / WORK (unchanged)
+by:          Claude
+note:        sources are three messages (202612080047, follow-up ~0148, 202612080204); the seed is a derived summary, one personal line left out
+```
