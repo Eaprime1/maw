@@ -61,6 +61,8 @@ WISHING WELL TOSS
 Stamp (YYYYMMDDHHMM):
 From (name or handle, optional; navigo name if from a conversation):
 Seed name (a few words):
+!! PUBLIC: anyone can read what you paste below. No keys, passwords,
+!! addresses, location data or other people's details.
 The seed (paste, up to 50,000 characters):
 The wish (one or two lines: what you hope it grows into):
 Work / Play / Create (pick one, or leave blank):
@@ -69,7 +71,7 @@ Keep me posted? yes / no
 ```
 
 Rules on the form:
-- No keys, passwords, addresses or location data. The form says so above the paste box.
+- No keys, passwords, addresses or location data. The warning sits right above the paste box, as shown.
 - "From" is optional. A guest can stay anonymous and still follow their seed by claim code.
 - The well records the choices and the stamp; the seed text itself goes only to the home you pick (Call 1).
 
@@ -91,7 +93,7 @@ Follow it:   <growth log link, or "send your claim code to the well">
 Status:      holding · Germ
 ```
 
-- **Claim code** is the token idea from the Gates proposal (phase two there). Here it starts simple: stamp plus four letters, no account needed.
+- **Claim code** is the token idea from the Gates proposal (phase two there). Here it starts simple: stamp plus four random letters, no account needed. The well makes the code, never the contributor, and checks it against every code already issued; on a clash it draws new letters. Before guests are allowed (private home), this moves to a longer random token made by the well.
 - **A first ring** is the "something in return": one honest connection to an existing seed, written by the navigo at toss time. It is short on purpose. If nothing fits yet, it says so.
 - Phase two ideas (not needed to start): a small generated piece in the hope theme, or the take-away doc from the Gates proposal.
 
@@ -123,7 +125,7 @@ Planck names stay the ones you already use (Germ, 1/3, 2/3, 3/3, Crystallized), 
 
 | Option | Fits | Watch out for |
 |---|---|---|
-| **A. maw repo, branch `23rd-iteration-seed`, folder `wishing-well/`** | GitHub primary; maw is the hub; buds of the 23rd tree sit next to the 23rd seed. | The maw repo is **public**. Guest names or wishes would be public. Fine for your own seeds only. |
+| **A. maw repo, branch `wishing-well`, folder `maw/working/202612121116_wishing-well/`** (chosen) | GitHub primary; maw is the hub; sits on its own branch beside the 23rd seed (`23rd-iteration-seed`). | The maw repo is **public**. Guest names or wishes would be public. Fine for your own seeds only. |
 | **B. Its own private repo (for example under the cradle-of-penumbra org idea)** | Guests can contribute without exposure; the chest gets a clean single home. | One more repo to tend; the org isn't set up yet. |
 | **C. Drive `hopechest` folder** | Already exists and is private; easy to drop into from the phone. | Drive is not primary any more; growth logs are harder to keep append-only. |
 | **D. penumbra_stream (the original ask)** | The Dec 6 vision. | Ruled out by your Dec 8 word that the cedar chest is not going to penumbra. Listed only so the record is complete. |
@@ -138,7 +140,7 @@ Using an idea named in your Dec 7 "seeds thoughts" doc (bismuth) as a stand-in:
 
 1. **Toss:** Eric · seed "bismuth stair-step growth" · wish "see if it shapes how buds branch" · Create.
 2. **Hold:** stamped, `judicium`.
-3. **Keepsake:** claim `WW-202612082219-BSMT`; first ring "sits near the 23rd iteration tree's branch idea (exchange both ways)".
+3. **Keepsake:** claim `WW-202612082219-QKRV` (random letters, checked against issued codes); first ring "sits near the 23rd iteration tree's branch idea (exchange both ways)".
 4. **Plant:** waits for your `placet`. Chest cap 3, currently 0, so there is room.
 5. **Grow:** first log line written on planting.
 
