@@ -193,9 +193,14 @@ def tree_files(repo, ref):
 def pr_text(repo, ref):
     """Text a PR brings: whole file when added, added lines when modified."""
     base = git(repo, "merge-base", "origin/main", ref).strip()
+    if not base:  # no shared history within the fetched depth
+        return {}, ""
     res = {}
     for row in git(repo, "diff", "--name-status", base, ref).splitlines():
-        st, *paths = row.split("\t"); path = paths[-1]
+        parts = row.split("\t")
+        if len(parts) < 2:
+            continue
+        st, path = parts[0], parts[-1]
         if os.path.splitext(path)[1].lower() not in TEXT_EXT or st.startswith("D"):
             continue
         if st.startswith("A") or path.endswith(".docx"):
@@ -211,7 +216,10 @@ def main():
     ap.add_argument("--prev"); ap.add_argument("--name", default="maw")
     a = ap.parse_args()
     repo = a.repo
-    prev = json.load(open(a.prev)) if a.prev and os.path.exists(a.prev) else None
+    prev = None
+    if a.prev and os.path.exists(a.prev):
+        with open(a.prev, encoding="utf-8") as f:
+            prev = json.load(f)
 
     # 1. main tree
     files = {}
@@ -233,9 +241,10 @@ def main():
     mainlog = git(repo, "log", "--format=%s", "origin/main")
     prs = {}
     for ref in sorted(git(repo, "for-each-ref", "--format=%(refname:short)", "refs/remotes/pr").split(),
-                      key=lambda r: int(r.split("/")[-1])):
+                      key=lambda r: int(r.split("/")[-1]) if r.split("/")[-1].isdigit() else 10**9):
         num = ref.split("/")[-1]
-        if subprocess.run(["git", "-C", repo, "merge-base", "--is-ancestor", ref, "origin/main"]).returncode == 0 \
+        if subprocess.run(["git", "-C", repo, "merge-base", "--is-ancestor", ref, "origin/main"],
+                          capture_output=True).returncode == 0 \
            or f"(#{num})" in mainlog:
             continue
         texts, _ = pr_text(repo, ref)
@@ -320,8 +329,10 @@ def main():
     if len(flag) > 20: L.append(f"  … {len(flag)-20} more in the snapshot")
     os.makedirs(a.out_dir, exist_ok=True)
     base = os.path.join(a.out_dir, f"{a.stamp}_satop_{a.name}")
-    open(base + "_readout_club-1-3.txt", "w").write("\n".join(L) + "\n")
-    json.dump(snap, open(base + "_snapshot_club-1-3.json", "w"), indent=1, default=list)
+    with open(base + "_readout_club-1-3.txt", "w", encoding="utf-8") as f:
+        f.write("\n".join(L) + "\n")
+    with open(base + "_snapshot_club-1-3.json", "w", encoding="utf-8") as f:
+        json.dump(snap, f, indent=1, default=list)
     print("\n".join(L))
 
 if __name__ == "__main__":
