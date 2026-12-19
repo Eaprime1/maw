@@ -1,7 +1,7 @@
 # the MAW pack for Columba Primoris
 
 Carbonite Timestamp: 202612031035 (UTC)
-State: 1/3 PLANK / WORK · Chain of Custody: OPEN
+State: 1/3 PLANCK / WORK · Chain of Custody: OPEN
 Tags: [stated] Eric · [proposed] Navigo · [observed] verified · [unknown]
 
 Eric's wish [stated 2026-12-03]: the documents he carried stay his pack as
