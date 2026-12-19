@@ -1,7 +1,7 @@
 # pending: waiting for Eric
 
 Carbonite Timestamp: 202612031221 (UTC; Eric's local 202612030421)
-State: 1/3 PLANK / WORK · Chain of Custody: OPEN
+State: 1/3 PLANCK / WORK · Chain of Custody: OPEN
 Draft only. Nothing here is sealed, and nothing has been sent to custos.
 
 Eric is resting [stated 202612030419 Pacific]. Everything below is left open, not guessed.

@@ -1,7 +1,7 @@
 # jira-nexus-kan-custody
 
 Carbonite Timestamp: 202612120812 (UTC; Eric's local time for this arrival is 202612120012)  
-State: 1/3 PLANK / WORK  
+State: 1/3 PLANCK / WORK  
 Chain of Custody: OPEN
 
 - **Arrived from:** Jira site primalshadow.atlassian.net, projects NEXUS (unexusi) and KAN, read through the Atlassian connector, read only. Exports first kept in the Claude project's custody/jira folder.

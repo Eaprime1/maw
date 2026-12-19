@@ -1,7 +1,7 @@
 # Woodstock breadcrumbs: the route of this carry
 
 Carbonite Timestamp: 202612031035 (UTC)
-State: 1/3 PLANK / WORK · Chain of Custody: OPEN
+State: 1/3 PLANCK / WORK · Chain of Custody: OPEN
 Flight: `COLUMBA-000-FLIGHT-000` (packet's own name)
 
 Eric asked for a breadcrumb trail because he is not sure he came back the
