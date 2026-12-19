@@ -1,10 +1,10 @@
 # Sanctuary Repo Setup Guide for GitHub Copilot
 
 prima-clock: 202612140430 (system stamp, UTC)
-status: DRAFT v1, for Eric's review. Nothing is created by this file.
+status: DRAFT v2, name and visibility settled 2026-12-19 [stated]; for Eric's review. Nothing is created by this file.
 Tags: [stated] Eric · [proposed] Navigo · [observed] verified in a source · [unknown]
 
-**Repository:** `<SANCTUARY_REPO>` (working name, see section 2)
+**Repository:** `sparstone` (public) [stated, Eric 2026-12-19]
 **One line:** A protected home for words and concepts that are healing. They rest here undisturbed, and may be used if they are truly the best choice.
 **Motion:** EXPANDING · **Phase:** SEED (Cradle Continuum: SEED → CONTAIN)
 
@@ -47,9 +47,7 @@ Candidates grounded in the sources [proposed]:
 | `silver-seal` | The Silver Seal stabilises meaning (second-hand) | Describes a mechanism, not a place |
 | `sanctuary` | Plain | Too generic to be unique |
 
-**Navigo recommends `sparstone`**, with `convalescentia` as the second choice. Precedent
-for the lexeme repo was "left to Copilot, Eric adapts it" [stated 2026-12-03]; the same
-can apply here. Everything below uses `<SANCTUARY_REPO>` so the name can change without edits.
+**Decided [stated, Eric 2026-12-19]: the name is `sparstone`, and the repo is public.** `convalescentia` is kept above as a record of the alternative only. Copilot should use `sparstone` as written.
 Names for the *seed document* are separate from the repo title.
 
 ## 3. Canonical concepts to preserve
@@ -80,7 +78,7 @@ sanctuary" there. Do not build that link yet.
 Copy and paste into GitHub Copilot or Copilot Workspace:
 
 ```text
-Create and initialize a new repository named `<SANCTUARY_REPO>`.
+Create and initialize a new repository named `sparstone`.
 
 Repository description:
 A protected home for words and concepts that are healing. They rest here
@@ -119,7 +117,7 @@ Status: SEED. Motion: EXPANDING. Signature: ∞pace∞
 ## 5. Required repository structure
 
 ```text
-<SANCTUARY_REPO>/
+sparstone/
 ├── .github/
 │   ├── workflows/
 │   │   └── structure-check.yml
@@ -329,7 +327,7 @@ Open for Eric: whether Part A of that list moves here whole, or only entries a k
 ## 11. Local setup and final check
 
 ```bash
-mkdir <SANCTUARY_REPO> && cd <SANCTUARY_REPO> && git init
+mkdir sparstone && cd sparstone && git init
 mkdir -p .github/workflows .github/ISSUE_TEMPLATE entries concepts threshold docs templates scripts
 # Copilot fills each file as described above
 chmod +x scripts/validate-repo.sh
@@ -341,20 +339,20 @@ Then Eric creates the GitHub repo (public is consistent with custos and the lexe
 since entries are public-safe words only):
 
 ```bash
-gh repo create <SANCTUARY_REPO> --public --description "A protected home for words and concepts that are healing." --source=. --remote=origin --push
+gh repo create sparstone --public --description "A protected home for words and concepts that are healing." --source=. --remote=origin --push
 ```
 
 ## 12. Open decisions for Eric
 
-1. Repo name: `sparstone` (recommended), `convalescentia`, or leave to Copilot.
-2. Public or private. Navigo suggests public, since entries are words only.
+1. ~~Repo name~~ Settled: `sparstone`.
+2. ~~Public or private~~ Settled: public.
 3. Whether Part A of the existing list moves in whole or is offered entry by entry.
 4. Confirm the Silver Seal definition (second-hand here) before it goes into the glossary.
 5. Confirm the real `CRADLE_SETUP_FOR_COPILOT.md` content, if you want this guide reconciled to it.
 
 ## 13. One-paragraph handoff summary
 
-Initialize `<SANCTUARY_REPO>` as a documentation-first, single-focus repository: the
+Initialize `sparstone` as a documentation-first, single-focus repository: the
 repo form of the Cradle of Recovery (*Campus Sparstone*). It shelters words and concepts
 that are healing as protected, resting entries that stay available if they are truly the
 best choice and are otherwise left alone. Never use "distressed" in names, titles or
