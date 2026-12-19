@@ -173,6 +173,26 @@ note:        wishing-well seed intake design, public carbonite. Drive folder inv
 ```
 
 ```yaml
+prima_clock: 202610172135
+event:       arrive
+item:        maw/working/202610172135_origin-shadow-seed/
+from:        device primehaven, old eaprime1/radix clones (~/radix, ~/mandelbrot/repo/radix), via ~/primehaven/vetting/radix/
+to:          1/3 PLANCK / WORK, pool working
+by:          eaprime1, nav1 (Claude)
+note:        radix seed material needing upgrade; 7 source files + 1 witness copy. First carried in PR #3; recorded here with the clean restart at 202612111745.
+```
+
+```yaml
+prima_clock: 202612111745
+event:       redact
+item:        maw/working/202610172135_origin-shadow-seed/
+from:        public arrival (PR #3, closed for a clean restart)
+to:          1/3 PLANCK / WORK (no planck change)
+by:          eaprime1 (chose the clean restart), nav1 (Claude, made the edit)
+note:        the NotebookLM page-save held account details and no notes; ORIGIN - NotebookLM.carbonite.md stands in for it. The txt Works Cited Drive link and a session link are withheld. Masters kept in private custody. Nothing deleted.
+```
+
+```yaml
 prima_clock: 202612120812
 event:       arrive
 item:        maw/working/202612120812_jira-nexus-kan-custody/
