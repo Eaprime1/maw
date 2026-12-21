@@ -73,7 +73,7 @@ Tags: [L] classical Latin, [N] project coinage or project sense, [P] proposal. T
 | Tag: proposed | propositum | plan, purpose | partly | Reads as intent more than “proposed”. |
 | Tag: observed | observatum | a thing observed | partly | Rare as a noun; shares a stem with live observatio. |
 | Tag: unknown | ignotum | the unknown | confirmed | Classical substantive (Tacitus, Agricola 30). |
-| Seal label per kind | none; English <kind>-sealed |  | decided in PR 24 | sigillum stays the owner’s seal and is not reused. |
+| Seal label per kind | none; English `<kind>-sealed` |  | decided in PR 24 | sigillum stays the owner’s seal and is not reused. |
 
 ### C. Special group (lexicon PR 7), kept as asked
 
