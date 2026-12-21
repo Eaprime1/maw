@@ -35,7 +35,7 @@ One Latin lexeme system, kept as three small single-focus repositories that stay
 | Master vocabulary | lexicon main, lexemes.json | 48 entries, on main since PR 1 merged Dec 12. tabula, curator, vigila, verba and iter peractum are ruled but not entered yet. |
 | Road in the master | lexemes.json road | still the old order: recensio, ultima recensio, probatio, inspectio, emenda, ultima probatio, coniunctio |
 | Road as ruled (Dec 12) | Probatio et Sigillum | draft PR (working) > every seat runs probatio > flags go to emenda, then probatio again > owner calls sigillum > owner calls coniunctio. ultima probatio works as an alias of sigillum until every workflow reads the new word. |
-| Call form | notation | ^^^<trigger> [modifiers] [name]; triggers: probatio, renovata, sigillum, recensio, observatio. ^^^ means omnes; only trigger lexemes start a cue; a plain name at the end assigns. |
+| Call form | notation | `^^^<trigger> [modifiers] [name]`; triggers: probatio, renovata, sigillum, recensio, observatio. ^^^ means omnes; only trigger lexemes start a cue; a plain name at the end assigns. |
 | PR paperwork | Probatio et Sigillum | tier 2 one-line journey (iter peractum), tier 3 three-line note, tier 5 adds a drift check and inspectio, tier 7 adds a Tabula and a curator |
 | Lookup tool | lexicon draft PR 8 | lex PR 1 of 4, waiting for Eric’s look and seal; shows the old road until the master is updated |
 | Origin records | lexicon seed/custos/, custos docs/latin-workflow-v2.md | read-only |
