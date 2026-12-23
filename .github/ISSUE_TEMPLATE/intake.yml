@@ -1,0 +1,37 @@
+# maw intake issue form. Draft 202612220055 (Pacific).
+# Opening this form labels the issue intake + process:unsorted. If the repository owner
+# opened it, intake-receive copies the text to intake/<stamp>_issue-<n>.md on a new
+# branch and opens a draft PR. The issue itself stays open.
+name: maw intake
+description: Send content into the maw
+title: "Intake: "
+labels: ["intake", "process:unsorted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Paste the content below. Keys, passwords and location data stay out: if the text looks like it holds a key, it is not copied and the issue gets `needs-eric`.
+  - type: textarea
+    id: content
+    attributes:
+      label: Content
+      description: The text to take in. Markdown is kept as is.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where it came from
+      description: A conversation, a Drive folder, a device, a date. Plain words.
+  - type: dropdown
+    id: process
+    attributes:
+      label: Process you have in mind (optional)
+      description: Only a note. The process starts when you add a process:* label to the PR.
+      options:
+        - not sure yet
+        - sparklization
+        - fractalization
+        - carbonization
+        - nullification
+        - pixelization
