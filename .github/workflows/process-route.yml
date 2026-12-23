@@ -61,7 +61,7 @@ jobs:
         if: steps.gate.outputs.go == 'true'
         uses: actions/checkout@v4
         with:
-          ref: ${{ steps.gate.outputs.head_ref }}
+          ref: ${{ steps.gate.outputs.head_sha }}   # the exact commit the seal covers
           path: work
           persist-credentials: ${{ steps.gate.outputs.mode == 'real' }}
 
@@ -82,12 +82,20 @@ jobs:
         working-directory: work
         env:
           STAMP: ${{ steps.gate.outputs.stamp }}
+          HEAD_REF: ${{ steps.gate.outputs.head_ref }}
+        # Checked out at the sealed commit (detached), so the push names the branch.
+        # If the branch moved since the seal, the push is refused (not a fast-forward):
+        # nothing lands on a head the seal did not cover.
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add carbonite/
-          git commit -m "maw: carbonite copies $STAMP (sealed run)"
-          git push origin HEAD
+          if git diff --staged --quiet; then
+            echo "No carbonite changes to commit."
+          else
+            git commit -m "maw: carbonite copies $STAMP (sealed run)"
+            git push origin "HEAD:refs/heads/${HEAD_REF}"
+          fi
 
       - name: Report and label
         if: steps.gate.outputs.go == 'true'

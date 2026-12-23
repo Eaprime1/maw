@@ -67,7 +67,7 @@ async function gate({ github, context, core }) {
   const stop = (why) => { core.notice(`no run: ${why}`); core.setOutput('go', 'false'); };
 
   const { data: pr } = await github.rest.pulls.get({ owner, repo, pull_number: number });
-  if (pr.head.repo.full_name !== `${owner}/${repo}`) return stop('PR from a fork');
+  if (pr.head.repo?.full_name !== `${owner}/${repo}`) return stop('PR from a fork');
   if (pr.state !== 'open') return stop('PR not open');
   const processes = C.processNames(pr.labels);
   if (!processes.length) return stop('no process:* label');
@@ -91,6 +91,7 @@ async function gate({ github, context, core }) {
   core.setOutput('mode', mode);
   core.setOutput('pr', String(number));
   core.setOutput('head_ref', pr.head.ref);
+  core.setOutput('head_sha', pr.head.sha);
   core.setOutput('stamp', stamp);
 }
 

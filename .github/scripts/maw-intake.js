@@ -16,7 +16,7 @@ const INTAKE = 'intake/';
 
 async function upsertComment(github, owner, repo, number, body) {
   const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: number, per_page: 100 });
-  const mine = comments.find((c) => c.user.login === 'github-actions[bot]' && c.body.includes(MARKER));
+  const mine = comments.find((c) => c.user?.login === 'github-actions[bot]' && String(c.body).includes(MARKER));
   if (mine) await github.rest.issues.updateComment({ owner, repo, comment_id: mine.id, body });
   else await github.rest.issues.createComment({ owner, repo, issue_number: number, body });
 }
@@ -32,7 +32,7 @@ function labelsToAdd(current) {
 async function onPullRequest({ github, context, core }) {
   const { owner, repo } = context.repo;
   const pr = context.payload.pull_request;
-  if (pr.head.repo.full_name !== `${owner}/${repo}`) return core.notice('fork PR: not stamped');
+  if (pr.head.repo?.full_name !== `${owner}/${repo}`) return core.notice('fork PR: not stamped');
   const files = (await github.paginate(github.rest.pulls.listFiles, { owner, repo, pull_number: pr.number, per_page: 100 }))
     .filter(C.isIntakeFile);
   if (!files.length) return core.info('no intake/ files');
