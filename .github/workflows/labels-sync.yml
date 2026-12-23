@@ -1,0 +1,39 @@
+# maw — labels sync. Draft 202612220055 (Pacific).
+# Reads .github/maw-labels.yml only. A push that changes the file runs a dry run
+# (report in the job summary). Creating or updating labels needs a manual run with
+# apply = true. Never deletes a label.
+name: maw — labels sync
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/maw-labels.yml']
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: Create and update labels (false = dry run)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Labels file to JSON
+        run: yq -o=json '.' .github/maw-labels.yml > "$RUNNER_TEMP/maw-labels.json"
+      - uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7.1.0
+        env:
+          APPLY: ${{ github.event_name == 'workflow_dispatch' && inputs.apply && github.actor == github.repository_owner }}
+        with:
+          script: |
+            const apply = process.env.APPLY === 'true';
+            await require('./.github/scripts/labels-sync.js').run({ github, context, core },
+              process.env.RUNNER_TEMP + '/maw-labels.json', apply);

@@ -1,0 +1,45 @@
+# maw — Latin cues. Draft 202612220055 (Pacific).
+# Four cues, owner only: ^^^probatio, ^^^sigillum, ^^^renovata, ^^^sustine.
+# ^^^sustine is read from review comments on a file line (holds that file);
+# the `held` label holds the whole PR. Records every cue in one living comment.
+# On a valid seal it asks process-route for the real run (workflow_dispatch).
+# Never merges, deletes or pushes. Logic: .github/scripts/latin-cue.js + maw-cue.js.
+name: maw — Latin cues
+
+on:
+  issue_comment:
+    types: [created]
+  pull_request_review_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+  actions: write         # to ask process-route for a run
+
+env:
+  MAW_STAMP_TZ: UTC   # Eric 202612230653 UTC: "the most universal time"
+
+concurrency:
+  group: maw-cue-${{ github.event.issue.number || github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  cue:
+    if: >-
+      github.event.comment.user.type != 'Bot' &&
+      github.event.comment.author_association == 'OWNER' &&
+      contains(github.event.comment.body, '^^^') &&
+      (github.event_name == 'pull_request_review_comment' || github.event.issue.pull_request != null)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7.1.0
+        with:
+          script: |
+            await require('./.github/scripts/latin-cue.js').run({ github, context, core });

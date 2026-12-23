@@ -1,0 +1,44 @@
+# maw labels: the one list. labels-sync.yml reads this file and nothing else.
+# Stamp 202612220055 (Pacific) · Club (working) · 1/3 plank · draft, not in the repo yet.
+#
+# Rules:
+# - Add or change a label here, then run labels-sync (dry run first, apply on your word).
+# - Removing a line here never deletes the label on GitHub. The sync lists it as "not in file".
+# - Process labels start with `process:`. Adding one by hand to a PR starts a dry run.
+
+process:
+  - name: "process:sparklization"
+    color: "f9d71c"
+    description: "Run the sparklization module (dry run first)"
+  - name: "process:fractalization"
+    color: "8e44ad"
+    description: "Run the fractalization module (dry run first)"
+  - name: "process:carbonization"
+    color: "34495e"
+    description: "Run the carbonization module (dry run first)"
+  - name: "process:nullification"
+    color: "bdc3c7"
+    description: "Run the nullification module (dry run first)"
+  - name: "process:pixelization"
+    color: "1abc9c"
+    description: "Run the pixelization module (dry run first)"
+
+flow:
+  - name: "intake"
+    color: "0e8a16"
+    description: "Incoming content, received and stamped"
+  - name: "process:unsorted"
+    color: "ededed"
+    description: "Received, no process picked yet"
+  - name: "dry-run"
+    color: "fbca04"
+    description: "A dry run has written its carbonite plan; nothing committed"
+  - name: "processed"
+    color: "1d76db"
+    description: "Real run done after the seal; carbonite copies committed"
+  - name: "held"
+    color: "b60205"
+    description: "Whole PR on hold; no real run while this label is on"
+  - name: "needs-eric"
+    color: "d93f0b"
+    description: "Waiting on Eric's eyes or word"

@@ -1,0 +1,49 @@
+# maw — checks. Draft 202612220055 (Pacific).
+# YAML and JSON parse (skips agent tool folders such as .claude), workflow lint
+# (actionlint), and the script tests. Read-only.
+name: maw — checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: YAML and JSON parse
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, sys, yaml
+          bad = []
+          for p in pathlib.Path('.').rglob('*'):
+              # skip .git and agent tool folders (.claude, .agents, .codex); keep .github
+              if not p.is_file() or any(x.startswith('.') and x != '.github' for x in p.parts):
+                  continue
+              try:
+                  if p.suffix in ('.yml', '.yaml'):
+                      list(yaml.safe_load_all(p.read_text(encoding='utf-8')))
+                  elif p.suffix == '.json':
+                      json.loads(p.read_text(encoding='utf-8'))
+              except Exception as e:
+                  bad.append(f'{p}: {e}')
+          print('\n'.join(bad) or 'all YAML/JSON parse')
+          sys.exit(1 if bad else 0)
+          PY
+      - name: Workflow lint
+        uses: docker://rhysd/actionlint:1.7.7
+        with:
+          args: -color
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Script tests
+        run: node --test .github/scripts/tests/*.test.js

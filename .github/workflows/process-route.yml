@@ -1,0 +1,113 @@
+# maw — process route. Draft 202612220055 (Pacific).
+# Dry run: adding a process:* label to a PR by hand (or ^^^renovata) builds the
+#   carbonite copies in the runner and uploads them as an artifact. Nothing committed.
+# Real run: only from latin-cue after ^^^sigillum (workflow_dispatch). The gate checks
+#   again: seal on the current head, no `held` label, files under an open ^^^sustine
+#   thread skipped. Copies go to carbonite/<stamp>_<process>/ in one commit on the PR
+#   branch. Sources in intake/ stay. Never deletes, never overwrites.
+# Scripts are read from the default branch, the PR is checked out to a separate folder.
+name: maw — process route
+
+on:
+  pull_request:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: PR number
+        required: true
+      mode:
+        description: dry or real (real re-checks the seal)
+        required: true
+        default: dry
+        type: choice
+        options: [dry, real]
+
+permissions:
+  contents: write        # real run only pushes; dry run only reads
+  issues: write
+  pull-requests: write
+
+env:
+  MAW_STAMP_TZ: UTC   # Eric 202612230653 UTC: "the most universal time"
+
+concurrency:
+  group: maw-process-${{ github.event.pull_request.number || inputs.pr }}
+  cancel-in-progress: false
+
+jobs:
+  route:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (startsWith(github.event.label.name, 'process:') && github.event.label.name != 'process:unsorted')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Scripts from the default branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          path: _maw
+          persist-credentials: false
+
+      - name: Gate and plan
+        id: gate
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7.1.0
+        with:
+          script: |
+            await require('./_maw/.github/scripts/maw-process.js').gate({ github, context, core });
+
+      - name: PR branch
+        if: steps.gate.outputs.go == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.gate.outputs.head_sha }}   # the exact commit the seal covers
+          path: work
+          persist-credentials: ${{ steps.gate.outputs.mode == 'real' }}
+
+      - name: Build carbonite copies
+        if: steps.gate.outputs.go == 'true'
+        run: node _maw/.github/scripts/maw-process.js build "$RUNNER_TEMP/maw-plan.json" work
+
+      - name: Dry run artifact
+        if: steps.gate.outputs.go == 'true' && steps.gate.outputs.mode == 'dry'
+        uses: actions/upload-artifact@v4
+        with:
+          name: carbonite-dry-run-pr${{ steps.gate.outputs.pr }}-${{ steps.gate.outputs.stamp }}
+          path: work/carbonite/
+          retention-days: 30
+
+      - name: Real run commit
+        if: steps.gate.outputs.go == 'true' && steps.gate.outputs.mode == 'real'
+        working-directory: work
+        env:
+          STAMP: ${{ steps.gate.outputs.stamp }}
+          HEAD_REF: ${{ steps.gate.outputs.head_ref }}
+        # Checked out at the sealed commit (detached), so the push names the branch.
+        # If the branch moved since the seal, the push is refused (not a fast-forward):
+        # nothing lands on a head the seal did not cover.
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add carbonite/
+          if git diff --staged --quiet; then
+            echo "No carbonite changes to commit."
+          else
+            git commit -m "maw: carbonite copies $STAMP (sealed run)"
+            git push origin "HEAD:refs/heads/${HEAD_REF}"
+          fi
+
+      - name: Report and label
+        if: steps.gate.outputs.go == 'true'
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7.1.0
+        with:
+          script: |
+            const fs = require('fs');
+            const { summary } = require('./_maw/.github/scripts/maw-process.js');
+            const p = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + '/maw-plan.json', 'utf8'));
+            const { owner, repo } = context.repo;
+            const body = '<!-- maw-process -->\n### maw process\n\n' + summary(p);
+            await github.rest.issues.createComment({ owner, repo, issue_number: p.pr, body });
+            await github.rest.issues.addLabels({ owner, repo, issue_number: p.pr,
+              labels: [p.mode === 'real' ? 'processed' : 'dry-run'] });
+            await core.summary.addRaw(summary(p)).write();
