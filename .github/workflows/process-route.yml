@@ -29,7 +29,7 @@ permissions:
   pull-requests: write
 
 env:
-  MAW_STAMP_TZ: America/Los_Angeles
+  MAW_STAMP_TZ: UTC   # Eric 202612230653 UTC: "the most universal time"
 
 concurrency:
   group: maw-process-${{ github.event.pull_request.number || inputs.pr }}

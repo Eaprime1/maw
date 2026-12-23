@@ -6,10 +6,10 @@ const RECORD_MARKER = '<!-- maw-cue-record -->';
 const STATE_RE = /<!-- maw-cue-state: ([\s\S]*?) -->/;
 
 // YYYYMMDDHHMM in the given time zone (Eric's stamp form). Default zone is set by the
-// workflow env MAW_STAMP_TZ; America/Los_Angeles if unset.
+// workflow env MAW_STAMP_TZ; UTC if unset (Eric's pick, same as tools/stamp.sh).
 function stamp(date, tz) {
   const parts = new Intl.DateTimeFormat('en-US', {
-    timeZone: tz || 'America/Los_Angeles', hourCycle: 'h23',
+    timeZone: tz || 'UTC', hourCycle: 'h23',
     year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit',
   }).formatToParts(date || new Date());
   const get = (t) => parts.find((p) => p.type === t).value;

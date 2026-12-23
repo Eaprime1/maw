@@ -35,7 +35,7 @@ Cue grammar: `^^^` + trigger, no space, start of a line; optional plain name las
 
 ## Open for Eric
 1. Branch name (suggest `maw/workflows-v1` or `maw/workflows-202612220055`)
-2. Stamp zone: Pacific in this draft; custos uses UTC
+2. ~~Stamp zone~~: UTC (Eric's pick 202612230653 UTC), same as tools/stamp.sh
 3. Seal needs a `^^^probatio` on the same head first: keep?
 4. `process:unsorted` stays on when a process label is added: or should it come off?
 5. `^^^sustine` as a review line comment, lifted by resolving the thread: fits?

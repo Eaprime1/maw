@@ -19,7 +19,7 @@ permissions:
   actions: write         # to ask process-route for a run
 
 env:
-  MAW_STAMP_TZ: America/Los_Angeles
+  MAW_STAMP_TZ: UTC   # Eric 202612230653 UTC: "the most universal time"
 
 concurrency:
   group: maw-cue-${{ github.event.issue.number || github.event.pull_request.number }}

@@ -50,8 +50,9 @@ test('cue: unknown trigger, @name, extra words are rejected with a reason', () =
     'not a maw trigger word', 'unrecognized word: @claude', 'too many words: prima claude']);
 });
 
-test('stamp: YYYYMMDDHHMM in Pacific and UTC', () => {
+test('stamp: YYYYMMDDHHMM, UTC by default', () => {
   const d = new Date('2026-12-22T08:55:00Z');
+  assert.strictEqual(C.stamp(d), '202612220855');
   assert.strictEqual(C.stamp(d, 'America/Los_Angeles'), '202612220055');
   assert.strictEqual(C.stamp(d, 'UTC'), '202612220855');
 });
