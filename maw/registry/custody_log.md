@@ -201,3 +201,13 @@ to:          1/3 PLANCK / WORK
 by:          eaprime1 (asked, 2026-12-12 08:10 UTC), Navigo (exported and recorded)
 note:        NEXUS 33 issues and KAN 22 issues as markdown plus JSON, counts checked against Jira. One home network prefix redacted at export; attachments by name only. iteration-index.md is a proposed 21st/22nd/23rd sort, not ruled. Appended at the end of the log when main moved under PR #12 (append only).
 ```
+
+```yaml
+prima_clock: 202612261031
+event:       arrive
+item:        maw/working/202612261031_remembering-table-copilot-pack/
+from:        remembering-table channel (Claude), pack 202612252320 Pacific
+to:          1/3 PLANCK / WORK
+by:          eaprime1 (asked: "put it in maw"), navigo (Claude, drafted and carried)
+note:        Copilot setup pack for the Remembering Table (Mensa Quercea), Phase 0. Names marked proposed are not ruled. No keys, addresses or private content. Nothing deleted.
+```
