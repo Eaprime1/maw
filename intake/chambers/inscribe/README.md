@@ -22,7 +22,8 @@ The filled form lands here.
 1. Copy `templates/inscribe-after-pass-form.md`.
 2. Fill in every bracketed value and every YYYY field.
 3. Name the file `<prima-clock>_<conversation-or-slug>.md`,
-   for example `202612190200_origin-woodstock.md`.
+   for example `202612190200_origin-woodstock.md`. The prima-clock is in UTC,
+   as maw stamps are: `date -u '+%Y%m%d%H%M'`.
 4. Add it to this folder in a pull request.
 
 **Public note:** this repository is public. A filled form here is public too.
