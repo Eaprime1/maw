@@ -17,3 +17,11 @@ ember:     warm | cooling | named
 <!-- THEE opens. YOD marks. EMBER warms. -->
 
 <!-- append entries below this line -->
+
+---
+received: 2026-12-19 02:33
+fragment: inscribe chamber opened
+the what:
+yod mark:
+ember:     warm
+---
